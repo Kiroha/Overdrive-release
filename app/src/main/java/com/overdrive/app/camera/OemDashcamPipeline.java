@@ -1570,7 +1570,8 @@ public class OemDashcamPipeline {
                         // we attach below. Without RECORDABLE, eglCreateWindowSurface
                         // fails on Adreno with EGL_BAD_MATCH on encoder
                         // input surfaces.
-                        eglCore = EGLCore.createShared(parent, true);
+                        // Offscreen (encoder surface): LOW GPU priority, behind the UI.
+                        eglCore = EGLCore.createShared(parent, true, true);
                         // Only NOW is cross-context sampling (view-6 streaming) valid.
                         eglSharedWithPano = true;
                         logger.info("OEM EGL context created in shared group with pano (recordable)");
@@ -1578,14 +1579,14 @@ public class OemDashcamPipeline {
                         logger.warn("EGLCore.createShared failed (" + t.getMessage()
                             + "); falling back to independent context — RECORDING is fine, "
                             + "but view-6 streaming needs a restart once pano is up");
-                        eglCore = new EGLCore();
+                        eglCore = EGLCore.createLowPriority();
                         eglSharedWithPano = false;
                     }
                 } else {
                     // No parent (pano wasn't up yet, or recording-only bring-up):
                     // independent context. Recording works; view-6 streaming does not
                     // until this pipeline is restarted with pano's context as parent.
-                    eglCore = new EGLCore();
+                    eglCore = EGLCore.createLowPriority();
                     eglSharedWithPano = false;
                 }
                 encoderEglSurface = eglCore.createWindowSurface(encoderSurface);

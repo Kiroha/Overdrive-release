@@ -310,7 +310,9 @@ public class GpuDownscaler {
             EGL14.eglChooseConfig(eglDisplay, configAttribs, 0, configs, 0, 1, numConfigs, 0);
             eglConfig = configs[0];
 
-            // Create context with sharing (can read main thread's textures)
+            // Create context with sharing (can read main thread's textures).
+            // Default GPU priority, not LOW: drawRoadFrame waits on this context's fence
+            // while holding cameraTextureLock, which the render thread takes every frame.
             int[] contextAttribs = {
                 EGL14.EGL_CONTEXT_CLIENT_VERSION, 2,
                 EGL14.EGL_NONE

@@ -439,7 +439,8 @@ public final class EncoderLane {
         try {
             // recordable=true: this context presents to the MediaCodec input
             // surface (same requirement as the OEM dashcam shared context).
-            laneCore = EGLCore.createShared(parentCore, true);
+            // Offscreen: LOW GPU priority so the UI's frames are scheduled first.
+            laneCore = EGLCore.createShared(parentCore, true, true);
             lanePbuffer = laneCore.createPbufferSurface(1, 1);
             laneCore.makeCurrent(lanePbuffer);
             // Fence sync is GLES3-only; an ES2 fallback context keeps the glFinish barrier.

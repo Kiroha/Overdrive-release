@@ -199,6 +199,8 @@ public final class AiLaneGl {
         final Throwable[] failure = new Throwable[1];
         boolean initPosted = handler.post(() -> {
             try {
+                // Default GPU priority, not LOW: processOnce waits on this context's fence
+                // while holding cameraTextureLock, which the render thread takes every frame.
                 aiCore = EGLCore.createShared(parentCore);
                 // Pbuffer is just a 1x1 dummy — we never present to it; all
                 // our work is FBO-based.

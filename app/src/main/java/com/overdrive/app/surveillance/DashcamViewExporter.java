@@ -792,7 +792,7 @@ public final class DashcamViewExporter {
             encoder.start();
             register(encoder);
 
-            egl = new EGLCore();
+            egl = EGLCore.createLowPriority();  // background export: behind the UI on the GPU
             eglSurface = egl.createWindowSurface(encoderSurface);
             egl.makeCurrent(eglSurface);
             program = GlUtil.createProgram(VERTEX_SHADER, FRAGMENT_SHADER);

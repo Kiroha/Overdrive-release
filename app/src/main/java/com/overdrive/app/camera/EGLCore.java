@@ -41,12 +41,19 @@ public class EGLCore {
     // a parent (share group). Determines whether release() should call
     // eglTerminate — terminating a shared display would break the parent.
     private final boolean ownsDisplay;
+    // EGL_IMG_context_priority LOW: the GPU schedules this context's work behind the UI's.
+    private final boolean lowPriority;
 
     /**
      * Default ctor — GLES 3 + RECORDABLE. The encoder context uses this.
      */
     public EGLCore() {
-        this(3, true, null);
+        this(3, true, null, false);
+    }
+
+    /** As {@link #EGLCore()} at LOW GPU priority, for a context that never draws on screen. */
+    public static EGLCore createLowPriority() {
+        return new EGLCore(3, true, null, true);
     }
 
     /**
@@ -76,6 +83,15 @@ public class EGLCore {
      * (AI-lane PBO/fence-sync, etc.).
      */
     public static EGLCore createShared(EGLCore parent, boolean recordable) {
+        return createShared(parent, recordable, false);
+    }
+
+    /**
+     * As {@link #createShared(EGLCore, boolean)}; {@code lowPriority} asks for LOW GPU
+     * priority, for offscreen contexts that no default-priority thread waits on while holding
+     * a lock it needs (encoder lane, OEM dashcam).
+     */
+    public static EGLCore createShared(EGLCore parent, boolean recordable, boolean lowPriority) {
         if (parent == null) throw new IllegalArgumentException("parent EGLCore is null");
         if (parent.eglContext == EGL14.EGL_NO_CONTEXT) {
             throw new IllegalStateException("parent EGL context is not initialized");
@@ -86,7 +102,7 @@ public class EGLCore {
         // requested-version field still reads 3 — and asking the child
         // for GLES3 against a GLES2 parent produces a cross-version share
         // group that most Adreno drivers refuse with EGL_NO_CONTEXT.
-        return new EGLCore(parent.getActualGlesVersion(), recordable, parent);
+        return new EGLCore(parent.getActualGlesVersion(), recordable, parent, lowPriority);
     }
 
     /**
@@ -118,10 +134,11 @@ public class EGLCore {
         }
     }
 
-    private EGLCore(int glesVersion, boolean recordable, EGLCore parent) {
+    private EGLCore(int glesVersion, boolean recordable, EGLCore parent, boolean lowPriority) {
         if (glesVersion != 2 && glesVersion != 3) {
             throw new IllegalArgumentException("glesVersion must be 2 or 3, got " + glesVersion);
         }
+        this.lowPriority = lowPriority;
         this.glesVersion = glesVersion;
         this.recordable = recordable;
 
@@ -167,13 +184,8 @@ public class EGLCore {
         }
         logger.debug("EGL config chosen (gles=" + actualGles + ", recordable=" + recordable + ")");
 
-        int[] contextAttribs = {
-            EGL14.EGL_CONTEXT_CLIENT_VERSION, actualGles,
-            EGL14.EGL_NONE
-        };
-
         EGLContext shareWith = (parent != null) ? parent.eglContext : EGL14.EGL_NO_CONTEXT;
-        eglContext = EGL14.eglCreateContext(eglDisplay, eglConfig, shareWith, contextAttribs, 0);
+        eglContext = createContext(eglDisplay, eglConfig, shareWith, actualGles, lowPriority);
 
         if (eglContext == EGL14.EGL_NO_CONTEXT) {
             // FIX (EGL-leak audit): capture eglGetError() IMMEDIATELY — the
@@ -196,12 +208,7 @@ public class EGLCore {
                     + "(BAD_MATCH/BAD_CONFIG fallback)");
                 EGLConfig gles2Config = chooseConfigOrFallback(eglDisplay, 2, recordable);
                 if (gles2Config != null) {
-                    int[] gles2Attribs = {
-                        EGL14.EGL_CONTEXT_CLIENT_VERSION, 2,
-                        EGL14.EGL_NONE
-                    };
-                    eglContext = EGL14.eglCreateContext(eglDisplay, gles2Config,
-                        shareWith, gles2Attribs, 0);
+                    eglContext = createContext(eglDisplay, gles2Config, shareWith, 2, lowPriority);
                     if (eglContext != EGL14.EGL_NO_CONTEXT) {
                         eglConfig = gles2Config;
                         actualGles = 2;
@@ -229,6 +236,68 @@ public class EGLCore {
         logger.debug("EGL context created (gles=" + actualGles + ", shared=" + (parent != null) + ")");
 
         checkEglError("EGLCore constructor");
+    }
+
+    // EGL_IMG_context_priority tokens (Khronos registry).
+    private static final int EGL_CONTEXT_PRIORITY_LEVEL_IMG = 0x3100;
+    private static final int EGL_CONTEXT_PRIORITY_HIGH_IMG = 0x3101;
+    private static final int EGL_CONTEXT_PRIORITY_MEDIUM_IMG = 0x3102;
+    private static final int EGL_CONTEXT_PRIORITY_LOW_IMG = 0x3103;
+
+    /**
+     * eglCreateContext; with {@code lowPriority}, at LOW priority when the driver lists
+     * EGL_IMG_context_priority. A refused priority attribute retries at the default
+     * priority, so it can never turn into a context-creation failure. Logs the priority
+     * the context actually got. Returns EGL_NO_CONTEXT only if the plain attempt fails too.
+     */
+    public static EGLContext createContext(EGLDisplay display, EGLConfig config,
+            EGLContext share, int gles, boolean lowPriority) {
+        boolean low = lowPriority && listsExtension(
+                EGL14.eglQueryString(display, EGL14.EGL_EXTENSIONS), "EGL_IMG_context_priority");
+        EGLContext context = EGL14.EGL_NO_CONTEXT;
+        if (low) {
+            context = EGL14.eglCreateContext(display, config, share, new int[] {
+                EGL14.EGL_CONTEXT_CLIENT_VERSION, gles,
+                EGL_CONTEXT_PRIORITY_LEVEL_IMG, EGL_CONTEXT_PRIORITY_LOW_IMG,
+                EGL14.EGL_NONE
+            }, 0);
+            if (context == EGL14.EGL_NO_CONTEXT) {
+                logger.warn("LOW-priority EGL context refused ("
+                        + eglErrorString(EGL14.eglGetError()) + "); using the default priority");
+            }
+        }
+        if (context == EGL14.EGL_NO_CONTEXT) {
+            context = EGL14.eglCreateContext(display, config, share, new int[] {
+                EGL14.EGL_CONTEXT_CLIENT_VERSION, gles,
+                EGL14.EGL_NONE
+            }, 0);
+        }
+        if (lowPriority && context != EGL14.EGL_NO_CONTEXT) {
+            int[] level = {0};
+            String got = !low ? "default (EGL_IMG_context_priority not listed)"
+                    : EGL14.eglQueryContext(display, context, EGL_CONTEXT_PRIORITY_LEVEL_IMG, level, 0)
+                        ? priorityName(level[0]) : "unknown";
+            logger.info("EGL context on " + Thread.currentThread().getName() + ": priority " + got);
+        }
+        return context;
+    }
+
+    /** Whether a space-separated EGL extension string lists {@code name} as a whole token. */
+    static boolean listsExtension(String extensions, String name) {
+        if (extensions == null) return false;
+        for (String token : extensions.trim().split("\\s+")) {
+            if (token.equals(name)) return true;
+        }
+        return false;
+    }
+
+    private static String priorityName(int level) {
+        switch (level) {
+            case EGL_CONTEXT_PRIORITY_LOW_IMG: return "LOW";
+            case EGL_CONTEXT_PRIORITY_MEDIUM_IMG: return "MEDIUM";
+            case EGL_CONTEXT_PRIORITY_HIGH_IMG: return "HIGH";
+            default: return String.format("0x%x", level);
+        }
     }
 
     // EGL extension token — not in the public EGL14 constants, but defined by

@@ -89,7 +89,7 @@ public class EGLCore {
     /**
      * As {@link #createShared(EGLCore, boolean)}; {@code lowPriority} asks for LOW GPU
      * priority, for offscreen contexts that no default-priority thread waits on while holding
-     * a lock it needs (encoder lane, OEM dashcam).
+     * a lock it needs (OEM dashcam).
      */
     public static EGLCore createShared(EGLCore parent, boolean recordable, boolean lowPriority) {
         if (parent == null) throw new IllegalArgumentException("parent EGLCore is null");

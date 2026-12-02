@@ -54,8 +54,9 @@ public class OffscreenEglPriorityContractTest {
 
     @Test
     public void offscreenContextsAskForLowAndTheMainContextDoesNot() throws IOException {
+        // The decoupled encoder lane feeds the recording: default priority.
         assertTrue(read(SRC + "camera/EncoderLane.java")
-                .contains("laneCore = EGLCore.createShared(parentCore, true, true);"));
+                .contains("laneCore = EGLCore.createShared(parentCore, true);"));
         String oem = read(SRC + "camera/OemDashcamPipeline.java");
         assertTrue(oem.contains("eglCore = EGLCore.createShared(parent, true, true);"));
         assertFalse("both independent fallbacks are offscreen too", oem.contains("eglCore = new EGLCore();"));

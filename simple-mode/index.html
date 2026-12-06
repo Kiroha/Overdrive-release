@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OverDrive Simple Mode</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="prototype.css">
+</head>
+<body>
+<div class="pbar" role="toolbar" aria-label="Prototype controls">
+  <span class="pbar-badge">Prototype</span>
+  <div class="pgroup" role="group" aria-label="Device">
+    <span>Device</span>
+    <div class="pseg">
+      <button data-act="set" data-key="device" data-v="car">Car</button>
+      <button data-act="set" data-key="device" data-v="phone">Phone</button>
+    </div>
+  </div>
+  <div class="pgroup" role="group" aria-label="Theme">
+    <span>Theme</span>
+    <div class="pseg">
+      <button data-act="set" data-key="theme" data-v="dark">Dark</button>
+      <button data-act="set" data-key="theme" data-v="light">Light</button>
+    </div>
+  </div>
+  <div class="pgroup" role="group" aria-label="Mode">
+    <span>Mode</span>
+    <div class="pseg">
+      <button data-act="set" data-key="mode" data-v="simple">Simple</button>
+      <button data-act="set" data-key="mode" data-v="advanced">Advanced</button>
+    </div>
+  </div>
+  <div class="pgroup" role="group" aria-label="Scenario">
+    <span>Scenario</span>
+    <div class="pseg">
+      <button data-act="set" data-key="scenario" data-v="events">Events while away</button>
+      <button data-act="set" data-key="scenario" data-v="quiet">Nothing happened</button>
+      <button data-act="set" data-key="scenario" data-v="dashcam-off">Dashcam off</button>
+      <button data-act="set" data-key="scenario" data-v="not-ready">Sentry not ready</button>
+      <button data-act="set" data-key="scenario" data-v="custom">Custom settings active</button>
+    </div>
+  </div>
+</div>
+<div class="stagewrap">
+  <div id="device" class="device car">
+    <div id="screen"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

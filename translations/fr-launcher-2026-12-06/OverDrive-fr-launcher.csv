@@ -1,0 +1,679 @@
+id,english,translation (fr),status
+launcher:strings.xml:greet_morning,Good morning,Bonjour,missing
+launcher:strings.xml:greet_afternoon,Good afternoon,Bonjour,missing
+launcher:strings.xml:greet_evening,Good evening,Bonsoir,missing
+launcher:strings.xml:greet_night,Good night,Bonne nuit,missing
+launcher:strings.xml:strip_connecting,Connecting…,Connexion…,missing
+launcher:strings.xml:strip_offline,Car offline,Voiture hors ligne,missing
+launcher:strings.xml:strip_charging_to,Charging to %1$d%%,Recharge jusqu’à %1$d%%,missing
+launcher:strings.xml:cd_gear,Gear %1$s,Rapport %1$s,missing
+launcher:strings.xml:cd_battery,Battery %1$s,Batterie %1$s,missing
+launcher:strings.xml:cd_outside,Outside %1$s,Extérieur %1$s,missing
+launcher:strings.xml:cd_sentry,Sentry,Surveillance,missing
+launcher:strings.xml:cd_connectivity,Connections,Connexions,missing
+launcher:strings.xml:w_battery,Battery,Batterie,missing
+launcher:strings.xml:w_climate,Climate,Climatisation,missing
+launcher:strings.xml:w_music,Music,Musique,missing
+launcher:strings.xml:w_departure,Departure,Départ,missing
+launcher:strings.xml:w_sentry,Sentry,Surveillance,missing
+launcher:strings.xml:w_trip,Last trip,Dernier trajet,missing
+launcher:strings.xml:w_charging,Charging,Recharge,missing
+launcher:strings.xml:w_session,This session,Cette session,missing
+launcher:strings.xml:w_wait,While you wait,En attendant,missing
+launcher:strings.xml:w_target,Charge target,Objectif de charge,missing
+launcher:strings.xml:w_speed,Speed,Vitesse,missing
+launcher:strings.xml:w_power,Power,Puissance,missing
+launcher:strings.xml:w_drive,Drive,Conduite,missing
+launcher:strings.xml:w_dynamics,Dynamics,Dynamique,missing
+launcher:strings.xml:w_roadsense,RoadSense,RoadSense,missing
+launcher:strings.xml:w_controls,Controls,Commandes,missing
+launcher:strings.xml:w_shortcuts,Shortcuts,Raccourcis,missing
+launcher:strings.xml:w_seats,Seats,Sièges,missing
+launcher:strings.xml:w_hero,My car,Ma voiture,missing
+launcher:strings.xml:w_scene,Drive view,Vue de conduite,missing
+launcher:strings.xml:w_pane,App pane,Panneau d’appli,missing
+launcher:strings.xml:w_custom,My widget,Mon widget,missing
+launcher:strings.xml:preset_studio,Studio,Studio,missing
+launcher:strings.xml:preset_focus,Focus,Focus,missing
+launcher:strings.xml:preset_dashboard,Dashboard,Tableau de bord,missing
+launcher:strings.xml:preset_media,Media,Médias,missing
+launcher:strings.xml:preset_minimal,Minimal,Minimal,missing
+launcher:strings.xml:layout_saved_default,Layout %1$d,Disposition %1$d,missing
+launcher:strings.xml:c_dc_charging,DC charging,Recharge DC,missing
+launcher:strings.xml:c_ac_charging,AC charging,Recharge AC,missing
+launcher:strings.xml:c_12v_ok,12 V healthy,12 V OK,missing
+launcher:strings.xml:c_12v_low,12 V low,12 V faible,missing
+launcher:strings.xml:c_at_driving,%1$s km at your driving,%1$s km selon votre conduite,missing
+launcher:strings.xml:c_cells,Cells %1$s V,Cellules %1$s V,missing
+launcher:strings.xml:c_pack,Pack %1$s°,Pack %1$s°,missing
+launcher:strings.xml:c_soh,SOH %1$s%%,SoH %1$s%%,missing
+launcher:strings.xml:c_on_auto,On · Auto,Marche · Auto,missing
+launcher:strings.xml:c_on,On,Marche,missing
+launcher:strings.xml:c_off,Off,Arrêt,missing
+launcher:strings.xml:c_cabin,Cabin %1$s°,Habitacle %1$s°,missing
+launcher:strings.xml:c_outside,Outside %1$s°,Extérieur %1$s°,missing
+launcher:strings.xml:c_scheduled,Scheduled,Programmé,missing
+launcher:strings.xml:c_not_scheduled,Not set,Non programmé,missing
+launcher:strings.xml:c_tomorrow,tomorrow,demain,missing
+launcher:strings.xml:c_today,today,aujourd’hui,missing
+launcher:strings.xml:c_battery_warm,Battery warm,Batterie chauffée,missing
+launcher:strings.xml:c_armed,Armed,Activée,missing
+launcher:strings.xml:c_disarmed,Off,Désactivée,missing
+launcher:strings.xml:c_events_today,%1$d events today · clip saved,%1$d événements aujourd’hui · clip enregistré,missing
+launcher:strings.xml:c_no_events,No events today,Aucun événement aujourd’hui,missing
+launcher:strings.xml:c_today_at,Today %1$s,Aujourd’hui %1$s,missing
+launcher:strings.xml:c_minutes,%1$d min,%1$d min,missing
+launcher:strings.xml:c_regen_kwh,Regen %1$s kWh,Régén. %1$s kWh,missing
+launcher:strings.xml:c_min_to,min to %1$d%%,min jusqu’à %1$d%%,missing
+launcher:strings.xml:c_so_far,%1$s km so far · %2$s kWh · %3$s,%1$s km jusqu’ici · %2$s kWh · %3$s,missing
+launcher:strings.xml:c_started,Started %1$s,Début %1$s,missing
+launcher:strings.xml:c_peak_power,Peak power,Puissance max,missing
+launcher:strings.xml:c_battery,Battery,Batterie,missing
+launcher:strings.xml:c_added,Added,Ajouté,missing
+launcher:strings.xml:c_cost,Cost so far,Coût jusqu’ici,missing
+launcher:strings.xml:c_range_added,Range added,Autonomie ajoutée,missing
+launcher:strings.xml:c_climate_on,Climate on,Climatisation active,missing
+launcher:strings.xml:c_battery_warm_t,Battery warm %1$s°,Batterie chauffée %1$s°,missing
+launcher:strings.xml:c_sentry_armed,Sentry armed,Surveillance activée,missing
+launcher:strings.xml:c_reached_by,Reached by %1$s,Atteint vers %1$s,missing
+launcher:strings.xml:c_keep_cabin,Then keep cabin at %1$s°,Puis habitacle à %1$s°,missing
+launcher:strings.xml:c_until_back,until you’re back,jusqu’à votre retour,missing
+launcher:strings.xml:c_kmh,km/h,km/h,missing
+launcher:strings.xml:c_acc,ACC %1$d,ACC %1$d,missing
+launcher:strings.xml:c_regen,Regen,Régén.,missing
+launcher:strings.xml:c_drive,Drive,Traction,missing
+launcher:strings.xml:c_now,Now,Actuel,missing
+launcher:strings.xml:c_bluetooth,Bluetooth,Bluetooth,missing
+launcher:strings.xml:c_bt,BT,BT,missing
+launcher:strings.xml:c_nothing_playing,Nothing playing,Aucune lecture,missing
+launcher:strings.xml:c_no_data,No data yet,Pas encore de données,missing
+launcher:strings.xml:c_kw_in,%1$s kW in,%1$s kW en entrée,missing
+launcher:strings.xml:h_locked,Locked,Verrouillé,missing
+launcher:strings.xml:h_unlocked,Unlocked,Déverrouillé,missing
+launcher:strings.xml:h_windows_closed,· windows closed,· vitres fermées,missing
+launcher:strings.xml:h_windows_open,· windows open,· vitres ouvertes,missing
+launcher:strings.xml:h_mirrors,Mirrors,Rétroviseurs,missing
+launcher:strings.xml:h_folded,folded,rabattus,missing
+launcher:strings.xml:h_unfolded,open,déployés,missing
+launcher:strings.xml:h_tyre,bar · %1$s°,bar · %1$s°,missing
+launcher:strings.xml:h_tyre_no_temp,bar,bar,missing
+launcher:strings.xml:pane_maps,Maps · live in pane,Cartes · en direct dans le panneau,missing
+launcher:strings.xml:pane_empty,An app opens here,Une appli s’ouvre ici,missing
+launcher:strings.xml:scene_title,Drive view,Vue de conduite,missing
+launcher:strings.xml:scene_blind_left,Blind spot · left,Angle mort · gauche,missing
+launcher:strings.xml:scene_blind_right,Blind spot · right,Angle mort · droite,missing
+launcher:strings.xml:cd_back,Back,Retour,missing
+launcher:strings.xml:cd_home,Home,Accueil,missing
+launcher:strings.xml:cd_recents,Recent apps,Applis récentes,missing
+launcher:strings.xml:cd_split,Split screen,Écran partagé,missing
+launcher:strings.xml:cd_apps,All apps,Toutes les applis,missing
+launcher:strings.xml:cd_maps,Maps,Cartes,missing
+launcher:strings.xml:cd_music,Music,Musique,missing
+launcher:strings.xml:cd_phone,Phone,Téléphone,missing
+launcher:strings.xml:cd_camera,Cameras,Caméras,missing
+launcher:strings.xml:cd_overdrive,OverDrive,OverDrive,missing
+launcher:strings.xml:cd_temp_down,Lower %1$s temperature,Baisser la température côté %1$s,missing
+launcher:strings.xml:cd_temp_up,Raise %1$s temperature,Augmenter la température côté %1$s,missing
+launcher:strings.xml:cd_driver,driver,conducteur,missing
+launcher:strings.xml:cd_passenger,passenger,passager,missing
+launcher:strings.xml:cd_fan,Fan,Ventilateur,missing
+launcher:strings.xml:cd_seat_heat,Seat heat,Chauffage des sièges,missing
+launcher:strings.xml:cd_defrost_front,Front defrost,Désembuage avant,missing
+launcher:strings.xml:cd_defrost_rear,Rear defrost,Désembuage arrière,missing
+launcher:strings.xml:cd_recirc,Recirculation,Recirculation,missing
+launcher:strings.xml:split_unavailable,Split screen comes with app panes,L’écran partagé arrive avec les panneaux d’applis,missing
+launcher:strings.xml:driving_lock,Available when parked,Disponible en P,missing
+launcher:strings.xml:command_rejected,The car didn’t accept that,La voiture n’a pas accepté la commande,missing
+launcher:strings.xml:command_unavailable,Car controls are not connected,Les commandes du véhicule ne sont pas connectées,missing
+launcher:strings.xml:photo_pick_title,Choose a photo,Choisir une photo,missing
+launcher:strings.xml:photo_none,No photos found,Aucune photo trouvée,missing
+launcher:strings.xml:photo_none_hint,"Copy pictures to a USB stick or to the car’s storage (DCIM, Pictures or Download) and they show up here.","Copiez des images sur une clé USB ou dans le stockage de la voiture (DCIM, Pictures ou Download) : elles s’afficheront ici.",missing
+launcher:strings.xml:photo_failed,Couldn’t use that photo,Impossible d’utiliser cette photo,missing
+launcher:strings.xml:photo_failed_retry,Couldn’t use that photo. Try another one.,Impossible d’utiliser cette photo. Essayez-en une autre.,missing
+launcher:strings.xml:photo_permission,Allow photo access to choose a wallpaper,Autorisez l’accès aux photos pour choisir un fond d’écran,missing
+launcher:strings.xml:photo_loading,Looking for photos…,Recherche de photos…,missing
+launcher:strings.xml:photo_ask,OverDrive Launcher needs access to the photos on this car to show them here.,OverDrive Launcher a besoin d’accéder aux photos stockées dans cette voiture pour les afficher ici.,missing
+launcher:strings.xml:photo_allow,Allow photo access,Autoriser l’accès aux photos,missing
+launcher:strings.xml:photo_denied,"Photo access is off. In Android’s settings for OverDrive Launcher, allow Photos and media (or Files and media), then come back here.","L’accès aux photos est désactivé. Dans les paramètres Android d’OverDrive Launcher, autorisez « Photos et contenus multimédias » (ou « Fichiers et contenus multimédias »), puis revenez ici.",missing
+launcher:strings.xml:photo_open_settings,Open settings,Ouvrir les paramètres,missing
+launcher:strings.xml:photo_settings_failed,Android’s settings didn’t open on this car.,Les paramètres Android ne se sont pas ouverts sur cette voiture.,missing
+launcher:strings.xml:photo_setting,Setting your photo…,Mise en place de votre photo…,missing
+launcher:strings.xml:photo_browse_files,Browse files,Parcourir les fichiers,missing
+launcher:strings.xml:photo_browse_photos,Browse photos,Parcourir les photos,missing
+launcher:strings.xml:photo_browse_app,Open %1$s,Ouvrir %1$s,missing
+launcher:strings.xml:photo_picker_generic,the picker,le sélecteur,missing
+launcher:strings.xml:photo_nothing_back,No photo came back from %1$s. Pick one here instead.,Aucune photo renvoyée par %1$s. Choisissez-en plutôt une ici.,missing
+launcher:strings.xml:photo_cant_open,%1$s didn’t open. Pick a photo here instead.,Impossible d’ouvrir %1$s. Choisissez plutôt une photo ici.,missing
+launcher:strings.xml:drawer_title,Apps,Applis,missing
+launcher:strings.xml:drawer_search_hint,Search apps,Rechercher des applis,missing
+launcher:strings.xml:drawer_empty,No apps found,Aucune appli trouvée,missing
+launcher:strings.xml:drawer_favorite,Favourite: %1$s,Favori : %1$s,missing
+launcher:strings.xml:action_close,Close,Fermer,missing
+launcher:strings.xml:launch_failed,Couldn’t open this app,Impossible d’ouvrir cette appli,missing
+launcher:strings.xml:app_unavailable,App not available,Appli indisponible,missing
+launcher:strings_bar.xml:bar_climate_title,Climate,Climatisation,missing
+launcher:strings_bar.xml:bar_climate_driver,Driver,Conducteur,missing
+launcher:strings_bar.xml:bar_climate_temperature,Temperature,Température,missing
+launcher:strings_bar.xml:bar_climate_passenger,Passenger,Passager,missing
+launcher:strings_bar.xml:bar_climate_fan,Fan,Ventilateur,missing
+launcher:strings_bar.xml:bar_climate_face,Face,Visage,missing
+launcher:strings_bar.xml:bar_climate_feet,Feet,Pieds,missing
+launcher:strings_bar.xml:bar_climate_windscreen,Windscreen,Pare-brise,missing
+launcher:strings_bar.xml:bar_climate_auto,Auto,Auto,missing
+launcher:strings_bar.xml:bar_climate_sync,Sync,Synchro,missing
+launcher:strings_bar.xml:bar_climate_ac,A/C,A/C,missing
+launcher:strings_bar.xml:bar_climate_recirc,Recirc,Recirc.,missing
+launcher:strings_bar.xml:bar_climate_vent_only,Vent only,Ventilateur seul,missing
+launcher:strings_bar.xml:bar_climate_driver_seat,Driver seat,Siège conducteur,missing
+launcher:strings_bar.xml:bar_climate_passenger_seat,Passenger seat,Siège passager,missing
+launcher:strings_bar.xml:bar_climate_heat,Heat,Chauffage,missing
+launcher:strings_bar.xml:bar_climate_cool,Cool,Ventilation,missing
+launcher:strings_bar.xml:bar_climate_steering,Steering heat,Volant chauffant,missing
+launcher:strings_bar.xml:bar_climate_defrost_front,Front defrost,Désembuage avant,missing
+launcher:strings_bar.xml:bar_climate_defrost_rear,Rear defrost,Désembuage arrière,missing
+launcher:strings_bar.xml:bar_climate_open_oem,Open BYD climate,Ouvrir la clim BYD,missing
+launcher:strings_bar.xml:bar_climate_note,Start the car to change climate settings. Turning off always works. Items the car doesn’t report show as unavailable.,Démarrez la voiture pour modifier les réglages de climatisation. L’arrêt est toujours possible. Les éléments que la voiture ne transmet pas apparaissent comme indisponibles.,missing
+launcher:strings_bar.xml:bar_climate_on,On,Marche,missing
+launcher:strings_bar.xml:bar_climate_off,Off,Arrêt,missing
+launcher:strings_bar.xml:bar_climate_sync_off,Sync off,Synchro désactivée,missing
+launcher:strings_bar.xml:bar_climate_sync_on,Sync on,Synchro activée,missing
+launcher:strings_bar.xml:bar_climate_unknown,Not reported,Non transmis,missing
+launcher:strings_bar.xml:bar_edit_title,Bar & dock,Barre et dock,missing
+launcher:strings_bar.xml:bar_edit_hint,Drag items into the bar below · hold to reorder · tap to remove,Glissez des éléments dans la barre ci-dessous · maintenez pour réorganiser · appuyez pour retirer,missing
+launcher:strings_bar.xml:bar_edit_reset,Reset,Réinitialiser,missing
+launcher:strings_bar.xml:bar_edit_done,Done,Terminé,missing
+launcher:strings_bar.xml:bar_edit_shortcuts,Shortcuts,Raccourcis,missing
+launcher:strings_bar.xml:bar_edit_climate,Climate in the bar,Climatisation dans la barre,missing
+launcher:strings_bar.xml:bar_edit_climate_minimal,Minimal,Minimal,missing
+launcher:strings_bar.xml:bar_edit_climate_balanced,Balanced,Équilibré,missing
+launcher:strings_bar.xml:bar_edit_climate_full,Full,Complet,missing
+launcher:strings_bar.xml:bar_edit_climate_minimal_desc,Both temperatures,Les deux températures,missing
+launcher:strings_bar.xml:bar_edit_climate_balanced_desc,Both temperatures · fan · seat heat · defrost · recirculation,Les deux températures · ventilateur · chauffage des sièges · désembuage · recirculation,missing
+launcher:strings_bar.xml:bar_edit_climate_full_desc,"Balanced, plus A/C, steering heat and the passenger’s seat, as room allows","Équilibré, plus A/C, volant chauffant et siège passager, selon la place disponible",missing
+launcher:strings_bar.xml:bar_edit_climate_minimal_desc_clear,The driver’s temperature,La température du conducteur,missing
+launcher:strings_bar.xml:bar_edit_climate_balanced_desc_clear,The driver’s temperature · fan · seat heat,La température du conducteur · ventilateur · chauffage des sièges,missing
+launcher:strings_bar.xml:bar_edit_climate_full_desc_clear,"Balanced, plus defrost, recirculation, A/C and more, as room allows","Équilibré, plus désembuage, recirculation, A/C et autres, selon la place disponible",missing
+launcher:strings_bar.xml:bar_edit_zones,Climate zones,Zones de climatisation,missing
+launcher:strings_bar.xml:bar_edit_zones_auto,Auto,Auto,missing
+launcher:strings_bar.xml:bar_edit_zones_single,Single,Une zone,missing
+launcher:strings_bar.xml:bar_edit_zones_dual,Dual,Deux zones,missing
+launcher:strings_bar.xml:bar_edit_zones_auto_default,"Driver and passenger, until the car says otherwise","Conducteur et passager, sauf indication contraire de la voiture",missing
+launcher:strings_bar.xml:bar_edit_zones_auto_car_single,From the car: one temperature,Selon la voiture : une température,missing
+launcher:strings_bar.xml:bar_edit_zones_auto_car_dual,From the car: driver and passenger,Selon la voiture : conducteur et passager,missing
+launcher:strings_bar.xml:bar_edit_zones_auto_model,From the car model: one temperature,Selon le modèle : une température,missing
+launcher:strings_bar.xml:bar_edit_zones_single_desc,One temperature for the whole cabin,Une seule température pour tout l’habitacle,missing
+launcher:strings_bar.xml:bar_edit_zones_dual_desc,Driver and passenger temperatures,Températures conducteur et passager,missing
+launcher:strings_bar.xml:bar_edit_nav,Navigation keys,Touches de navigation,missing
+launcher:strings_bar.xml:bar_edit_bar,Bar,Barre,missing
+launcher:strings_bar.xml:bar_edit_replace,Replace BYD’s bar,Remplacer la barre BYD,missing
+launcher:strings_bar.xml:bar_edit_replace_desc,Our bar takes its place on every screen,Notre barre prend sa place sur tous les écrans,missing
+launcher:strings_bar.xml:bar_edit_hide,Hide BYD’s bar,Masquer la barre BYD,missing
+launcher:strings_bar.xml:bar_edit_hide_desc,Restored automatically if OverDrive stops,Rétablie automatiquement si OverDrive s’arrête,missing
+launcher:strings_bar.xml:bar_edit_autohide,Auto-hide in full-screen apps,Masquer automatiquement en plein écran,missing
+launcher:strings_bar.xml:bar_edit_autohide_desc,"Video, camera, CarPlay","Vidéo, caméra, CarPlay",missing
+launcher:strings_bar.xml:bar_edit_size,Size,Taille,missing
+launcher:strings_bar.xml:bar_edit_size_desc,Bigger targets while driving,Boutons plus grands en conduite,missing
+launcher:strings_bar.xml:bar_edit_repair,Repair BYD bar,Réparer la barre BYD,missing
+launcher:strings_bar.xml:bar_edit_repair_desc,Clears settings other apps left behind,Efface les réglages laissés par d’autres applis,missing
+launcher:strings_bar.xml:bar_edit_repair_button,Check & repair,Vérifier et réparer,missing
+launcher:strings_bar.xml:bar_edit_dock_count,Dock · %1$d apps,Dock · %1$d applis,missing
+launcher:strings_bar.xml:bar_edit_climate_chip,Climate · %1$s,Clim · %1$s,missing
+launcher:strings_bar.xml:bar_edit_add,Add app,Ajouter une appli,missing
+launcher:strings_bar.xml:bar_edit_not_available,Not available yet,Pas encore disponible,missing
+launcher:strings_bar.xml:bar_edit_not_here,Not yet on this head unit,Pas encore sur cet écran multimédia,missing
+launcher:strings_bar.xml:bar_edit_core_missing,OverDrive isn’t running: the bar shows on home only,OverDrive n’est pas actif : la barre ne s’affiche que sur l’accueil,missing
+launcher:strings_bar.xml:bar_edit_status_up,On every screen · BYD’s bar hidden,Sur tous les écrans · barre BYD masquée,missing
+launcher:strings_bar.xml:bar_edit_status_covered,On every screen · covering BYD’s bar,Sur tous les écrans · par-dessus la barre BYD,missing
+launcher:strings_bar.xml:bar_edit_status_waiting,Starting…,Démarrage…,missing
+launcher:strings_bar.xml:bar_edit_status_suspended,Paused: BYD’s bar is back until the launcher answers again,En pause : la barre BYD est de retour jusqu’à ce que le lanceur réponde de nouveau,missing
+launcher:strings_bar.xml:bar_edit_status_failed,Couldn’t start: BYD’s bar stays,Démarrage impossible : la barre BYD reste affichée,missing
+launcher:strings_bar.xml:bar_edit_status_off,On home only,Sur l’accueil uniquement,missing
+launcher:strings_bar.xml:bar_edit_pick_app,Choose an app for the dock,Choisir une appli pour le dock,missing
+launcher:strings_bar.xml:bar_key_back,Back,Retour,missing
+launcher:strings_bar.xml:bar_key_home,Home,Accueil,missing
+launcher:strings_bar.xml:bar_key_recents,Recents,Récentes,missing
+launcher:strings_bar.xml:bar_key_split,Split,Diviser,missing
+launcher:strings_bar.xml:bar_key_drawer,App drawer,Tiroir d’applis,missing
+launcher:strings_bar.xml:bar_key_screen_off,Screen off,Éteindre l’écran,missing
+launcher:strings_bar.xml:bar_screen_off_unavailable,Screen off isn’t available on this head unit,L’extinction de l’écran n’est pas disponible sur cet écran multimédia,missing
+launcher:strings_bar.xml:bar_sc_lock,Lock / unlock,Verrouillage,missing
+launcher:strings_bar.xml:bar_sc_defrost_front,Front defrost,Désembuage avant,missing
+launcher:strings_bar.xml:bar_sc_defrost_rear,Rear defrost,Désembuage arrière,missing
+launcher:strings_bar.xml:bar_sc_sentry,Sentry,Surveillance,missing
+launcher:strings_bar.xml:bar_sc_drive_mode,Drive mode,Mode de conduite,missing
+launcher:strings_bar.xml:bar_sc_charge_port,Charge port,Prise de recharge,missing
+launcher:strings_bar.xml:bar_sc_rotate,Rotate screen,Rotation de l’écran,missing
+launcher:strings_bar.xml:bar_sc_360,360 view,Vue 360,missing
+launcher:strings_bar.xml:bar_sc_steering,Steering heat,Volant chauffant,missing
+launcher:strings_bar.xml:bar_sc_seat_memory,Seat memory,Mémoire de siège,missing
+launcher:strings_bar.xml:bar_sc_split,Split current app,Appli en écran partagé,missing
+launcher:strings_bar.xml:bar_sc_routine,Routine…,Routine…,missing
+launcher:strings_bar.xml:bar_repair_nothing,Nothing to repair: BYD’s bar settings are as they should be,Rien à réparer : les réglages de la barre BYD sont corrects,missing
+launcher:strings_bar.xml:bar_repair_fixed,Repaired: BYD’s bar settings are back to normal,Réparé : les réglages de la barre BYD sont revenus à la normale,missing
+launcher:strings_bar.xml:bar_repair_failed,Couldn’t repair everything; restart the head unit and try again,Impossible de tout réparer. Redémarrez l’écran multimédia et réessayez.,missing
+launcher:strings_bar.xml:bar_repair_unsupported,Repair isn’t needed on this head unit,Aucune réparation nécessaire sur cet écran multimédia,missing
+launcher:strings_bar.xml:bar_repair_no_core,"OverDrive isn’t running, so the bar can’t be checked",OverDrive n’est pas actif : impossible de vérifier la barre,missing
+launcher:strings_bar.xml:bar_repair_running,Checking…,Vérification…,missing
+launcher:strings_bundle.xml:bundle_notices_title,Notices and credits,Mentions et crédits,missing
+launcher:strings_bundle.xml:bundle_notices_close,Close,Fermer,missing
+launcher:strings_bundle.xml:bundle_notices_loading,Loading…,Chargement…,missing
+launcher:strings_drive.xml:drive_blind_both,Blind spot · both sides,Angle mort · des deux côtés,missing
+launcher:strings_drive.xml:drive_ready,Ready,Prêt,missing
+launcher:strings_drive.xml:drive_acc,ACC %1$s,ACC %1$s,missing
+launcher:strings_drive.xml:drive_acc_lane,ACC %1$s · lane,ACC %1$s · voie,missing
+launcher:strings_drive.xml:drive_lane,Lane assist,Maintien de voie,missing
+launcher:strings_drive.xml:drive_windows_closed,Windows closed,Vitres fermées,missing
+launcher:strings_drive.xml:drive_windows_open,Windows open,Vitres ouvertes,missing
+launcher:strings_drive.xml:drive_tyres,tyres %1$s %2$s,pneus %1$s %2$s,missing
+launcher:strings_drive.xml:drive_tyre_low,Tyre pressure low,Pneu sous-gonflé,missing
+launcher:strings_drive.xml:drive_tyres_all,All tyres %1$s %2$s,Tous les pneus %1$s %2$s,missing
+launcher:strings_drive.xml:drive_tyres_range,Tyres %1$s–%2$s %3$s,Pneus %1$s–%2$s %3$s,missing
+launcher:strings_drive.xml:drive_tyre_low_one,%1$s tyre low %2$s %3$s,%1$s sous-gonflé %2$s %3$s,missing
+launcher:strings_drive.xml:drive_tyre_high_one,%1$s tyre high %2$s %3$s,%1$s surgonflé %2$s %3$s,missing
+launcher:strings_drive.xml:drive_tyres_low_many,%1$d tyres low,%1$d pneus sous-gonflés,missing
+launcher:strings_drive.xml:drive_tyre_fl,Front left,Avant gauche,missing
+launcher:strings_drive.xml:drive_tyre_fr,Front right,Avant droit,missing
+launcher:strings_drive.xml:drive_tyre_rl,Rear left,Arrière gauche,missing
+launcher:strings_drive.xml:drive_tyre_rr,Rear right,Arrière droit,missing
+launcher:strings_drive.xml:drive_limit,Speed limit %1$s,Limitation de vitesse %1$s,missing
+launcher:strings_drive.xml:drive_scene_cd,Drive view: %1$d vehicles around,Vue de conduite : %1$d véhicules à proximité,missing
+launcher:strings_drive.xml:drive_scene_cd_bsd,"Drive view: %1$d vehicles around, a vehicle in the blind spot","Vue de conduite : %1$d véhicules à proximité, un véhicule dans l’angle mort",missing
+launcher:strings_drive.xml:drive_connecting,Waiting for the car,En attente de la voiture,missing
+launcher:strings_drive2.xml:drive2_at_driving,%1$d km at your driving,%1$d km selon votre conduite,missing
+launcher:strings_drive2.xml:drive2_ev,EV,EV,missing
+launcher:strings_drive2.xml:drive2_hev,HEV,HEV,missing
+launcher:strings_drive2.xml:drive2_pm_in,in,int.,missing
+launcher:strings_drive2.xml:drive2_pm_out,out,ext.,missing
+launcher:strings_drive2.xml:drive2_side,Driving side,Côté de circulation,missing
+launcher:strings_drive2.xml:drive2_side_sub,Which side of the road traffic keeps to. The drive view puts the yellow median line on the side of oncoming traffic. Auto follows the car: a right-hand-drive car keeps left.,Le côté de la route où l’on circule. La vue de conduite place la ligne centrale jaune du côté de la circulation en sens inverse. Auto suit la voiture : une voiture à conduite à droite roule à gauche.,missing
+launcher:strings_drive2.xml:drive2_side_auto,Auto,Auto,missing
+launcher:strings_drive2.xml:drive2_side_left,Keep left,Rouler à gauche,missing
+launcher:strings_drive2.xml:drive2_side_right,Keep right,Rouler à droite,missing
+launcher:strings_drive2.xml:drive2_cd_fuel,"fuel %1$d percent, %2$d km","carburant %1$d pour cent, %2$d km",missing
+launcher:strings_drive2.xml:drive2_cd_air,"PM2.5 inside %1$s, outside %2$s","PM2.5 à l’intérieur %1$s, à l’extérieur %2$s",missing
+launcher:strings_editor.xml:preset_studio_about,"The car on its turntable, every card","La voiture sur son plateau tournant, toutes les cartes",missing
+launcher:strings_editor.xml:preset_focus_about,"A bigger car, only the essentials","Une voiture plus grande, seulement l’essentiel",missing
+launcher:strings_editor.xml:preset_dashboard_about,"No car, every card","Sans voiture, toutes les cartes",missing
+launcher:strings_editor.xml:preset_media_about,Music up front,La musique au premier plan,missing
+launcher:strings_editor.xml:preset_minimal_about,The car and two cards,La voiture et deux cartes,missing
+launcher:strings_editor.xml:preset_clear,Clear,Épuré,missing
+launcher:strings_editor.xml:preset_clear_about,The visualization first,La visualisation d’abord,missing
+launcher:strings_editor.xml:preset_clear_cards,Cards,Cartes,missing
+launcher:strings_editor.xml:preset_clear_cards_about,"Large, simple cards",Grandes cartes simples,missing
+launcher:strings_editor.xml:preset_clear_map,Map first,Carte d’abord,missing
+launcher:strings_editor.xml:preset_clear_map_about,"The map in front, the drive view beside it","La carte au premier plan, la vue de conduite à côté",missing
+launcher:strings_editor.xml:w_app,App,Appli,missing
+launcher:strings_editor.xml:edit_tab_park,Park,Stationnement,missing
+launcher:strings_editor.xml:edit_tab_drive,Drive,Conduite,missing
+launcher:strings_editor.xml:edit_tab_charging,Charging,Recharge,missing
+launcher:strings_editor.xml:edit_presets,Presets,Préréglages,missing
+launcher:strings_editor.xml:edit_saved_n,Saved layouts · %1$d,Dispositions enregistrées · %1$d,missing
+launcher:strings_editor.xml:edit_copy_from_park,Copy from Park,Copier depuis Stationnement,missing
+launcher:strings_editor.xml:edit_customise,Customise,Personnaliser,missing
+launcher:strings_editor.xml:edit_cancel,Cancel,Annuler,missing
+launcher:strings_editor.xml:edit_undo,Undo,Défaire,missing
+launcher:strings_editor.xml:edit_done,Done,Terminé,missing
+launcher:strings_editor.xml:edit_copied_from_park,Copied the Park layout,Disposition Stationnement copiée,missing
+launcher:strings_editor.xml:edit_landscape_only,Rotate to landscape to edit,Tournez l’écran en paysage pour modifier,missing
+launcher:strings_editor.xml:edit_no_room,No room left. Move or remove something first.,Plus de place. Déplacez ou retirez d’abord un élément.,missing
+launcher:strings_editor.xml:shape_pill,Pill,Pastille,missing
+launcher:strings_editor.xml:shape_strip,Strip,Bandeau,missing
+launcher:strings_editor.xml:shape_square,Square,Carré,missing
+launcher:strings_editor.xml:shape_card,Card,Carte,missing
+launcher:strings_editor.xml:shape_large,Large,Grand,missing
+launcher:strings_editor.xml:edit_remove,Remove,Retirer,missing
+launcher:strings_editor.xml:edit_drop_remove,Drop here to remove,Relâchez ici pour retirer,missing
+launcher:strings_editor.xml:edit_tray,Widgets to add,Widgets à ajouter,missing
+launcher:strings_editor.xml:edit_tray_all,All,Tous,missing
+launcher:strings_editor.xml:edit_tray_glass,Glass widgets,Widgets en verre,missing
+launcher:strings_editor.xml:edit_tray_mine,My widgets,Mes widgets,missing
+launcher:strings_editor.xml:edit_tray_apps,Apps,Applis,missing
+launcher:strings_editor.xml:edit_tray_hint,Drag onto the grid · sizes snap · “My widgets” come from Widget Builder,Glissez sur la grille · les tailles s’ajustent · « Mes widgets » viennent du Créateur de widgets,missing
+launcher:strings_editor.xml:edit_tag_glass,Glass,Verre,missing
+launcher:strings_editor.xml:edit_tag_new,New,Nouveau,missing
+launcher:strings_editor.xml:edit_tag_mine,My widget,Mon widget,missing
+launcher:strings_editor.xml:edit_tag_view,View,Vue,missing
+launcher:strings_editor.xml:edit_tag_app,App,Appli,missing
+launcher:strings_editor.xml:edit_mine_empty,No widgets of your own yet. Make one in OverDrive’s Widget Builder.,Aucun widget personnel pour l’instant. Créez-en un dans le Créateur de widgets d’OverDrive.,missing
+launcher:strings_editor.xml:edit_apps_loading,Loading apps…,Chargement des applis…,missing
+launcher:strings_editor.xml:edit_preset_this_mode,%1$s only,%1$s uniquement,missing
+launcher:strings_editor.xml:edit_preset_all_modes,All modes,Tous les modes,missing
+launcher:strings_editor.xml:edit_saved_title,Saved layouts,Dispositions enregistrées,missing
+launcher:strings_editor.xml:edit_saved_count,%1$d of %2$d,%1$d sur %2$d,missing
+launcher:strings_editor.xml:edit_saved_name_hint,Name this layout,Nommez cette disposition,missing
+launcher:strings_editor.xml:edit_save_current,Save current,Enregistrer l’actuelle,missing
+launcher:strings_editor.xml:edit_rename,Rename,Renommer,missing
+launcher:strings_editor.xml:edit_rename_blank,Type a name for it first.,Saisissez d’abord un nom.,missing
+launcher:strings_editor.xml:edit_rename_gone,"That layout was deleted, so it can’t be renamed.",Cette disposition a été supprimée : impossible de la renommer.,missing
+launcher:strings_editor.xml:edit_apply,Apply,Appliquer,missing
+launcher:strings_editor.xml:edit_delete_confirm,Delete?,Supprimer ?,missing
+launcher:strings_editor.xml:edit_saved_empty,Save this layout to come back to it any time.,Enregistrez cette disposition pour y revenir à tout moment.,missing
+launcher:strings_editor.xml:edit_saved_full,Six layouts are saved. Delete one first.,Six dispositions sont enregistrées. Supprimez-en d’abord une.,missing
+launcher:strings_editor.xml:edit_saved_as,Saved as %1$s,Enregistrée sous %1$s,missing
+launcher:strings_editor.xml:cz_title,Customise,Personnaliser,missing
+launcher:strings_editor.xml:cz_theme,Theme & colours,Thème et couleurs,missing
+launcher:strings_editor.xml:cz_wallpaper,Wallpaper & scene,Fond d’écran et décor,missing
+launcher:strings_editor.xml:cz_car,My car,Ma voiture,missing
+launcher:strings_editor.xml:cz_layouts,Layouts & panes,Dispositions et panneaux,missing
+launcher:strings_editor.xml:cz_widgets,Widgets,Widgets,missing
+launcher:strings_editor.xml:cz_strip,Top strip,Bandeau supérieur,missing
+launcher:strings_editor.xml:cz_bar,Bar & dock,Barre et dock,missing
+launcher:strings_editor.xml:cz_units,Units & clock,Unités et horloge,missing
+launcher:strings_editor.xml:cz_behaviour,Behaviour,Comportement,missing
+launcher:strings_editor.xml:cz_h_theme,Theme,Thème,missing
+launcher:strings_editor.xml:cz_glass,Glass,Verre,missing
+launcher:strings_editor.xml:cz_glass_sub,Night · default,Nuit · par défaut,missing
+launcher:strings_editor.xml:cz_day,Glass Day,Verre jour,missing
+launcher:strings_editor.xml:cz_day_sub,Porcelain,Porcelaine,missing
+launcher:strings_editor.xml:cz_clear,Clear,Épuré,missing
+launcher:strings_editor.xml:cz_clear_sub,Minimal light · drive view first,Clair et minimal · vue de conduite d’abord,missing
+launcher:strings_editor.xml:cz_auto,Auto,Auto,missing
+launcher:strings_editor.xml:cz_auto_sub,Night / day by light sensor,Nuit / jour selon le capteur de luminosité,missing
+launcher:strings_editor.xml:cz_h_accent,Accent,Couleur d’accent,missing
+launcher:strings_editor.xml:cz_match_paint,or match car paint,ou assortir à la carrosserie,missing
+launcher:strings_editor.xml:cz_paint_unknown,The car hasn’t reported its paint yet; silver until it does,La voiture n’a pas encore indiqué sa couleur ; argent en attendant,missing
+launcher:strings_editor.xml:cz_h_typeface,Typeface,Police,missing
+launcher:strings_editor.xml:cz_font_barlow,Barlow · Instrument · default,Barlow · Instrument · par défaut,missing
+launcher:strings_editor.xml:cz_font_condensed,Barlow Cond. · Compact numerals,Barlow Cond. · Chiffres compacts,missing
+launcher:strings_editor.xml:cz_font_rounded,Nunito · Rounded · Soft UI,Nunito · Arrondie · Interface douce,missing
+launcher:strings_editor.xml:cz_h_wallpaper,Wallpaper,Fond d’écran,missing
+launcher:strings_editor.xml:cz_wp_studio,Studio,Studio,missing
+launcher:strings_editor.xml:cz_wp_studio_sub,Your car on the turntable,Votre voiture sur son plateau tournant,missing
+launcher:strings_editor.xml:cz_wp_photo,Your photo,Votre photo,missing
+launcher:strings_editor.xml:cz_wp_photo_sub,Frosted glass from your picture,Votre image en verre dépoli,missing
+launcher:strings_editor.xml:cz_wp_animated,Animated,Animé,missing
+launcher:strings_editor.xml:cz_wp_animated_sub,Reacts to power · off in Sentry,Réagit à la puissance · coupé en surveillance,missing
+launcher:strings_editor.xml:cz_h_look,Look,Apparence,missing
+launcher:strings_editor.xml:cz_corners,Corner style,Style des angles,missing
+launcher:strings_editor.xml:cz_corners_sub,Sharp · Soft · Round,Vifs · Doux · Arrondis,missing
+launcher:strings_editor.xml:cz_sharp,Sharp,Vifs,missing
+launcher:strings_editor.xml:cz_soft,Soft,Doux,missing
+launcher:strings_editor.xml:cz_round,Round,Arrondis,missing
+launcher:strings_editor.xml:cz_depth,Glass depth,Profondeur du verre,missing
+launcher:strings_editor.xml:cz_depth_sub,Frost and edge light on cards,Dépoli et liseré lumineux des cartes,missing
+launcher:strings_editor.xml:cz_motion,Motion,Animations,missing
+launcher:strings_editor.xml:cz_motion_sub,Gauge and transition animation,Animation des jauges et des transitions,missing
+launcher:strings_editor.xml:cz_calm,Calm,Calme,missing
+launcher:strings_editor.xml:cz_standard,Standard,Standard,missing
+launcher:strings_editor.xml:cz_lively,Lively,Dynamique,missing
+launcher:strings_editor.xml:cz_daynight,Day / night,Jour / nuit,missing
+launcher:strings_editor.xml:cz_daynight_sub,"Car light sensor, then sunset","Capteur de luminosité, puis coucher du soleil",missing
+launcher:strings_editor.xml:cz_daynight_day,Always day,Toujours jour,missing
+launcher:strings_editor.xml:cz_daynight_night,Always night,Toujours nuit,missing
+launcher:strings_editor.xml:cz_dn_auto,Auto,Auto,missing
+launcher:strings_editor.xml:cz_dn_day,Day,Jour,missing
+launcher:strings_editor.xml:cz_dn_night,Night,Nuit,missing
+launcher:strings_editor.xml:cz_reduce,Reduce motion,Réduire les animations,missing
+launcher:strings_editor.xml:cz_reduce_sub,Follows Android setting,Suit le réglage Android,missing
+launcher:strings_editor.xml:cz_reduce_system,On in Android’s settings,Activé dans les paramètres Android,missing
+launcher:strings_editor.xml:cz_h_preview,Preview,Aperçu,missing
+launcher:strings_editor.xml:cz_preview_chip,12 V healthy,12 V OK,missing
+launcher:strings_editor.xml:cz_photo_sub,Cards frost your picture like glass,Les cartes dépolissent votre image comme du verre,missing
+launcher:strings_editor.xml:cz_photo_choose,Choose a photo,Choisir une photo,missing
+launcher:strings_editor.xml:cz_photo_change,Change photo,Changer de photo,missing
+launcher:strings_editor.xml:cz_photo_remove,Remove your photo,Retirer votre photo,missing
+launcher:strings_editor.xml:cz_photo_remove_sub,Back to the studio,Retour au studio,missing
+launcher:strings_editor.xml:cz_remove,Remove,Retirer,missing
+launcher:strings_editor.xml:cz_wp_note,"The animated wallpaper pauses in Sentry, while the cameras record and when the head unit runs warm.","Le fond d’écran animé se met en pause en surveillance, pendant l’enregistrement des caméras et quand l’écran multimédia chauffe.",missing
+launcher:strings_editor.xml:cz_wp_animated_on,Animated is on: a slow light drifts across the floor. Close Customise to see it.,Le fond animé est activé : une lumière glisse lentement sur le sol. Fermez « Personnaliser » pour la voir.,missing
+launcher:strings_editor.xml:cz_wp_paused_motion,Animated is paused while Reduce motion is on (here or in Android’s settings).,Le fond animé est en pause tant que « Réduire les animations » est activé (ici ou dans les paramètres Android).,missing
+launcher:strings_editor.xml:cz_wp_paused_warm,Animated is paused while the head unit runs warm.,Le fond animé est en pause tant que l’écran multimédia chauffe.,missing
+launcher:strings_editor.xml:cz_wp_paused_recording,Animated is paused while the cameras record.,Le fond animé est en pause pendant l’enregistrement des caméras.,missing
+launcher:strings_editor.xml:cz_wp_paused_memory,Animated is paused while memory is low.,Le fond animé est en pause tant que la mémoire disponible est faible.,missing
+launcher:strings_editor.xml:cz_wp_paused_sentry,Animated is paused while Sentry is on in Park.,Le fond animé est en pause tant que la surveillance est active en P.,missing
+launcher:strings_editor.xml:cz_wp_paused_clear,The Clear theme draws its own backdrop; Animated shows with the Glass themes.,Le thème Épuré dessine son propre arrière-plan ; le fond animé s’affiche avec les thèmes Verre.,missing
+launcher:strings_editor.xml:cz_wp_paused_busy,Animated is paused while the head unit is busy.,Le fond animé est en pause tant que l’écran multimédia est occupé.,missing
+launcher:strings_editor.xml:cz_h_car,Your car,Votre voiture,missing
+launcher:strings_editor.xml:cz_car_unknown,Your car,Votre voiture,missing
+launcher:strings_editor.xml:cz_car_paint,Paint from the car,Couleur indiquée par la voiture,missing
+launcher:strings_editor.xml:cz_car_paint_unknown,The car hasn’t reported its paint yet,La voiture n’a pas encore indiqué sa couleur,missing
+launcher:strings_editor.xml:cz_paint_accent,Accent from the car’s paint,Accent assorti à la carrosserie,missing
+launcher:strings_editor.xml:cz_paint_accent_sub,Toned so it reads in every theme,Nuancé pour rester lisible dans tous les thèmes,missing
+launcher:strings_editor.xml:cz_open_app,Model and paint,Modèle et couleur,missing
+launcher:strings_editor.xml:cz_car_app_sub,Set in the OverDrive app,Se règle dans l’appli OverDrive,missing
+launcher:strings_editor.xml:cz_open_overdrive,Open OverDrive,Ouvrir OverDrive,missing
+launcher:strings_editor.xml:cz_h_layouts,Layouts,Dispositions,missing
+launcher:strings_editor.xml:cz_custom,Custom,Personnalisée,missing
+launcher:strings_editor.xml:cz_edit,Edit,Modifier,missing
+launcher:strings_editor.xml:cz_saved,Saved layouts,Dispositions enregistrées,missing
+launcher:strings_editor.xml:cz_saved_none,None yet,Aucune pour l’instant,missing
+launcher:strings_editor.xml:cz_manage,Manage,Gérer,missing
+launcher:strings_editor.xml:cz_reset,Start over,Repartir de zéro,missing
+launcher:strings_editor.xml:cz_reset_sub,Every mode back to %1$s,Tous les modes reviennent à %1$s,missing
+launcher:strings_editor.xml:cz_reset_button,Reset,Réinitialiser,missing
+launcher:strings_editor.xml:cz_reset_confirm,Tap again to reset,Appuyez de nouveau pour réinitialiser,missing
+launcher:strings_editor.xml:cz_layouts_note,"Each mode keeps its own layout, and Glass and Clear keep their own. Add an app pane from the edit tray (View → App pane).","Chaque mode garde sa propre disposition, et les thèmes Verre et Épuré ont chacun les leurs. Ajoutez un panneau d’appli en mode édition (Vue → Panneau d’appli).",missing
+launcher:strings_editor.xml:cz_edit_home,Edit Home,Modifier l’accueil,missing
+launcher:strings_editor.xml:cz_edit_home_sub,"Add, move and resize widgets. You can also long-press Home.","Ajoutez, déplacez et redimensionnez les widgets. Vous pouvez aussi faire un appui long sur l’accueil.",missing
+launcher:strings_editor.xml:cz_edit_home_button,Edit Home,Modifier l’accueil,missing
+launcher:strings_editor.xml:cz_h_mine,My widgets,Mes widgets,missing
+launcher:strings_editor.xml:cz_mine_none,None yet,Aucun pour l’instant,missing
+launcher:strings_editor.xml:cz_builder,Widget Builder,Créateur de widgets,missing
+launcher:strings_editor.xml:cz_builder_sub,Make your own widgets in the OverDrive app,Créez vos propres widgets dans l’appli OverDrive,missing
+launcher:strings_editor.xml:cz_h_strip,Show in the top strip,Afficher dans le bandeau supérieur,missing
+launcher:strings_editor.xml:cz_strip_greeting,Greeting and place,Salutation et lieu,missing
+launcher:strings_editor.xml:cz_strip_greeting_sub,Or what’s next while driving and charging,"Ou la prochaine étape, en conduite et en recharge",missing
+launcher:strings_editor.xml:cz_strip_gear,Gear,Rapport,missing
+launcher:strings_editor.xml:cz_strip_battery,Battery and range,Batterie et autonomie,missing
+launcher:strings_editor.xml:cz_strip_temp,Outside temperature,Température extérieure,missing
+launcher:strings_editor.xml:cz_strip_sentry,Sentry,Surveillance,missing
+launcher:strings_editor.xml:cz_strip_connect,Connections,Connexions,missing
+launcher:strings_editor.xml:cz_strip_connect_sub,"Mobile data, Wi‑Fi and Bluetooth","Données mobiles, Wi‑Fi et Bluetooth",missing
+launcher:strings_editor.xml:cz_strip_note,"The clock always shows. When space runs short, connections go first, then the temperature.","L’horloge est toujours affichée. Quand la place manque, les connexions disparaissent en premier, puis la température.",missing
+launcher:strings_editor.xml:cz_bar_editor,Bar and dock,Barre et dock,missing
+launcher:strings_editor.xml:cz_bar_editor_sub,"Dock apps, car shortcuts, the climate section and BYD’s bar","Applis du dock, raccourcis de la voiture, section climatisation et barre BYD",missing
+launcher:strings_editor.xml:cz_bar_open,Open the bar editor,Ouvrir l’éditeur de barre,missing
+launcher:strings_editor.xml:cz_bar_note,Changes show in the bar at once.,Les modifications s’affichent aussitôt dans la barre.,missing
+launcher:strings_editor.xml:cz_bar_pending,The bar editor comes with OverDrive’s system bar.,L’éditeur de barre arrivera avec la barre système d’OverDrive.,missing
+launcher:strings_editor.xml:cz_clock,Clock,Horloge,missing
+launcher:strings_editor.xml:cz_clock_sub,"12- or 24-hour, or as Android has it","12 h ou 24 h, ou comme dans Android",missing
+launcher:strings_editor.xml:cz_clock_system,Android,Android,missing
+launcher:strings_editor.xml:cz_clock_12,12-hour,12 h,missing
+launcher:strings_editor.xml:cz_clock_24,24-hour,24 h,missing
+launcher:strings_editor.xml:cz_units_title,Units,Unités,missing
+launcher:strings_editor.xml:cz_units_sub,"Readings follow OverDrive’s settings for distance and tyre pressure, and the car’s own for temperature","Les valeurs suivent les réglages d’OverDrive pour la distance et la pression des pneus, et ceux de la voiture pour la température",missing
+launcher:strings_editor.xml:cz_home_role,Use OverDrive as Home,Utiliser OverDrive comme accueil,missing
+launcher:strings_editor.xml:cz_home_role_on,The Home button opens OverDrive,Le bouton Accueil ouvre OverDrive,missing
+launcher:strings_editor.xml:cz_home_role_pick,Pick OverDrive in Android’s Home settings,Choisissez OverDrive comme appli d’accueil dans les paramètres Android,missing
+launcher:strings_editor.xml:cz_home_role_off,Android’s own launcher is Home,Le lanceur d’Android sert d’accueil,missing
+launcher:strings_editor.xml:cz_home_role_manual,Pick OverDrive as Home in Android’s settings,Choisissez OverDrive comme accueil dans les paramètres Android,missing
+launcher:strings_editor.xml:cz_long_press,Long-press to edit Home,Appui long pour modifier l’accueil,missing
+launcher:strings_editor.xml:cz_long_press_sub,"Not while driving, and not on an app pane","Pas en conduite, ni sur un panneau d’appli",missing
+launcher:strings_editor.xml:cz_text_size,Text size,Taille du texte,missing
+launcher:strings_editor.xml:cz_text_size_sub,"Follows Android’s font size, up to 125 %","Suit la taille de police d’Android, jusqu’à 125 %",missing
+launcher:strings_editor.xml:cz_percent,%1$d %%,%1$d %%,missing
+launcher:strings_editor.xml:cz_hidden,Hidden apps,Applis masquées,missing
+launcher:strings_editor.xml:cz_hidden_show,Show,Afficher,missing
+launcher:strings_editor.xml:dr_search_hint,"Search apps, settings and car controls","Rechercher applis, réglages et commandes du véhicule",missing
+launcher:strings_editor.xml:dr_search_parked,Search is available when parked,La recherche est disponible en P,missing
+launcher:strings_editor.xml:dr_cat_all,All,Toutes,missing
+launcher:strings_editor.xml:dr_cat_favourites,Favourites,Favoris,missing
+launcher:strings_editor.xml:dr_cat_media,Media,Médias,missing
+launcher:strings_editor.xml:dr_cat_navigation,Navigation,Navigation,missing
+launcher:strings_editor.xml:dr_cat_car,Car,Voiture,missing
+launcher:strings_editor.xml:dr_cat_tools,Tools,Outils,missing
+launcher:strings_editor.xml:dr_sort_name,Sort A–Z,Trier A–Z,missing
+launcher:strings_editor.xml:dr_sort_used,Most used,Plus utilisées,missing
+launcher:strings_editor.xml:dr_sort_newest,Newest,Plus récentes,missing
+launcher:strings_editor.xml:dr_favourites,Favourites,Favoris,missing
+launcher:strings_editor.xml:dr_fav_hint,Drag to reorder · hold for options,Glissez pour réorganiser · maintenez pour les options,missing
+launcher:strings_editor.xml:dr_all_n,All apps · %1$d,Toutes les applis · %1$d,missing
+launcher:strings_editor.xml:dr_favourites_n,Favourites · %1$d,Favoris · %1$d,missing
+launcher:strings_editor.xml:dr_media_n,Media · %1$d,Médias · %1$d,missing
+launcher:strings_editor.xml:dr_navigation_n,Navigation · %1$d,Navigation · %1$d,missing
+launcher:strings_editor.xml:dr_car_n,Car · %1$d,Voiture · %1$d,missing
+launcher:strings_editor.xml:dr_tools_n,Tools · %1$d,Outils · %1$d,missing
+launcher:strings_editor.xml:dr_apps_n,Apps · %1$d,Applis · %1$d,missing
+launcher:strings_editor.xml:dr_in_settings,In Customise and the car,Dans Personnaliser et la voiture,missing
+launcher:strings_editor.xml:dr_hidden_title,Hidden apps · %1$d,Applis masquées · %1$d,missing
+launcher:strings_editor.xml:dr_hidden_note,Hold an app to show it again,Maintenez une appli pour l’afficher de nouveau,missing
+launcher:strings_editor.xml:dr_hidden_n,Hidden apps · %1$d · Show,Applis masquées · %1$d · Afficher,missing
+launcher:strings_editor.xml:dr_back_to_all,Back to all apps,Retour à toutes les applis,missing
+launcher:strings_editor.xml:dr_no_match,Nothing matches. Try another word.,Aucun résultat. Essayez un autre mot.,missing
+launcher:strings_editor.xml:dr_none_here,No apps here yet,Aucune appli ici pour l’instant,missing
+launcher:strings_editor.xml:dr_favourite,Add to favourites,Ajouter aux favoris,missing
+launcher:strings_editor.xml:dr_unfavourite,Remove from favourites,Retirer des favoris,missing
+launcher:strings_editor.xml:dr_add_bar,Add to bar,Ajouter à la barre,missing
+launcher:strings_editor.xml:dr_add_bar_failed,The bar is full,La barre est pleine,missing
+launcher:strings_editor.xml:dr_add_home,Add to Home,Ajouter à l’accueil,missing
+launcher:strings_editor.xml:dr_pane,Open in a pane,Ouvrir dans un panneau,missing
+launcher:strings_editor.xml:dr_pip,Open in PiP,Ouvrir en PiP,missing
+launcher:strings_editor.xml:dr_split,Open in split screen,Ouvrir en écran partagé,missing
+launcher:strings_editor.xml:dr_cluster,Show on cluster,Afficher sur le combiné,missing
+launcher:strings_editor.xml:dr_hide,Hide app,Masquer l’appli,missing
+launcher:strings_editor.xml:dr_unhide,Show app,Afficher l’appli,missing
+launcher:strings_editor.xml:dr_hidden_done,Hidden from the drawer,Masquée dans le tiroir d’applis,missing
+launcher:strings_editor.xml:dr_shown_done,Back in the drawer,De retour dans le tiroir d’applis,missing
+launcher:strings_editor.xml:dr_info,App info,Infos sur l’appli,missing
+launcher:strings_editor.xml:dr_uninstall,Uninstall,Désinstaller,missing
+launcher:strings_editor.xml:dr_tile_added,Added to Home,Ajoutée à l’accueil,missing
+launcher:strings_editor.xml:dr_tile_there,It’s already on Home,Déjà sur l’accueil,missing
+launcher:strings_editor.xml:dr_tile_no_room,No room on Home. Edit Home to make space.,Plus de place sur l’accueil. Modifiez l’accueil pour libérer de la place.,missing
+launcher:strings_editor.xml:edit_clear_fixed,"In Clear, Park and Drive are fixed screens. Charging can be edited.","Avec le thème Épuré, les écrans Stationnement et Conduite sont fixes. L’écran Recharge reste modifiable.",missing
+launcher:strings_editor.xml:dr_no_pane,This layout has no app pane. Edit Home to add one.,Cette disposition n’a pas de panneau d’appli. Modifiez l’accueil pour en ajouter un.,missing
+launcher:strings_editor.xml:dr_sc_edit,Edit Home,Modifier l’accueil,missing
+launcher:strings_editor.xml:dr_sc_climate_on,Climate on,Activer la climatisation,missing
+launcher:strings_editor.xml:dr_sc_climate_off,Climate off,Désactiver la climatisation,missing
+launcher:strings_editor.xml:dr_sc_defrost_front,Front defrost,Désembuage avant,missing
+launcher:strings_editor.xml:dr_sc_defrost_rear,Rear defrost,Désembuage arrière,missing
+launcher:strings_editor.xml:dr_sc_lock,Lock the car,Verrouiller la voiture,missing
+launcher:strings_editor.xml:dr_sc_windows,Close windows,Fermer les vitres,missing
+launcher:strings_editor.xml:dr_sc_flash,Flash the lights,Faire un appel de phares,missing
+launcher:strings_editor.xml:dr_control_sent,Sent to the car,Envoyé à la voiture,missing
+launcher:strings_editor.xml:cz_hidden_n#one,%1$d app hidden from the drawer,%1$d appli masquée dans le tiroir d’applis,missing
+launcher:strings_editor.xml:cz_hidden_n#other,%1$d apps hidden from the drawer,%1$d applis masquées dans le tiroir d’applis,missing
+launcher:strings_fixmisc.xml:sc_label,Shortcut %1$d,Raccourci %1$d,missing
+launcher:strings_fixmisc.xml:sc_title,Choose an automation,Choisir une automatisation,missing
+launcher:strings_fixmisc.xml:sc_remove,Remove from this key,Retirer de cette touche,missing
+launcher:strings_fixmisc.xml:sc_manage,Manage automations in OverDrive,Gérer les automatisations dans OverDrive,missing
+launcher:strings_fixmisc.xml:sc_off,Off,Désactivé,missing
+launcher:strings_fixmisc.xml:sc_saving,Saving…,Enregistrement…,missing
+launcher:strings_fixmisc.xml:sc_loading,Loading automations…,Chargement des automatisations…,missing
+launcher:strings_fixmisc.xml:sc_none,No automations yet,Aucune automatisation,missing
+launcher:strings_fixmisc.xml:sc_unreachable,OverDrive isn't reachable right now,OverDrive est injoignable pour le moment,missing
+launcher:strings_fixmisc.xml:sc_failed,Couldn't save: %1$s,Impossible d’enregistrer : %1$s,missing
+launcher:strings_fixmisc.xml:sc_why_unreachable,OverDrive isn't reachable,OverDrive est injoignable,missing
+launcher:strings_fixmisc.xml:sc_why_gone,that automation no longer exists,cette automatisation n’existe plus,missing
+launcher:strings_fixmisc.xml:sc_why_old,OverDrive needs an update,OverDrive doit être mis à jour,missing
+launcher:strings_fixmisc.xml:sc_why_failed,OverDrive refused it,OverDrive a refusé la modification,missing
+launcher:strings_fixmisc.xml:sc_not_driving,Shortcuts can be changed when parked,Les raccourcis se modifient en P,missing
+launcher:strings_fixmisc.xml:bar_choose_app,Choose an app for this tile,Choisir une appli pour cet emplacement,missing
+launcher:strings_fixmisc.xml:bar_sentry_armed,Sentry armed,Surveillance activée,missing
+launcher:strings_fixmisc.xml:bar_sentry_off,Sentry off,Surveillance désactivée,missing
+launcher:strings_fixmisc.xml:bar_sentry_failed,Couldn’t change Sentry,Impossible de modifier la surveillance,missing
+launcher:strings_fixux.xml:fx_edit_chip,Edit,Modifier,missing
+launcher:strings_fixux.xml:fx_open_failed,Couldn’t open it,Impossible de l’ouvrir,missing
+launcher:strings_fixux.xml:fx_edit_chip_cd,Edit and customise Home,Modifier et personnaliser l’accueil,missing
+launcher:strings_fixux.xml:fx_menu_edit,Edit home,Modifier l’accueil,missing
+launcher:strings_fixux.xml:fx_menu_customise,Customise,Personnaliser,missing
+launcher:strings_fixux.xml:fx_menu_wallpaper,Wallpaper,Fond d’écran,missing
+launcher:strings_fixux.xml:fx_menu_bar,Bar & dock,Barre et dock,missing
+launcher:strings_fixux.xml:fx_menu_parked,Available when parked,Disponible en P,missing
+launcher:strings_fixux.xml:fx_customise_home,Customise home,Personnaliser l’accueil,missing
+launcher:strings_fixux.xml:fx_clear_panel_locked,Clear’s view stays in place. Presets can move it or leave it out.,La vue du thème Épuré reste en place. Les préréglages peuvent la déplacer ou la retirer.,missing
+launcher:strings_fixux.xml:fx_presets_named,%1$s · %2$s,%1$s · %2$s,missing
+launcher:strings_fixux.xml:fx_save_layout,Save this layout,Enregistrer cette disposition,missing
+launcher:strings_fixux.xml:fx_change_app,Change app,Changer d’appli,missing
+launcher:strings_fixux.xml:fx_live_app,Live app,Appli en direct,missing
+launcher:strings_fixux.xml:fx_tag_live,Live,En direct,missing
+launcher:strings_fixux.xml:fx_live_title,Live app,Appli en direct,missing
+launcher:strings_fixux.xml:fx_live_change_title,Change the live app,Changer l’appli en direct,missing
+launcher:strings_fixux.xml:fx_layouts_note,"Each mode keeps its own layout, and Glass and Clear keep their own. Run an app live on Home from the edit tray (Live app).","Chaque mode garde sa propre disposition, et les thèmes Verre et Épuré ont chacun les leurs. Affichez une appli en direct sur l’accueil depuis le mode édition (Appli en direct).",missing
+launcher:strings_fixux.xml:fx_live_sub,Pick an app to run live on Home. It keeps running in its tile; use its tab to change it or open it full screen.,Choisissez une appli à afficher en direct sur l’accueil. Elle continue de fonctionner à son emplacement ; utilisez son onglet pour la changer ou l’ouvrir en plein écran.,missing
+launcher:strings_fixux.xml:fx_redo,Redo,Refaire,missing
+launcher:strings_fixux.xml:fx_no_room,No free space,Plus de place,missing
+launcher:strings_fixux.xml:fx_no_room_sub,"Home can shrink a card to make room for it, or you can remove one.","L’accueil peut réduire une carte pour lui faire de la place, ou vous pouvez en retirer une.",missing
+launcher:strings_fixux.xml:fx_make_room,Make room,Faire de la place,missing
+launcher:strings_fixux.xml:fx_remove_something,Remove something,Retirer un élément,missing
+launcher:strings_fixux.xml:fx_no_room_remove,Nothing can shrink enough. Remove a card to make room.,Aucune carte ne peut être assez réduite. Retirez-en une pour faire de la place.,missing
+launcher:strings_fixux.xml:fx_remove_hint,"Tap a card, then Remove.","Appuyez sur une carte, puis sur « Retirer ».",missing
+launcher:strings_fixux.xml:fx_apps_row,Apps row,Rangée d’applis,missing
+launcher:strings_fixux.xml:fx_apps_row_empty,Add apps,Ajouter des applis,missing
+launcher:strings_fixux.xml:fx_apps_row_title,Apps in this row,Applis de cette rangée,missing
+launcher:strings_fixux.xml:fx_apps_row_sub,Tap apps to add or remove them. A row holds up to eight.,Appuyez sur des applis pour les ajouter ou les retirer. Une rangée en contient huit au maximum.,missing
+launcher:strings_fixux.xml:fx_apps_row_count,%1$d of %2$d,%1$d sur %2$d,missing
+launcher:strings_fixux.xml:fx_apps_row_full,This row is full. Add another row for more apps.,Cette rangée est pleine. Ajoutez-en une autre pour plus d’applis.,missing
+launcher:strings_fixux.xml:fx_choose_apps,Choose apps,Choisir des applis,missing
+launcher:strings_fixux.xml:fx_add_apps_row,Add to apps row,Ajouter à la rangée d’applis,missing
+launcher:strings_fixux.xml:fx_shortcut,Shortcut,Raccourci,missing
+launcher:strings_fixux.xml:fx_shortcut_not_home,OverDrive can add shortcuts to Home only while it is your Home app.,OverDrive ne peut ajouter des raccourcis à l’accueil que s’il est votre appli d’accueil.,missing
+launcher:strings_fixux.xml:fx_shortcut_gone,This shortcut was removed by its app.,Ce raccourci a été retiré par son appli.,missing
+launcher:strings_fixux.xml:fx_shortcut_disabled,This shortcut was turned off by its app.,Ce raccourci a été désactivé par son appli.,missing
+launcher:strings_fixux.xml:fx_shortcut_uninstalled,Its app was uninstalled.,Son appli a été désinstallée.,missing
+launcher:strings_fixux.xml:fx_shortcut_unavailable,Its app isn’t available right now.,Son appli n’est pas disponible pour le moment.,missing
+launcher:strings_fixux.xml:fx_refuse_room,No room there. Make a card smaller or move one first.,Pas de place ici. Réduisez ou déplacez d’abord une carte.,missing
+launcher:strings_fixux.xml:fx_refuse_grow,No room to grow. Make a neighbour smaller or move it first.,Pas de place pour l’agrandir. Réduisez ou déplacez d’abord une carte voisine.,missing
+launcher:strings_fixux.xml:fx_refuse_swap,No room to swap cards of different sizes. Make room first.,Pas assez de place pour échanger des cartes de tailles différentes. Faites d’abord de la place.,missing
+launcher:strings_fixux.xml:fx_strip_battery_sub,"And the fuel, on a plug-in hybrid","Et le carburant, sur une hybride rechargeable",missing
+launcher:strings_fixux.xml:fx_strip_temp_sub,"And the cabin’s, where there’s room","Et celle de l’habitacle, s’il y a de la place",missing
+launcher:strings_fixux.xml:fx_strip_air,Air quality (PM2.5),Qualité de l’air (PM2.5),missing
+launcher:strings_fixux.xml:fx_strip_air_sub,"Inside and outside: green good, amber moderate, red poor","Intérieur et extérieur : vert bonne, orange moyenne, rouge mauvaise",missing
+launcher:strings_fixux.xml:fx_strip_note,"The clock and date always show. When space runs short, connections go first, and the temperature and air quality go last.","L’horloge et la date sont toujours affichées. Quand la place manque, les connexions disparaissent en premier, la température et la qualité de l’air en dernier.",missing
+launcher:strings_mainsync.xml:wv_seats_geometry_read_only,Seat movement unavailable,Mouvement du siège indisponible,missing
+launcher:strings_odmap.xml:panes_od_map,OverDrive Map,Carte OverDrive,missing
+launcher:strings_odmap.xml:dr_map_pane,Map in a pane,Carte dans un panneau,missing
+launcher:strings_odmap.xml:dr_map_pip,Map in PiP,Carte en PiP,missing
+launcher:strings_odmap.xml:dr_map_split,Map in split screen,Carte en écran partagé,missing
+launcher:strings_panes.xml:panes_tab_live,%1$s · live in pane,%1$s · en direct dans le panneau,missing
+launcher:strings_panes.xml:panes_tab_floating,%1$s · floating,%1$s · fenêtre flottante,missing
+launcher:strings_panes.xml:panes_choose_title,Choose an app for this pane,Choisir une appli pour ce panneau,missing
+launcher:strings_panes.xml:panes_choose_hint,It keeps running here while you use the rest of the car,Elle continue de fonctionner ici pendant que vous utilisez le reste de la voiture,missing
+launcher:strings_panes.xml:panes_opening,Opening %1$s…,Ouverture de %1$s…,missing
+launcher:strings_panes.xml:panes_returning,Bringing %1$s back…,Retour de %1$s…,missing
+launcher:strings_panes.xml:panes_closed,%1$s closed,%1$s fermé,missing
+launcher:strings_panes.xml:panes_stopped,%1$s stopped,%1$s s’est arrêté,missing
+launcher:strings_panes.xml:panes_no_window,%1$s didn’t open,%1$s ne s’est pas ouvert,missing
+launcher:strings_panes.xml:panes_full_screen,%1$s is open full screen,%1$s est ouvert en plein écran,missing
+launcher:strings_panes.xml:panes_other_pane,%1$s is in another pane,%1$s est dans un autre panneau,missing
+launcher:strings_panes.xml:panes_opened_elsewhere,%1$s opened full screen instead,%1$s s’est ouvert en plein écran à la place,missing
+launcher:strings_panes.xml:panes_refused,%1$s can’t run in a pane,%1$s ne peut pas s’exécuter dans un panneau,missing
+launcher:strings_panes.xml:panes_refused_hint,Android doesn’t allow it on a second display,Android ne l’autorise pas sur un second écran,missing
+launcher:strings_panes.xml:panes_not_installed,That app isn’t installed,Cette appli n’est pas installée,missing
+launcher:strings_panes.xml:panes_failed,This pane couldn’t start,Ce panneau n’a pas pu démarrer,missing
+launcher:strings_panes.xml:panes_waiting,Waiting for OverDrive,En attente d’OverDrive,missing
+launcher:strings_panes.xml:panes_waiting_hint,Apps in panes run in the OverDrive app,Les applis des panneaux s’exécutent dans l’appli OverDrive,missing
+launcher:strings_panes.xml:panes_unsupported,Panes need Android 10 or later,Les panneaux nécessitent Android 10 ou version ultérieure,missing
+launcher:strings_panes.xml:panes_typing,Typing in %1$s,Saisie dans %1$s,missing
+launcher:strings_panes.xml:panes_open_again,Open again,Rouvrir,missing
+launcher:strings_panes.xml:panes_bring_here,Bring it here,Ramener ici,missing
+launcher:strings_panes.xml:panes_open_full,Open full screen,Ouvrir en plein écran,missing
+launcher:strings_panes.xml:panes_choose_other,Choose another app,Choisir une autre appli,missing
+launcher:strings_panes.xml:panes_retry,Try again,Réessayer,missing
+launcher:strings_panes.xml:panes_change_app,Change app,Changer d’appli,missing
+launcher:strings_panes.xml:panes_make_full,Full screen,Plein écran,missing
+launcher:strings_panes.xml:panes_make_float,Float over home,Faire flotter sur l’accueil,missing
+launcher:strings_panes.xml:panes_make_split,Put in split screen,Mettre en écran partagé,missing
+launcher:strings_panes.xml:panes_swap,Swap sides,Inverser les côtés,missing
+launcher:strings_panes.xml:panes_close,Close,Fermer,missing
+launcher:strings_panes.xml:panes_exit_split,Leave split screen,Quitter l’écran partagé,missing
+launcher:strings_panes.xml:panes_back,Back,Retour,missing
+launcher:strings_panes.xml:cd_panes_divider,"Split divider. Drag to resize, tap for options","Séparateur d’écran partagé. Glissez pour redimensionner, appuyez pour les options",missing
+launcher:strings_panes.xml:cd_panes_tab,Pane options,Options du panneau,missing
+launcher:strings_panes.xml:cd_panes_float_bar,Floating app. Drag to move,Appli flottante. Glissez pour la déplacer,missing
+launcher:strings_panes.xml:cd_panes_resize,Resize,Redimensionner,missing
+launcher:strings_panes.xml:cd_panes_expand,Full screen,Plein écran,missing
+launcher:strings_panes.xml:cd_panes_close,Close,Fermer,missing
+launcher:strings_panes.xml:cd_panes_dock,Put in split screen,Mettre en écran partagé,missing
+launcher:strings_polish.xml:cz_licences,Licences,Licences,missing
+launcher:strings_polish.xml:cz_licences_sub,"Fonts, car models and open-source software in the launcher","Polices, modèles de voitures et logiciels open source du lanceur",missing
+launcher:strings_polish.xml:cz_licences_open,View,Afficher,missing
+launcher:strings_units.xml:units_mph,mph,mph,missing
+launcher:strings_units.xml:units_at_driving_mi,%1$d mi at your driving,%1$d mi selon votre conduite,missing
+launcher:strings_units.xml:units_cd_fuel_mi,"fuel %1$d percent, %2$d miles","carburant %1$d pour cent, %2$d miles",missing
+launcher:strings_units.xml:units_distance,Distance and speed,Distance et vitesse,missing
+launcher:strings_units.xml:units_km,"Kilometres and km/h, OverDrive’s Trips setting","Kilomètres et km/h, réglage Trajets d’OverDrive",missing
+launcher:strings_units.xml:units_miles,"Miles and mph, OverDrive’s Trips setting","Miles et mph, réglage Trajets d’OverDrive",missing
+launcher:strings_units.xml:units_temperature,Temperature,Température,missing
+launcher:strings_units.xml:units_temperature_sub,As the car’s own climate shows it,Comme l’affiche la climatisation de la voiture,missing
+launcher:strings_units.xml:units_tyres,Tyre pressure,Pression des pneus,missing
+launcher:strings_units.xml:units_tyres_core,"%1$s, OverDrive’s tyre setting","%1$s, réglage des pneus d’OverDrive",missing
+launcher:strings_units.xml:units_tyres_card,"%1$s, picked on the Tyres card","%1$s, choisi sur la carte Pneus",missing
+launcher:strings_widgets.xml:wv_nav_road_in,%1$s in %2$s,%1$s dans %2$s,missing
+launcher:strings_widgets.xml:wv_nav_arrive,Arrive %1$s,Arrivée %1$s,missing
+launcher:strings_widgets.xml:wv_seat_failed,The seat didn't move,Le siège n’a pas bougé,missing
+launcher:strings_widgets.xml:wv_parked_at,Parked at %1$s,Stationné à %1$s,missing
+launcher:strings_widgets.xml:wv_parked,Parked,Stationné,missing
+launcher:strings_widgets.xml:wv_outside,%1$d°,%1$d°,missing
+launcher:strings_widgets.xml:wv_listener_name,OverDrive Launcher media and navigation,Médias et navigation d’OverDrive Launcher,missing
+launcher:strings.xml:app_name,OverDrive Launcher,OverDrive Launcher,check
+launcher:strings.xml:brand_short,OD,OD,

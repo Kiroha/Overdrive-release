@@ -1,0 +1,1031 @@
+﻿where,english,translation (es),status,id
+Launcher,Good morning,Buenos días,,launcher:strings.xml:greet_morning
+Launcher,Good afternoon,Buenas tardes,,launcher:strings.xml:greet_afternoon
+Launcher,Good evening,Buenas tardes,,launcher:strings.xml:greet_evening
+Launcher,Good night,Buenas noches,,launcher:strings.xml:greet_night
+Launcher,Connecting…,Conectando…,,launcher:strings.xml:strip_connecting
+Launcher,Car offline,Vehículo sin conexión,,launcher:strings.xml:strip_offline
+Launcher,Charging to %1$d%%,Cargando hasta el %1$d %%,,launcher:strings.xml:strip_charging_to
+Launcher,Gear %1$s,Marcha %1$s,,launcher:strings.xml:cd_gear
+Launcher,Battery %1$s,Batería %1$s,,launcher:strings.xml:cd_battery
+Launcher,Outside %1$s,Exterior %1$s,,launcher:strings.xml:cd_outside
+Launcher,Sentry,Centinela,,launcher:strings.xml:cd_sentry
+Launcher,Connections,Conexiones,,launcher:strings.xml:cd_connectivity
+Launcher,Battery,Batería,,launcher:strings.xml:w_battery
+Launcher,Climate,Climatización,,launcher:strings.xml:w_climate
+Launcher,Music,Música,,launcher:strings.xml:w_music
+Launcher,Departure,Salida,,launcher:strings.xml:w_departure
+Launcher,Sentry,Centinela,,launcher:strings.xml:w_sentry
+Launcher,Last trip,Último viaje,,launcher:strings.xml:w_trip
+Launcher,Charging,Carga,,launcher:strings.xml:w_charging
+Launcher,This session,Esta sesión,,launcher:strings.xml:w_session
+Launcher,While you wait,Mientras esperas,,launcher:strings.xml:w_wait
+Launcher,Charge target,Objetivo de carga,,launcher:strings.xml:w_target
+Launcher,Speed,Velocidad,,launcher:strings.xml:w_speed
+Launcher,Power,Potencia,,launcher:strings.xml:w_power
+Launcher,Drive,Conducción,,launcher:strings.xml:w_drive
+Launcher,Dynamics,Dinámica,,launcher:strings.xml:w_dynamics
+Launcher,RoadSense,RoadSense,,launcher:strings.xml:w_roadsense
+Launcher,Controls,Controles,,launcher:strings.xml:w_controls
+Launcher,Shortcuts,Atajos,,launcher:strings.xml:w_shortcuts
+Launcher,Seats,Asientos,,launcher:strings.xml:w_seats
+Launcher,My car,Mi vehículo,,launcher:strings.xml:w_hero
+Launcher,Drive view,Vista de conducción,,launcher:strings.xml:w_scene
+Launcher,App pane,Panel de app,,launcher:strings.xml:w_pane
+Launcher,My widget,Mi widget,,launcher:strings.xml:w_custom
+Launcher,Studio,Estudio,,launcher:strings.xml:preset_studio
+Launcher,Focus,Enfoque,,launcher:strings.xml:preset_focus
+Launcher,Dashboard,Tablero,,launcher:strings.xml:preset_dashboard
+Launcher,Media,Multimedia,,launcher:strings.xml:preset_media
+Launcher,Minimal,Mínimo,,launcher:strings.xml:preset_minimal
+Launcher,Layout %1$d,Diseño %1$d,,launcher:strings.xml:layout_saved_default
+Launcher,DC charging,Carga en CC,,launcher:strings.xml:c_dc_charging
+Launcher,AC charging,Carga en CA,,launcher:strings.xml:c_ac_charging
+Launcher,12 V healthy,12 V en buen estado,,launcher:strings.xml:c_12v_ok
+Launcher,12 V low,12 V baja,,launcher:strings.xml:c_12v_low
+Launcher,%1$s km at your driving,%1$s km según tu conducción,,launcher:strings.xml:c_at_driving
+Launcher,Cells %1$s V,Celdas %1$s V,,launcher:strings.xml:c_cells
+Launcher,Pack %1$s°,Batería %1$s°,,launcher:strings.xml:c_pack
+Launcher,SOH %1$s%%,SOH %1$s %%,,launcher:strings.xml:c_soh
+Launcher,On · Auto,Encendida · Auto,,launcher:strings.xml:c_on_auto
+Launcher,On,Encendida,,launcher:strings.xml:c_on
+Launcher,Off,Apagada,,launcher:strings.xml:c_off
+Launcher,Cabin %1$s°,Habitáculo %1$s°,,launcher:strings.xml:c_cabin
+Launcher,Outside %1$s°,Exterior %1$s°,,launcher:strings.xml:c_outside
+Launcher,Scheduled,Programada,,launcher:strings.xml:c_scheduled
+Launcher,Not set,Sin programar,,launcher:strings.xml:c_not_scheduled
+Launcher,tomorrow,mañana,,launcher:strings.xml:c_tomorrow
+Launcher,today,hoy,,launcher:strings.xml:c_today
+Launcher,Battery warm,Batería precalentada,,launcher:strings.xml:c_battery_warm
+Launcher,Armed,Armado,,launcher:strings.xml:c_armed
+Launcher,Off,Desactivado,,launcher:strings.xml:c_disarmed
+Launcher,%1$d events today · clip saved,%1$d eventos hoy · clip guardado,,launcher:strings.xml:c_events_today
+Launcher,No events today,Sin eventos hoy,,launcher:strings.xml:c_no_events
+Launcher,Today %1$s,"Hoy, %1$s",,launcher:strings.xml:c_today_at
+Launcher,%1$d min,%1$d min,,launcher:strings.xml:c_minutes
+Launcher,Regen %1$s kWh,Regeneración %1$s kWh,,launcher:strings.xml:c_regen_kwh
+Launcher,min to %1$d%%,min para el %1$d %%,,launcher:strings.xml:c_min_to
+Launcher,%1$s km so far · %2$s kWh · %3$s,%1$s km hasta ahora · %2$s kWh · %3$s,,launcher:strings.xml:c_so_far
+Launcher,Started %1$s,Desde las %1$s,,launcher:strings.xml:c_started
+Launcher,Peak power,Potencia máxima,,launcher:strings.xml:c_peak_power
+Launcher,Battery,Batería,,launcher:strings.xml:c_battery
+Launcher,Added,Cargado,,launcher:strings.xml:c_added
+Launcher,Cost so far,Coste acumulado,,launcher:strings.xml:c_cost
+Launcher,Range added,Autonomía ganada,,launcher:strings.xml:c_range_added
+Launcher,Climate on,Climatización encendida,,launcher:strings.xml:c_climate_on
+Launcher,Battery warm %1$s°,Batería precalentada a %1$s°,,launcher:strings.xml:c_battery_warm_t
+Launcher,Sentry armed,Centinela armado,,launcher:strings.xml:c_sentry_armed
+Launcher,Reached by %1$s,Listo para las %1$s,,launcher:strings.xml:c_reached_by
+Launcher,Then keep cabin at %1$s°,Luego mantiene el habitáculo a %1$s°,,launcher:strings.xml:c_keep_cabin
+Launcher,until you’re back,hasta que vuelvas,,launcher:strings.xml:c_until_back
+Launcher,km/h,km/h,,launcher:strings.xml:c_kmh
+Launcher,ACC %1$d,ACC %1$d,,launcher:strings.xml:c_acc
+Launcher,Regen,Regeneración,,launcher:strings.xml:c_regen
+Launcher,Drive,Tracción,,launcher:strings.xml:c_drive
+Launcher,Now,Ahora,,launcher:strings.xml:c_now
+Launcher,Bluetooth,Bluetooth,,launcher:strings.xml:c_bluetooth
+Launcher,BT,BT,,launcher:strings.xml:c_bt
+Launcher,Nothing playing,No se está reproduciendo nada,,launcher:strings.xml:c_nothing_playing
+Launcher,No data yet,Aún no hay datos,,launcher:strings.xml:c_no_data
+Launcher,%1$s kW in,Carga a %1$s kW,,launcher:strings.xml:c_kw_in
+Launcher,Locked,Bloqueado,,launcher:strings.xml:h_locked
+Launcher,Unlocked,Desbloqueado,,launcher:strings.xml:h_unlocked
+Launcher,· windows closed,· ventanillas cerradas,,launcher:strings.xml:h_windows_closed
+Launcher,· windows open,· ventanillas abiertas,,launcher:strings.xml:h_windows_open
+Launcher,Mirrors,Espejos,,launcher:strings.xml:h_mirrors
+Launcher,folded,plegados,,launcher:strings.xml:h_folded
+Launcher,open,desplegados,,launcher:strings.xml:h_unfolded
+Launcher,bar · %1$s°,bar · %1$s°,,launcher:strings.xml:h_tyre
+Launcher,bar,bar,,launcher:strings.xml:h_tyre_no_temp
+Launcher,Maps · live in pane,Mapas · en directo en el panel,,launcher:strings.xml:pane_maps
+Launcher,An app opens here,Aquí se abre una app,,launcher:strings.xml:pane_empty
+Launcher,Drive view,Vista de conducción,,launcher:strings.xml:scene_title
+Launcher,Blind spot · left,Ángulo muerto · izquierda,,launcher:strings.xml:scene_blind_left
+Launcher,Blind spot · right,Ángulo muerto · derecha,,launcher:strings.xml:scene_blind_right
+Launcher,Back,Atrás,,launcher:strings.xml:cd_back
+Launcher,Home,Inicio,,launcher:strings.xml:cd_home
+Launcher,Recent apps,Apps recientes,,launcher:strings.xml:cd_recents
+Launcher,Split screen,Pantalla dividida,,launcher:strings.xml:cd_split
+Launcher,All apps,Todas las apps,,launcher:strings.xml:cd_apps
+Launcher,Maps,Mapas,,launcher:strings.xml:cd_maps
+Launcher,Music,Música,,launcher:strings.xml:cd_music
+Launcher,Phone,Teléfono,,launcher:strings.xml:cd_phone
+Launcher,Cameras,Cámaras,,launcher:strings.xml:cd_camera
+Launcher,OverDrive,OverDrive,,launcher:strings.xml:cd_overdrive
+Launcher,Lower %1$s temperature,Bajar la temperatura del %1$s,,launcher:strings.xml:cd_temp_down
+Launcher,Raise %1$s temperature,Subir la temperatura del %1$s,,launcher:strings.xml:cd_temp_up
+Launcher,driver,conductor,,launcher:strings.xml:cd_driver
+Launcher,passenger,acompañante,,launcher:strings.xml:cd_passenger
+Launcher,Fan,Ventilador,,launcher:strings.xml:cd_fan
+Launcher,Seat heat,Calefacción del asiento,,launcher:strings.xml:cd_seat_heat
+Launcher,Front defrost,Desempañado delantero,,launcher:strings.xml:cd_defrost_front
+Launcher,Rear defrost,Desempañado trasero,,launcher:strings.xml:cd_defrost_rear
+Launcher,Recirculation,Recirculación,,launcher:strings.xml:cd_recirc
+Launcher,Split screen comes with app panes,La pantalla dividida llegará con los paneles de apps,,launcher:strings.xml:split_unavailable
+Launcher,Available when parked,Disponible con el vehículo estacionado,,launcher:strings.xml:driving_lock
+Launcher,The car didn’t accept that,El vehículo no aceptó la orden,,launcher:strings.xml:command_rejected
+Launcher,Car controls are not connected,No hay conexión con los controles del vehículo,,launcher:strings.xml:command_unavailable
+Launcher,Choose a photo,Elige una foto,,launcher:strings.xml:photo_pick_title
+Launcher,No photos found,No se encontraron fotos,,launcher:strings.xml:photo_none
+Launcher,"Copy pictures to a USB stick or to the car’s storage (DCIM, Pictures or Download) and they show up here.","Copia fotos en una memoria USB o en el almacenamiento del vehículo (carpetas DCIM, Pictures o Download) y aparecerán aquí.",,launcher:strings.xml:photo_none_hint
+Launcher,Couldn’t use that photo,No se pudo usar esa foto,,launcher:strings.xml:photo_failed
+Launcher,Couldn’t use that photo. Try another one.,No se pudo usar esa foto. Prueba con otra.,,launcher:strings.xml:photo_failed_retry
+Launcher,Allow photo access to choose a wallpaper,Permite el acceso a las fotos para elegir un fondo de pantalla,,launcher:strings.xml:photo_permission
+Launcher,Looking for photos…,Buscando fotos…,,launcher:strings.xml:photo_loading
+Launcher,OverDrive Launcher needs access to the photos on this car to show them here.,OverDrive Launcher necesita acceder a las fotos guardadas en este vehículo para mostrarlas aquí.,,launcher:strings.xml:photo_ask
+Launcher,Allow photo access,Permitir acceso a las fotos,,launcher:strings.xml:photo_allow
+Launcher,"Photo access is off. In Android’s settings for OverDrive Launcher, allow Photos and media (or Files and media), then come back here.","El acceso a las fotos está desactivado. En Ajustes de Android → OverDrive Launcher → Permisos, permite «Fotos y videos» (o «Archivos y contenido multimedia») y vuelve aquí.",,launcher:strings.xml:photo_denied
+Launcher,Open settings,Abrir ajustes,,launcher:strings.xml:photo_open_settings
+Launcher,Android’s settings didn’t open on this car.,No se pudieron abrir los ajustes de Android en este vehículo.,,launcher:strings.xml:photo_settings_failed
+Launcher,Setting your photo…,Aplicando la foto…,,launcher:strings.xml:photo_setting
+Launcher,Browse files,Explorar archivos,,launcher:strings.xml:photo_browse_files
+Launcher,Browse photos,Explorar fotos,,launcher:strings.xml:photo_browse_photos
+Launcher,Open %1$s,Abrir %1$s,,launcher:strings.xml:photo_browse_app
+Launcher,the picker,el selector,,launcher:strings.xml:photo_picker_generic
+Launcher,No photo came back from %1$s. Pick one here instead.,No se recibió ninguna foto desde %1$s. Elige una aquí.,,launcher:strings.xml:photo_nothing_back
+Launcher,%1$s didn’t open. Pick a photo here instead.,No se pudo abrir %1$s. Elige una foto aquí.,,launcher:strings.xml:photo_cant_open
+Launcher,Apps,Apps,,launcher:strings.xml:drawer_title
+Launcher,Search apps,Buscar apps,,launcher:strings.xml:drawer_search_hint
+Launcher,No apps found,No se encontraron apps,,launcher:strings.xml:drawer_empty
+Launcher,Favourite: %1$s,Favorito: %1$s,,launcher:strings.xml:drawer_favorite
+Launcher,Close,Cerrar,,launcher:strings.xml:action_close
+Launcher,Couldn’t open this app,No se pudo abrir esta app,,launcher:strings.xml:launch_failed
+Launcher,App not available,App no disponible,,launcher:strings.xml:app_unavailable
+Launcher,Climate,Climatización,,launcher:strings_bar.xml:bar_climate_title
+Launcher,Driver,Conductor,,launcher:strings_bar.xml:bar_climate_driver
+Launcher,Temperature,Temperatura,,launcher:strings_bar.xml:bar_climate_temperature
+Launcher,Passenger,Acompañante,,launcher:strings_bar.xml:bar_climate_passenger
+Launcher,Fan,Ventilador,,launcher:strings_bar.xml:bar_climate_fan
+Launcher,Face,Cara,,launcher:strings_bar.xml:bar_climate_face
+Launcher,Feet,Pies,,launcher:strings_bar.xml:bar_climate_feet
+Launcher,Windscreen,Parabrisas,,launcher:strings_bar.xml:bar_climate_windscreen
+Launcher,Auto,Auto,,launcher:strings_bar.xml:bar_climate_auto
+Launcher,Sync,Sincronizar,,launcher:strings_bar.xml:bar_climate_sync
+Launcher,A/C,A/C,,launcher:strings_bar.xml:bar_climate_ac
+Launcher,Recirc,Recircular,,launcher:strings_bar.xml:bar_climate_recirc
+Launcher,Vent only,Solo ventilador,,launcher:strings_bar.xml:bar_climate_vent_only
+Launcher,Driver seat,Asiento conductor,,launcher:strings_bar.xml:bar_climate_driver_seat
+Launcher,Passenger seat,Asiento acompañante,,launcher:strings_bar.xml:bar_climate_passenger_seat
+Launcher,Heat,Calor,,launcher:strings_bar.xml:bar_climate_heat
+Launcher,Cool,Frío,,launcher:strings_bar.xml:bar_climate_cool
+Launcher,Steering heat,Calefacción del volante,,launcher:strings_bar.xml:bar_climate_steering
+Launcher,Front defrost,Desempañado delantero,,launcher:strings_bar.xml:bar_climate_defrost_front
+Launcher,Rear defrost,Desempañado trasero,,launcher:strings_bar.xml:bar_climate_defrost_rear
+Launcher,Open BYD climate,Abrir climatización de BYD,,launcher:strings_bar.xml:bar_climate_open_oem
+Launcher,Start the car to change climate settings. Turning off always works. Items the car doesn’t report show as unavailable.,Enciende el vehículo para cambiar la climatización. Lo que esté encendido siempre se puede apagar. Las opciones sin datos del vehículo aparecen como no disponibles.,,launcher:strings_bar.xml:bar_climate_note
+Launcher,On,Encendido,,launcher:strings_bar.xml:bar_climate_on
+Launcher,Off,Apagado,,launcher:strings_bar.xml:bar_climate_off
+Launcher,Sync off,Sin sincronizar,,launcher:strings_bar.xml:bar_climate_sync_off
+Launcher,Sync on,Sincronizado,,launcher:strings_bar.xml:bar_climate_sync_on
+Launcher,Not reported,Sin datos,,launcher:strings_bar.xml:bar_climate_unknown
+Launcher,Bar & dock,Barra y dock,,launcher:strings_bar.xml:bar_edit_title
+Launcher,Drag items into the bar below · hold to reorder · tap to remove,Arrastra elementos a la barra de abajo · mantén pulsado para reordenar · toca para quitar,,launcher:strings_bar.xml:bar_edit_hint
+Launcher,Reset,Restablecer,,launcher:strings_bar.xml:bar_edit_reset
+Launcher,Done,Listo,,launcher:strings_bar.xml:bar_edit_done
+Launcher,Shortcuts,Atajos,,launcher:strings_bar.xml:bar_edit_shortcuts
+Launcher,Climate in the bar,Climatización en la barra,,launcher:strings_bar.xml:bar_edit_climate
+Launcher,Minimal,Mínimo,,launcher:strings_bar.xml:bar_edit_climate_minimal
+Launcher,Balanced,Equilibrado,,launcher:strings_bar.xml:bar_edit_climate_balanced
+Launcher,Full,Completo,,launcher:strings_bar.xml:bar_edit_climate_full
+Launcher,Both temperatures,Las dos temperaturas,,launcher:strings_bar.xml:bar_edit_climate_minimal_desc
+Launcher,Both temperatures · fan · seat heat · defrost · recirculation,Las dos temperaturas · ventilador · calefacción de los asientos · desempañado · recirculación,,launcher:strings_bar.xml:bar_edit_climate_balanced_desc
+Launcher,"Balanced, plus A/C, steering heat and the passenger’s seat, as room allows","Todo lo de «Equilibrado», más A/C, calefacción del volante y el asiento del acompañante, si hay espacio",,launcher:strings_bar.xml:bar_edit_climate_full_desc
+Launcher,The driver’s temperature,La temperatura del conductor,,launcher:strings_bar.xml:bar_edit_climate_minimal_desc_clear
+Launcher,The driver’s temperature · fan · seat heat,La temperatura del conductor · ventilador · calefacción de los asientos,,launcher:strings_bar.xml:bar_edit_climate_balanced_desc_clear
+Launcher,"Balanced, plus defrost, recirculation, A/C and more, as room allows","Todo lo de «Equilibrado», más desempañado, recirculación, A/C y otras opciones, si hay espacio",,launcher:strings_bar.xml:bar_edit_climate_full_desc_clear
+Launcher,Climate zones,Zonas de climatización,,launcher:strings_bar.xml:bar_edit_zones
+Launcher,Auto,Auto,,launcher:strings_bar.xml:bar_edit_zones_auto
+Launcher,Single,Una zona,,launcher:strings_bar.xml:bar_edit_zones_single
+Launcher,Dual,Dos zonas,,launcher:strings_bar.xml:bar_edit_zones_dual
+Launcher,"Driver and passenger, until the car says otherwise","Conductor y acompañante, salvo que el vehículo indique otra cosa",,launcher:strings_bar.xml:bar_edit_zones_auto_default
+Launcher,From the car: one temperature,Según el vehículo: una temperatura,,launcher:strings_bar.xml:bar_edit_zones_auto_car_single
+Launcher,From the car: driver and passenger,Según el vehículo: conductor y acompañante,,launcher:strings_bar.xml:bar_edit_zones_auto_car_dual
+Launcher,From the car model: one temperature,Según el modelo: una temperatura,,launcher:strings_bar.xml:bar_edit_zones_auto_model
+Launcher,One temperature for the whole cabin,Una sola temperatura para todo el habitáculo,,launcher:strings_bar.xml:bar_edit_zones_single_desc
+Launcher,Driver and passenger temperatures,Una temperatura para el conductor y otra para el acompañante,,launcher:strings_bar.xml:bar_edit_zones_dual_desc
+Launcher,Navigation keys,Botones de navegación,,launcher:strings_bar.xml:bar_edit_nav
+Launcher,Bar,Barra,,launcher:strings_bar.xml:bar_edit_bar
+Launcher,Replace BYD’s bar,Reemplazar barra de BYD,,launcher:strings_bar.xml:bar_edit_replace
+Launcher,Our bar takes its place on every screen,La barra de OverDrive ocupa su lugar en todas las pantallas,,launcher:strings_bar.xml:bar_edit_replace_desc
+Launcher,Hide BYD’s bar,Ocultar barra de BYD,,launcher:strings_bar.xml:bar_edit_hide
+Launcher,Restored automatically if OverDrive stops,Vuelve a aparecer sola si OverDrive se detiene,,launcher:strings_bar.xml:bar_edit_hide_desc
+Launcher,Auto-hide in full-screen apps,Ocultar automáticamente en pantalla completa,,launcher:strings_bar.xml:bar_edit_autohide
+Launcher,"Video, camera, CarPlay","Video, cámara, CarPlay",,launcher:strings_bar.xml:bar_edit_autohide_desc
+Launcher,Size,Tamaño,,launcher:strings_bar.xml:bar_edit_size
+Launcher,Bigger targets while driving,Botones más grandes al conducir,,launcher:strings_bar.xml:bar_edit_size_desc
+Launcher,Repair BYD bar,Reparar barra de BYD,,launcher:strings_bar.xml:bar_edit_repair
+Launcher,Clears settings other apps left behind,Borra los ajustes que dejaron otras apps,,launcher:strings_bar.xml:bar_edit_repair_desc
+Launcher,Check & repair,Revisar y reparar,,launcher:strings_bar.xml:bar_edit_repair_button
+Launcher,Dock · %1$d apps,Dock · %1$d apps,,launcher:strings_bar.xml:bar_edit_dock_count
+Launcher,Climate · %1$s,Clima · %1$s,,launcher:strings_bar.xml:bar_edit_climate_chip
+Launcher,Add app,Añadir app,,launcher:strings_bar.xml:bar_edit_add
+Launcher,Not available yet,Aún no disponible,,launcher:strings_bar.xml:bar_edit_not_available
+Launcher,Not yet on this head unit,Aún no disponible en esta unidad central,,launcher:strings_bar.xml:bar_edit_not_here
+Launcher,OverDrive isn’t running: the bar shows on home only,OverDrive no se está ejecutando: la barra solo se muestra en la pantalla de inicio,,launcher:strings_bar.xml:bar_edit_core_missing
+Launcher,On every screen · BYD’s bar hidden,En todas las pantallas · barra de BYD oculta,,launcher:strings_bar.xml:bar_edit_status_up
+Launcher,On every screen · covering BYD’s bar,En todas las pantallas · encima de la barra de BYD,,launcher:strings_bar.xml:bar_edit_status_covered
+Launcher,Starting…,Iniciando…,,launcher:strings_bar.xml:bar_edit_status_waiting
+Launcher,Paused: BYD’s bar is back until the launcher answers again,En pausa: se muestra la barra de BYD hasta que el launcher vuelva a responder,,launcher:strings_bar.xml:bar_edit_status_suspended
+Launcher,Couldn’t start: BYD’s bar stays,No se pudo iniciar: se mantiene la barra de BYD,,launcher:strings_bar.xml:bar_edit_status_failed
+Launcher,On home only,Solo en Inicio,,launcher:strings_bar.xml:bar_edit_status_off
+Launcher,Choose an app for the dock,Elige una app para el dock,,launcher:strings_bar.xml:bar_edit_pick_app
+Launcher,Back,Atrás,,launcher:strings_bar.xml:bar_key_back
+Launcher,Home,Inicio,,launcher:strings_bar.xml:bar_key_home
+Launcher,Recents,Recientes,,launcher:strings_bar.xml:bar_key_recents
+Launcher,Split,Dividir,,launcher:strings_bar.xml:bar_key_split
+Launcher,App drawer,Cajón de apps,,launcher:strings_bar.xml:bar_key_drawer
+Launcher,Screen off,Apagar pantalla,,launcher:strings_bar.xml:bar_key_screen_off
+Launcher,Screen off isn’t available on this head unit,No se puede apagar la pantalla en esta unidad central,,launcher:strings_bar.xml:bar_screen_off_unavailable
+Launcher,Lock / unlock,Bloqueo de puertas,,launcher:strings_bar.xml:bar_sc_lock
+Launcher,Front defrost,Desempañado delantero,,launcher:strings_bar.xml:bar_sc_defrost_front
+Launcher,Rear defrost,Desempañado trasero,,launcher:strings_bar.xml:bar_sc_defrost_rear
+Launcher,Sentry,Centinela,,launcher:strings_bar.xml:bar_sc_sentry
+Launcher,Drive mode,Modo de conducción,,launcher:strings_bar.xml:bar_sc_drive_mode
+Launcher,Charge port,Puerto de carga,,launcher:strings_bar.xml:bar_sc_charge_port
+Launcher,Rotate screen,Girar pantalla,,launcher:strings_bar.xml:bar_sc_rotate
+Launcher,360 view,Vista 360,,launcher:strings_bar.xml:bar_sc_360
+Launcher,Steering heat,Calefacción del volante,,launcher:strings_bar.xml:bar_sc_steering
+Launcher,Seat memory,Memoria de asientos,,launcher:strings_bar.xml:bar_sc_seat_memory
+Launcher,Split current app,App actual en pantalla dividida,,launcher:strings_bar.xml:bar_sc_split
+Launcher,Routine…,Rutina…,,launcher:strings_bar.xml:bar_sc_routine
+Launcher,Nothing to repair: BYD’s bar settings are as they should be,No hay nada que reparar: los ajustes de la barra de BYD están bien,,launcher:strings_bar.xml:bar_repair_nothing
+Launcher,Repaired: BYD’s bar settings are back to normal,Reparado: los ajustes de la barra de BYD ya están bien,,launcher:strings_bar.xml:bar_repair_fixed
+Launcher,Couldn’t repair everything; restart the head unit and try again,No se pudo reparar todo. Reinicia la unidad central e inténtalo de nuevo.,,launcher:strings_bar.xml:bar_repair_failed
+Launcher,Repair isn’t needed on this head unit,Esta unidad central no necesita reparación,,launcher:strings_bar.xml:bar_repair_unsupported
+Launcher,"OverDrive isn’t running, so the bar can’t be checked",OverDrive no se está ejecutando: no se puede revisar la barra,,launcher:strings_bar.xml:bar_repair_no_core
+Launcher,Checking…,Revisando…,,launcher:strings_bar.xml:bar_repair_running
+Launcher,Notices and credits,Avisos y créditos,,launcher:strings_bundle.xml:bundle_notices_title
+Launcher,Close,Cerrar,,launcher:strings_bundle.xml:bundle_notices_close
+Launcher,Loading…,Cargando…,,launcher:strings_bundle.xml:bundle_notices_loading
+Launcher,Blind spot · both sides,Ángulo muerto · ambos lados,,launcher:strings_drive.xml:drive_blind_both
+Launcher,Ready,Listo,,launcher:strings_drive.xml:drive_ready
+Launcher,ACC %1$s,ACC %1$s,,launcher:strings_drive.xml:drive_acc
+Launcher,ACC %1$s · lane,ACC %1$s · carril,,launcher:strings_drive.xml:drive_acc_lane
+Launcher,Lane assist,Asistente de carril,,launcher:strings_drive.xml:drive_lane
+Launcher,Windows closed,Ventanillas cerradas,,launcher:strings_drive.xml:drive_windows_closed
+Launcher,Windows open,Ventanillas abiertas,,launcher:strings_drive.xml:drive_windows_open
+Launcher,tyres %1$s %2$s,neumáticos a %1$s %2$s,,launcher:strings_drive.xml:drive_tyres
+Launcher,Tyre pressure low,Neumático con presión baja,,launcher:strings_drive.xml:drive_tyre_low
+Launcher,All tyres %1$s %2$s,Todos los neumáticos a %1$s %2$s,,launcher:strings_drive.xml:drive_tyres_all
+Launcher,Tyres %1$s–%2$s %3$s,Neumáticos a %1$s–%2$s %3$s,,launcher:strings_drive.xml:drive_tyres_range
+Launcher,%1$s tyre low %2$s %3$s,"%1$s: presión baja, %2$s %3$s",,launcher:strings_drive.xml:drive_tyre_low_one
+Launcher,%1$s tyre high %2$s %3$s,"%1$s: presión alta, %2$s %3$s",,launcher:strings_drive.xml:drive_tyre_high_one
+Launcher,%1$d tyres low,%1$d neumáticos con presión baja,,launcher:strings_drive.xml:drive_tyres_low_many
+Launcher,Front left,Delantero izquierdo,,launcher:strings_drive.xml:drive_tyre_fl
+Launcher,Front right,Delantero derecho,,launcher:strings_drive.xml:drive_tyre_fr
+Launcher,Rear left,Trasero izquierdo,,launcher:strings_drive.xml:drive_tyre_rl
+Launcher,Rear right,Trasero derecho,,launcher:strings_drive.xml:drive_tyre_rr
+Launcher,Speed limit %1$s,Límite de velocidad %1$s,,launcher:strings_drive.xml:drive_limit
+Launcher,Drive view: %1$d vehicles around,Vista de conducción: %1$d vehículos cerca,,launcher:strings_drive.xml:drive_scene_cd
+Launcher,"Drive view: %1$d vehicles around, a vehicle in the blind spot",Vista de conducción: %1$d vehículos cerca y uno en el ángulo muerto,,launcher:strings_drive.xml:drive_scene_cd_bsd
+Launcher,Waiting for the car,Esperando al vehículo…,,launcher:strings_drive.xml:drive_connecting
+Launcher,%1$d km at your driving,%1$d km según tu conducción,,launcher:strings_drive2.xml:drive2_at_driving
+Launcher,EV,EV,,launcher:strings_drive2.xml:drive2_ev
+Launcher,HEV,HEV,,launcher:strings_drive2.xml:drive2_hev
+Launcher,in,int.,,launcher:strings_drive2.xml:drive2_pm_in
+Launcher,out,ext.,,launcher:strings_drive2.xml:drive2_pm_out
+Launcher,Driving side,Lado de circulación,,launcher:strings_drive2.xml:drive2_side
+Launcher,Which side of the road traffic keeps to. The drive view puts the yellow median line on the side of oncoming traffic. Auto follows the car: a right-hand-drive car keeps left.,"Lado de la carretera por el que se circula. La vista de conducción dibuja la línea central amarilla en el lado del tráfico que viene en sentido contrario. «Auto» lo toma del vehículo: con el volante a la derecha, se circula por la izquierda.",,launcher:strings_drive2.xml:drive2_side_sub
+Launcher,Auto,Auto,,launcher:strings_drive2.xml:drive2_side_auto
+Launcher,Keep left,Izquierda,,launcher:strings_drive2.xml:drive2_side_left
+Launcher,Keep right,Derecha,,launcher:strings_drive2.xml:drive2_side_right
+Launcher,"fuel %1$d percent, %2$d km","combustible al %1$d por ciento, %2$d km",,launcher:strings_drive2.xml:drive2_cd_fuel
+Launcher,"PM2.5 inside %1$s, outside %2$s","PM2.5: interior %1$s, exterior %2$s",,launcher:strings_drive2.xml:drive2_cd_air
+Launcher,"The car on its turntable, every card",El vehículo en su plataforma giratoria y todas las tarjetas,,launcher:strings_editor.xml:preset_studio_about
+Launcher,"A bigger car, only the essentials",El vehículo más grande y solo lo esencial,,launcher:strings_editor.xml:preset_focus_about
+Launcher,"No car, every card","Sin vehículo, todas las tarjetas",,launcher:strings_editor.xml:preset_dashboard_about
+Launcher,Music up front,Música en primer plano,,launcher:strings_editor.xml:preset_media_about
+Launcher,The car and two cards,El vehículo y dos tarjetas,,launcher:strings_editor.xml:preset_minimal_about
+Launcher,Clear,Limpio,,launcher:strings_editor.xml:preset_clear
+Launcher,The visualization first,Primero la vista de conducción,,launcher:strings_editor.xml:preset_clear_about
+Launcher,Cards,Tarjetas,,launcher:strings_editor.xml:preset_clear_cards
+Launcher,"Large, simple cards",Tarjetas grandes y sencillas,,launcher:strings_editor.xml:preset_clear_cards_about
+Launcher,Map first,Primero el mapa,,launcher:strings_editor.xml:preset_clear_map
+Launcher,"The map in front, the drive view beside it",El mapa en primer plano y la vista de conducción al lado,,launcher:strings_editor.xml:preset_clear_map_about
+Launcher,App,App,,launcher:strings_editor.xml:w_app
+Launcher,Park,Estacionado,,launcher:strings_editor.xml:edit_tab_park
+Launcher,Drive,Conducción,,launcher:strings_editor.xml:edit_tab_drive
+Launcher,Charging,Carga,,launcher:strings_editor.xml:edit_tab_charging
+Launcher,Presets,Plantillas,,launcher:strings_editor.xml:edit_presets
+Launcher,Saved layouts · %1$d,Diseños guardados · %1$d,,launcher:strings_editor.xml:edit_saved_n
+Launcher,Copy from Park,Copiar de Estacionado,,launcher:strings_editor.xml:edit_copy_from_park
+Launcher,Customise,Personalizar,,launcher:strings_editor.xml:edit_customise
+Launcher,Cancel,Cancelar,,launcher:strings_editor.xml:edit_cancel
+Launcher,Undo,Deshacer,,launcher:strings_editor.xml:edit_undo
+Launcher,Done,Listo,,launcher:strings_editor.xml:edit_done
+Launcher,Copied the Park layout,Se copió el diseño de Estacionado,,launcher:strings_editor.xml:edit_copied_from_park
+Launcher,Rotate to landscape to edit,Pon la pantalla en horizontal para editar,,launcher:strings_editor.xml:edit_landscape_only
+Launcher,No room left. Move or remove something first.,No queda espacio. Mueve o quita algo primero.,,launcher:strings_editor.xml:edit_no_room
+Launcher,Pill,Píldora,,launcher:strings_editor.xml:shape_pill
+Launcher,Strip,Franja,,launcher:strings_editor.xml:shape_strip
+Launcher,Square,Cuadrado,,launcher:strings_editor.xml:shape_square
+Launcher,Card,Tarjeta,,launcher:strings_editor.xml:shape_card
+Launcher,Large,Grande,,launcher:strings_editor.xml:shape_large
+Launcher,Remove,Quitar,,launcher:strings_editor.xml:edit_remove
+Launcher,Drop here to remove,Suelta aquí para quitar,,launcher:strings_editor.xml:edit_drop_remove
+Launcher,Widgets to add,Widgets para añadir,,launcher:strings_editor.xml:edit_tray
+Launcher,All,Todos,,launcher:strings_editor.xml:edit_tray_all
+Launcher,Glass widgets,Widgets de cristal,,launcher:strings_editor.xml:edit_tray_glass
+Launcher,My widgets,Mis widgets,,launcher:strings_editor.xml:edit_tray_mine
+Launcher,Apps,Apps,,launcher:strings_editor.xml:edit_tray_apps
+Launcher,Drag onto the grid · sizes snap · “My widgets” come from Widget Builder,Arrastra a la cuadrícula · los tamaños se ajustan solos · «Mis widgets» vienen del Creador de widgets,,launcher:strings_editor.xml:edit_tray_hint
+Launcher,Glass,Cristal,,launcher:strings_editor.xml:edit_tag_glass
+Launcher,New,Nuevo,,launcher:strings_editor.xml:edit_tag_new
+Launcher,My widget,Mi widget,,launcher:strings_editor.xml:edit_tag_mine
+Launcher,View,Vista,,launcher:strings_editor.xml:edit_tag_view
+Launcher,App,App,,launcher:strings_editor.xml:edit_tag_app
+Launcher,No widgets of your own yet. Make one in OverDrive’s Widget Builder.,Aún no tienes widgets propios. Crea uno en el Creador de widgets de OverDrive.,,launcher:strings_editor.xml:edit_mine_empty
+Launcher,Loading apps…,Cargando apps…,,launcher:strings_editor.xml:edit_apps_loading
+Launcher,%1$s only,Solo %1$s,,launcher:strings_editor.xml:edit_preset_this_mode
+Launcher,All modes,Todos los modos,,launcher:strings_editor.xml:edit_preset_all_modes
+Launcher,Saved layouts,Diseños guardados,,launcher:strings_editor.xml:edit_saved_title
+Launcher,%1$d of %2$d,%1$d de %2$d,,launcher:strings_editor.xml:edit_saved_count
+Launcher,Name this layout,Ponle nombre a este diseño,,launcher:strings_editor.xml:edit_saved_name_hint
+Launcher,Save current,Guardar el actual,,launcher:strings_editor.xml:edit_save_current
+Launcher,Rename,Renombrar,,launcher:strings_editor.xml:edit_rename
+Launcher,Type a name for it first.,Escribe un nombre primero.,,launcher:strings_editor.xml:edit_rename_blank
+Launcher,"That layout was deleted, so it can’t be renamed.",No se puede cambiar el nombre: ese diseño se eliminó.,,launcher:strings_editor.xml:edit_rename_gone
+Launcher,Apply,Aplicar,,launcher:strings_editor.xml:edit_apply
+Launcher,Delete?,¿Eliminar?,,launcher:strings_editor.xml:edit_delete_confirm
+Launcher,Save this layout to come back to it any time.,Guarda este diseño para volver a él cuando quieras.,,launcher:strings_editor.xml:edit_saved_empty
+Launcher,Six layouts are saved. Delete one first.,Ya tienes seis diseños guardados. Elimina uno primero.,,launcher:strings_editor.xml:edit_saved_full
+Launcher,Saved as %1$s,Guardado como %1$s,,launcher:strings_editor.xml:edit_saved_as
+Launcher,Customise,Personalizar,,launcher:strings_editor.xml:cz_title
+Launcher,Theme & colours,Tema y colores,,launcher:strings_editor.xml:cz_theme
+Launcher,Wallpaper & scene,Fondo de pantalla y escena,,launcher:strings_editor.xml:cz_wallpaper
+Launcher,My car,Mi vehículo,,launcher:strings_editor.xml:cz_car
+Launcher,Layouts & panes,Diseños y paneles,,launcher:strings_editor.xml:cz_layouts
+Launcher,Widgets,Widgets,,launcher:strings_editor.xml:cz_widgets
+Launcher,Top strip,Franja superior,,launcher:strings_editor.xml:cz_strip
+Launcher,Bar & dock,Barra y dock,,launcher:strings_editor.xml:cz_bar
+Launcher,Units & clock,Unidades y reloj,,launcher:strings_editor.xml:cz_units
+Launcher,Behaviour,Comportamiento,,launcher:strings_editor.xml:cz_behaviour
+Launcher,Theme,Tema,,launcher:strings_editor.xml:cz_h_theme
+Launcher,Glass,Cristal,,launcher:strings_editor.xml:cz_glass
+Launcher,Night · default,Noche · predeterminado,,launcher:strings_editor.xml:cz_glass_sub
+Launcher,Glass Day,Cristal claro,,launcher:strings_editor.xml:cz_day
+Launcher,Porcelain,Porcelana,,launcher:strings_editor.xml:cz_day_sub
+Launcher,Clear,Limpio,,launcher:strings_editor.xml:cz_clear
+Launcher,Minimal light · drive view first,Claro y minimalista · primero la vista de conducción,,launcher:strings_editor.xml:cz_clear_sub
+Launcher,Auto,Auto,,launcher:strings_editor.xml:cz_auto
+Launcher,Night / day by light sensor,Noche / día según el sensor de luz,,launcher:strings_editor.xml:cz_auto_sub
+Launcher,Accent,Color de énfasis,,launcher:strings_editor.xml:cz_h_accent
+Launcher,or match car paint,o usar el color de la carrocería,,launcher:strings_editor.xml:cz_match_paint
+Launcher,The car hasn’t reported its paint yet; silver until it does,"Aún no se conoce el color del vehículo; mientras tanto, se usa plateado",,launcher:strings_editor.xml:cz_paint_unknown
+Launcher,Typeface,Tipo de letra,,launcher:strings_editor.xml:cz_h_typeface
+Launcher,Barlow · Instrument · default,Barlow · Estilo de instrumentación · predeterminado,,launcher:strings_editor.xml:cz_font_barlow
+Launcher,Barlow Cond. · Compact numerals,Barlow Cond. · Números compactos,,launcher:strings_editor.xml:cz_font_condensed
+Launcher,Nunito · Rounded · Soft UI,Nunito · Redondeada · Interfaz suave,,launcher:strings_editor.xml:cz_font_rounded
+Launcher,Wallpaper,Fondo,,launcher:strings_editor.xml:cz_h_wallpaper
+Launcher,Studio,Estudio,,launcher:strings_editor.xml:cz_wp_studio
+Launcher,Your car on the turntable,El vehículo en la plataforma giratoria,,launcher:strings_editor.xml:cz_wp_studio_sub
+Launcher,Your photo,Tu foto,,launcher:strings_editor.xml:cz_wp_photo
+Launcher,Frosted glass from your picture,Tu foto con efecto de cristal esmerilado,,launcher:strings_editor.xml:cz_wp_photo_sub
+Launcher,Animated,Animado,,launcher:strings_editor.xml:cz_wp_animated
+Launcher,Reacts to power · off in Sentry,Reacciona a la potencia · se desactiva en modo Centinela,,launcher:strings_editor.xml:cz_wp_animated_sub
+Launcher,Look,Estilo,,launcher:strings_editor.xml:cz_h_look
+Launcher,Corner style,Esquinas,,launcher:strings_editor.xml:cz_corners
+Launcher,Sharp · Soft · Round,Rectas · Suaves · Redondas,,launcher:strings_editor.xml:cz_corners_sub
+Launcher,Sharp,Rectas,,launcher:strings_editor.xml:cz_sharp
+Launcher,Soft,Suaves,,launcher:strings_editor.xml:cz_soft
+Launcher,Round,Redondas,,launcher:strings_editor.xml:cz_round
+Launcher,Glass depth,Efecto cristal,,launcher:strings_editor.xml:cz_depth
+Launcher,Frost and edge light on cards,Esmerilado y brillo en los bordes de las tarjetas,,launcher:strings_editor.xml:cz_depth_sub
+Launcher,Motion,Movimiento,,launcher:strings_editor.xml:cz_motion
+Launcher,Gauge and transition animation,Animación de indicadores y transiciones,,launcher:strings_editor.xml:cz_motion_sub
+Launcher,Calm,Suave,,launcher:strings_editor.xml:cz_calm
+Launcher,Standard,Estándar,,launcher:strings_editor.xml:cz_standard
+Launcher,Lively,Dinámico,,launcher:strings_editor.xml:cz_lively
+Launcher,Day / night,Día / noche,,launcher:strings_editor.xml:cz_daynight
+Launcher,"Car light sensor, then sunset","Sensor de luz del vehículo o, si no, la puesta de sol",,launcher:strings_editor.xml:cz_daynight_sub
+Launcher,Always day,Siempre de día,,launcher:strings_editor.xml:cz_daynight_day
+Launcher,Always night,Siempre de noche,,launcher:strings_editor.xml:cz_daynight_night
+Launcher,Auto,Auto,,launcher:strings_editor.xml:cz_dn_auto
+Launcher,Day,Día,,launcher:strings_editor.xml:cz_dn_day
+Launcher,Night,Noche,,launcher:strings_editor.xml:cz_dn_night
+Launcher,Reduce motion,Reducir movimiento,,launcher:strings_editor.xml:cz_reduce
+Launcher,Follows Android setting,Sigue el ajuste de Android,,launcher:strings_editor.xml:cz_reduce_sub
+Launcher,On in Android’s settings,Activado en los ajustes de Android,,launcher:strings_editor.xml:cz_reduce_system
+Launcher,Preview,Vista previa,,launcher:strings_editor.xml:cz_h_preview
+Launcher,12 V healthy,12 V en buen estado,,launcher:strings_editor.xml:cz_preview_chip
+Launcher,Cards frost your picture like glass,Las tarjetas se ven sobre tu foto como cristal esmerilado,,launcher:strings_editor.xml:cz_photo_sub
+Launcher,Choose a photo,Elegir una foto,,launcher:strings_editor.xml:cz_photo_choose
+Launcher,Change photo,Cambiar foto,,launcher:strings_editor.xml:cz_photo_change
+Launcher,Remove your photo,Quitar la foto,,launcher:strings_editor.xml:cz_photo_remove
+Launcher,Back to the studio,Vuelve el fondo de estudio,,launcher:strings_editor.xml:cz_photo_remove_sub
+Launcher,Remove,Quitar,,launcher:strings_editor.xml:cz_remove
+Launcher,"The animated wallpaper pauses in Sentry, while the cameras record and when the head unit runs warm.","El fondo animado se pone en pausa con el modo Centinela, mientras graban las cámaras y cuando la unidad central se calienta.",,launcher:strings_editor.xml:cz_wp_note
+Launcher,Animated is on: a slow light drifts across the floor. Close Customise to see it.,El fondo animado está activado: una luz recorre lentamente el suelo. Cierra Personalizar para verlo.,,launcher:strings_editor.xml:cz_wp_animated_on
+Launcher,Animated is paused while Reduce motion is on (here or in Android’s settings).,El fondo animado está en pausa mientras «Reducir movimiento» esté activado (aquí o en los ajustes de Android).,,launcher:strings_editor.xml:cz_wp_paused_motion
+Launcher,Animated is paused while the head unit runs warm.,El fondo animado está en pausa mientras la unidad central esté caliente.,,launcher:strings_editor.xml:cz_wp_paused_warm
+Launcher,Animated is paused while the cameras record.,El fondo animado está en pausa mientras graban las cámaras.,,launcher:strings_editor.xml:cz_wp_paused_recording
+Launcher,Animated is paused while memory is low.,El fondo animado está en pausa mientras haya poca memoria.,,launcher:strings_editor.xml:cz_wp_paused_memory
+Launcher,Animated is paused while Sentry is on in Park.,El fondo animado está en pausa mientras el modo Centinela esté activado con el vehículo estacionado.,,launcher:strings_editor.xml:cz_wp_paused_sentry
+Launcher,The Clear theme draws its own backdrop; Animated shows with the Glass themes.,El tema Limpio tiene su propio fondo. El fondo animado solo se ve con los temas Cristal.,,launcher:strings_editor.xml:cz_wp_paused_clear
+Launcher,Animated is paused while the head unit is busy.,El fondo animado está en pausa mientras la unidad central esté ocupada.,,launcher:strings_editor.xml:cz_wp_paused_busy
+Launcher,Your car,Vehículo,,launcher:strings_editor.xml:cz_h_car
+Launcher,Your car,Tu vehículo,,launcher:strings_editor.xml:cz_car_unknown
+Launcher,Paint from the car,Color según el vehículo,,launcher:strings_editor.xml:cz_car_paint
+Launcher,The car hasn’t reported its paint yet,Aún no se conoce el color del vehículo,,launcher:strings_editor.xml:cz_car_paint_unknown
+Launcher,Accent from the car’s paint,Color de énfasis según la carrocería,,launcher:strings_editor.xml:cz_paint_accent
+Launcher,Toned so it reads in every theme,Tono ajustado para que se lea bien en cualquier tema,,launcher:strings_editor.xml:cz_paint_accent_sub
+Launcher,Model and paint,Modelo y color,,launcher:strings_editor.xml:cz_open_app
+Launcher,Set in the OverDrive app,Se elige en la app de OverDrive,,launcher:strings_editor.xml:cz_car_app_sub
+Launcher,Open OverDrive,Abrir OverDrive,,launcher:strings_editor.xml:cz_open_overdrive
+Launcher,Layouts,Diseños,,launcher:strings_editor.xml:cz_h_layouts
+Launcher,Custom,Personalizado,,launcher:strings_editor.xml:cz_custom
+Launcher,Edit,Editar,,launcher:strings_editor.xml:cz_edit
+Launcher,Saved layouts,Diseños guardados,,launcher:strings_editor.xml:cz_saved
+Launcher,None yet,Aún ninguno,,launcher:strings_editor.xml:cz_saved_none
+Launcher,Manage,Administrar,,launcher:strings_editor.xml:cz_manage
+Launcher,Start over,Empezar de cero,,launcher:strings_editor.xml:cz_reset
+Launcher,Every mode back to %1$s,Todos los modos vuelven a %1$s,,launcher:strings_editor.xml:cz_reset_sub
+Launcher,Reset,Restablecer,,launcher:strings_editor.xml:cz_reset_button
+Launcher,Tap again to reset,Vuelve a tocar para restablecer,,launcher:strings_editor.xml:cz_reset_confirm
+Launcher,"Each mode keeps its own layout, and Glass and Clear keep their own. Add an app pane from the edit tray (View → App pane).","Cada modo guarda su propio diseño, y los temas Cristal y Limpio también tienen los suyos. Para añadir un panel de app, ve a la bandeja de edición (Vista → Panel de app).",,launcher:strings_editor.xml:cz_layouts_note
+Launcher,Edit Home,Editar Inicio,,launcher:strings_editor.xml:cz_edit_home
+Launcher,"Add, move and resize widgets. You can also long-press Home.","Añade, mueve y cambia el tamaño de los widgets. También puedes mantener pulsada la pantalla de inicio.",,launcher:strings_editor.xml:cz_edit_home_sub
+Launcher,Edit Home,Editar Inicio,,launcher:strings_editor.xml:cz_edit_home_button
+Launcher,My widgets,Mis widgets,,launcher:strings_editor.xml:cz_h_mine
+Launcher,None yet,Aún ninguno,,launcher:strings_editor.xml:cz_mine_none
+Launcher,Widget Builder,Creador de widgets,,launcher:strings_editor.xml:cz_builder
+Launcher,Make your own widgets in the OverDrive app,Crea tus propios widgets en la app de OverDrive,,launcher:strings_editor.xml:cz_builder_sub
+Launcher,Show in the top strip,Mostrar en la franja superior,,launcher:strings_editor.xml:cz_h_strip
+Launcher,Greeting and place,Saludo y ubicación,,launcher:strings_editor.xml:cz_strip_greeting
+Launcher,Or what’s next while driving and charging,O el próximo paso al conducir y durante la carga,,launcher:strings_editor.xml:cz_strip_greeting_sub
+Launcher,Gear,Marcha,,launcher:strings_editor.xml:cz_strip_gear
+Launcher,Battery and range,Batería y autonomía,,launcher:strings_editor.xml:cz_strip_battery
+Launcher,Outside temperature,Temperatura exterior,,launcher:strings_editor.xml:cz_strip_temp
+Launcher,Sentry,Centinela,,launcher:strings_editor.xml:cz_strip_sentry
+Launcher,Connections,Conexiones,,launcher:strings_editor.xml:cz_strip_connect
+Launcher,"Mobile data, Wi‑Fi and Bluetooth","Datos móviles, Wi‑Fi y Bluetooth",,launcher:strings_editor.xml:cz_strip_connect_sub
+Launcher,"The clock always shows. When space runs short, connections go first, then the temperature.","El reloj siempre está visible. Si falta espacio, primero se ocultan las conexiones y luego la temperatura.",,launcher:strings_editor.xml:cz_strip_note
+Launcher,Bar and dock,Barra y dock,,launcher:strings_editor.xml:cz_bar_editor
+Launcher,"Dock apps, car shortcuts, the climate section and BYD’s bar","Apps del dock, atajos del vehículo, sección de climatización y barra de BYD",,launcher:strings_editor.xml:cz_bar_editor_sub
+Launcher,Open the bar editor,Abrir el editor de la barra,,launcher:strings_editor.xml:cz_bar_open
+Launcher,Changes show in the bar at once.,Los cambios se ven en la barra al instante.,,launcher:strings_editor.xml:cz_bar_note
+Launcher,The bar editor comes with OverDrive’s system bar.,El editor de la barra llegará con la barra del sistema de OverDrive.,,launcher:strings_editor.xml:cz_bar_pending
+Launcher,Clock,Reloj,,launcher:strings_editor.xml:cz_clock
+Launcher,"12- or 24-hour, or as Android has it","12 o 24 horas, o el formato de Android",,launcher:strings_editor.xml:cz_clock_sub
+Launcher,Android,Android,,launcher:strings_editor.xml:cz_clock_system
+Launcher,12-hour,12 horas,,launcher:strings_editor.xml:cz_clock_12
+Launcher,24-hour,24 horas,,launcher:strings_editor.xml:cz_clock_24
+Launcher,Units,Unidades,,launcher:strings_editor.xml:cz_units_title
+Launcher,"Readings follow OverDrive’s settings for distance and tyre pressure, and the car’s own for temperature","La distancia y la presión de los neumáticos usan los ajustes de OverDrive; la temperatura, los del vehículo",,launcher:strings_editor.xml:cz_units_sub
+Launcher,Use OverDrive as Home,Usar OverDrive como pantalla de inicio,,launcher:strings_editor.xml:cz_home_role
+Launcher,The Home button opens OverDrive,El botón Inicio abre OverDrive,,launcher:strings_editor.xml:cz_home_role_on
+Launcher,Pick OverDrive in Android’s Home settings,Elige OverDrive como app de inicio en los ajustes de Android,,launcher:strings_editor.xml:cz_home_role_pick
+Launcher,Android’s own launcher is Home,La app de inicio es el launcher de Android,,launcher:strings_editor.xml:cz_home_role_off
+Launcher,Pick OverDrive as Home in Android’s settings,Elige OverDrive como app de inicio desde los ajustes de Android,,launcher:strings_editor.xml:cz_home_role_manual
+Launcher,Long-press to edit Home,Pulsación larga para editar Inicio,,launcher:strings_editor.xml:cz_long_press
+Launcher,"Not while driving, and not on an app pane",Salvo al conducir o sobre un panel de app,,launcher:strings_editor.xml:cz_long_press_sub
+Launcher,Text size,Tamaño del texto,,launcher:strings_editor.xml:cz_text_size
+Launcher,"Follows Android’s font size, up to 125 %","Se adapta al tamaño de letra de Android, hasta el 125 %",,launcher:strings_editor.xml:cz_text_size_sub
+Launcher,%1$d %%,%1$d %%,,launcher:strings_editor.xml:cz_percent
+Launcher,Hidden apps,Apps ocultas,,launcher:strings_editor.xml:cz_hidden
+Launcher,Show,Mostrar,,launcher:strings_editor.xml:cz_hidden_show
+Launcher,"Search apps, settings and car controls","Buscar apps, ajustes y controles del vehículo",,launcher:strings_editor.xml:dr_search_hint
+Launcher,Search is available when parked,Solo puedes buscar con el vehículo estacionado,,launcher:strings_editor.xml:dr_search_parked
+Launcher,All,Todas,,launcher:strings_editor.xml:dr_cat_all
+Launcher,Favourites,Favoritos,,launcher:strings_editor.xml:dr_cat_favourites
+Launcher,Media,Multimedia,,launcher:strings_editor.xml:dr_cat_media
+Launcher,Navigation,Navegación,,launcher:strings_editor.xml:dr_cat_navigation
+Launcher,Car,Vehículo,,launcher:strings_editor.xml:dr_cat_car
+Launcher,Tools,Herramientas,,launcher:strings_editor.xml:dr_cat_tools
+Launcher,Sort A–Z,Ordenar A–Z,,launcher:strings_editor.xml:dr_sort_name
+Launcher,Most used,Más usadas,,launcher:strings_editor.xml:dr_sort_used
+Launcher,Newest,Más nuevas,,launcher:strings_editor.xml:dr_sort_newest
+Launcher,Favourites,Favoritos,,launcher:strings_editor.xml:dr_favourites
+Launcher,Drag to reorder · hold for options,Arrastra para reordenar · mantén pulsado para ver opciones,,launcher:strings_editor.xml:dr_fav_hint
+Launcher,All apps · %1$d,Todas las apps · %1$d,,launcher:strings_editor.xml:dr_all_n
+Launcher,Favourites · %1$d,Favoritos · %1$d,,launcher:strings_editor.xml:dr_favourites_n
+Launcher,Media · %1$d,Multimedia · %1$d,,launcher:strings_editor.xml:dr_media_n
+Launcher,Navigation · %1$d,Navegación · %1$d,,launcher:strings_editor.xml:dr_navigation_n
+Launcher,Car · %1$d,Vehículo · %1$d,,launcher:strings_editor.xml:dr_car_n
+Launcher,Tools · %1$d,Herramientas · %1$d,,launcher:strings_editor.xml:dr_tools_n
+Launcher,Apps · %1$d,Apps · %1$d,,launcher:strings_editor.xml:dr_apps_n
+Launcher,In Customise and the car,En Personalizar y en el vehículo,,launcher:strings_editor.xml:dr_in_settings
+Launcher,Hidden apps · %1$d,Apps ocultas · %1$d,,launcher:strings_editor.xml:dr_hidden_title
+Launcher,Hold an app to show it again,Mantén pulsada una app para volver a mostrarla,,launcher:strings_editor.xml:dr_hidden_note
+Launcher,Hidden apps · %1$d · Show,Apps ocultas · %1$d · Mostrar,,launcher:strings_editor.xml:dr_hidden_n
+Launcher,Back to all apps,Volver a todas las apps,,launcher:strings_editor.xml:dr_back_to_all
+Launcher,Nothing matches. Try another word.,No hay resultados. Prueba con otra palabra.,,launcher:strings_editor.xml:dr_no_match
+Launcher,No apps here yet,Aún no hay apps aquí,,launcher:strings_editor.xml:dr_none_here
+Launcher,Add to favourites,Añadir a favoritos,,launcher:strings_editor.xml:dr_favourite
+Launcher,Remove from favourites,Quitar de favoritos,,launcher:strings_editor.xml:dr_unfavourite
+Launcher,Add to bar,Añadir a la barra,,launcher:strings_editor.xml:dr_add_bar
+Launcher,The bar is full,La barra está llena,,launcher:strings_editor.xml:dr_add_bar_failed
+Launcher,Add to Home,Añadir a Inicio,,launcher:strings_editor.xml:dr_add_home
+Launcher,Open in a pane,Abrir en un panel,,launcher:strings_editor.xml:dr_pane
+Launcher,Open in PiP,Abrir en PiP,,launcher:strings_editor.xml:dr_pip
+Launcher,Open in split screen,Abrir en pantalla dividida,,launcher:strings_editor.xml:dr_split
+Launcher,Show on cluster,Mostrar en el cuadro de instrumentos,,launcher:strings_editor.xml:dr_cluster
+Launcher,Hide app,Ocultar app,,launcher:strings_editor.xml:dr_hide
+Launcher,Show app,Mostrar app,,launcher:strings_editor.xml:dr_unhide
+Launcher,Hidden from the drawer,Oculta en el cajón de apps,,launcher:strings_editor.xml:dr_hidden_done
+Launcher,Back in the drawer,De nuevo en el cajón de apps,,launcher:strings_editor.xml:dr_shown_done
+Launcher,App info,Información de la app,,launcher:strings_editor.xml:dr_info
+Launcher,Uninstall,Desinstalar,,launcher:strings_editor.xml:dr_uninstall
+Launcher,Added to Home,Añadida a Inicio,,launcher:strings_editor.xml:dr_tile_added
+Launcher,It’s already on Home,Ya está en Inicio,,launcher:strings_editor.xml:dr_tile_there
+Launcher,No room on Home. Edit Home to make space.,No hay espacio en Inicio. Usa «Editar Inicio» para hacer hueco.,,launcher:strings_editor.xml:dr_tile_no_room
+Launcher,"In Clear, Park and Drive are fixed screens. Charging can be edited.","Con el tema Limpio, las pantallas Estacionado y Conducción son fijas. La de Carga sí se puede editar.",,launcher:strings_editor.xml:edit_clear_fixed
+Launcher,This layout has no app pane. Edit Home to add one.,Este diseño no tiene panel de app. Usa «Editar Inicio» para añadir uno.,,launcher:strings_editor.xml:dr_no_pane
+Launcher,Edit Home,Editar Inicio,,launcher:strings_editor.xml:dr_sc_edit
+Launcher,Climate on,Encender climatización,,launcher:strings_editor.xml:dr_sc_climate_on
+Launcher,Climate off,Apagar climatización,,launcher:strings_editor.xml:dr_sc_climate_off
+Launcher,Front defrost,Desempañado delantero,,launcher:strings_editor.xml:dr_sc_defrost_front
+Launcher,Rear defrost,Desempañado trasero,,launcher:strings_editor.xml:dr_sc_defrost_rear
+Launcher,Lock the car,Bloquear vehículo,,launcher:strings_editor.xml:dr_sc_lock
+Launcher,Close windows,Cerrar ventanillas,,launcher:strings_editor.xml:dr_sc_windows
+Launcher,Flash the lights,Destellar las luces,,launcher:strings_editor.xml:dr_sc_flash
+Launcher,Sent to the car,Enviado al vehículo,,launcher:strings_editor.xml:dr_control_sent
+Launcher,%1$d app hidden from the drawer,%1$d app oculta en el cajón,,launcher:strings_editor.xml:cz_hidden_n#one
+Launcher,%1$d apps hidden from the drawer,%1$d apps ocultas en el cajón,,launcher:strings_editor.xml:cz_hidden_n#other
+Launcher,Shortcut %1$d,Atajo %1$d,,launcher:strings_fixmisc.xml:sc_label
+Launcher,Choose an automation,Elige una automatización,,launcher:strings_fixmisc.xml:sc_title
+Launcher,Remove from this key,Quitar de este botón,,launcher:strings_fixmisc.xml:sc_remove
+Launcher,Manage automations in OverDrive,Administrar automatizaciones en OverDrive,,launcher:strings_fixmisc.xml:sc_manage
+Launcher,Off,Desactivado,,launcher:strings_fixmisc.xml:sc_off
+Launcher,Saving…,Guardando…,,launcher:strings_fixmisc.xml:sc_saving
+Launcher,Loading automations…,Cargando automatizaciones…,,launcher:strings_fixmisc.xml:sc_loading
+Launcher,No automations yet,Aún no hay automatizaciones,,launcher:strings_fixmisc.xml:sc_none
+Launcher,OverDrive isn't reachable right now,No se puede conectar con OverDrive en este momento,,launcher:strings_fixmisc.xml:sc_unreachable
+Launcher,Couldn't save: %1$s,No se pudo guardar: %1$s,,launcher:strings_fixmisc.xml:sc_failed
+Launcher,OverDrive isn't reachable,OverDrive no responde,,launcher:strings_fixmisc.xml:sc_why_unreachable
+Launcher,that automation no longer exists,esa automatización ya no existe,,launcher:strings_fixmisc.xml:sc_why_gone
+Launcher,OverDrive needs an update,OverDrive necesita actualizarse,,launcher:strings_fixmisc.xml:sc_why_old
+Launcher,OverDrive refused it,OverDrive rechazó el cambio,,launcher:strings_fixmisc.xml:sc_why_failed
+Launcher,Shortcuts can be changed when parked,Solo puedes cambiar los atajos con el vehículo estacionado,,launcher:strings_fixmisc.xml:sc_not_driving
+Launcher,Choose an app for this tile,Elige una app para este recuadro,,launcher:strings_fixmisc.xml:bar_choose_app
+Launcher,Sentry armed,Centinela armado,,launcher:strings_fixmisc.xml:bar_sentry_armed
+Launcher,Sentry off,Centinela desactivado,,launcher:strings_fixmisc.xml:bar_sentry_off
+Launcher,Couldn’t change Sentry,No se pudo cambiar el modo Centinela,,launcher:strings_fixmisc.xml:bar_sentry_failed
+Launcher,Edit,Editar,,launcher:strings_fixux.xml:fx_edit_chip
+Launcher,Couldn’t open it,No se pudo abrir,,launcher:strings_fixux.xml:fx_open_failed
+Launcher,Edit and customise Home,Editar y personalizar Inicio,,launcher:strings_fixux.xml:fx_edit_chip_cd
+Launcher,Edit home,Editar Inicio,,launcher:strings_fixux.xml:fx_menu_edit
+Launcher,Customise,Personalizar,,launcher:strings_fixux.xml:fx_menu_customise
+Launcher,Wallpaper,Fondo de pantalla,,launcher:strings_fixux.xml:fx_menu_wallpaper
+Launcher,Bar & dock,Barra y dock,,launcher:strings_fixux.xml:fx_menu_bar
+Launcher,Available when parked,Disponible con el vehículo estacionado,,launcher:strings_fixux.xml:fx_menu_parked
+Launcher,Customise home,Personalizar Inicio,,launcher:strings_fixux.xml:fx_customise_home
+Launcher,Clear’s view stays in place. Presets can move it or leave it out.,La vista del tema Limpio se queda fija. Las plantillas pueden moverla o quitarla.,,launcher:strings_fixux.xml:fx_clear_panel_locked
+Launcher,%1$s · %2$s,%1$s · %2$s,,launcher:strings_fixux.xml:fx_presets_named
+Launcher,Save this layout,Guardar este diseño,,launcher:strings_fixux.xml:fx_save_layout
+Launcher,Change app,Cambiar app,,launcher:strings_fixux.xml:fx_change_app
+Launcher,Live app,App en directo,,launcher:strings_fixux.xml:fx_live_app
+Launcher,Live,En directo,,launcher:strings_fixux.xml:fx_tag_live
+Launcher,Live app,App en directo,,launcher:strings_fixux.xml:fx_live_title
+Launcher,Change the live app,Cambiar la app en directo,,launcher:strings_fixux.xml:fx_live_change_title
+Launcher,"Each mode keeps its own layout, and Glass and Clear keep their own. Run an app live on Home from the edit tray (Live app).","Cada modo guarda su propio diseño, y los temas Cristal y Limpio también tienen los suyos. Para mostrar una app en directo en la pantalla de inicio, usa la bandeja de edición (App en directo).",,launcher:strings_fixux.xml:fx_layouts_note
+Launcher,Pick an app to run live on Home. It keeps running in its tile; use its tab to change it or open it full screen.,Elige una app para mostrarla en directo en la pantalla de inicio. Sigue funcionando en su recuadro; desde su pestaña puedes cambiarla o abrirla en pantalla completa.,,launcher:strings_fixux.xml:fx_live_sub
+Launcher,Redo,Rehacer,,launcher:strings_fixux.xml:fx_redo
+Launcher,No free space,No hay espacio,,launcher:strings_fixux.xml:fx_no_room
+Launcher,"Home can shrink a card to make room for it, or you can remove one.","La pantalla de inicio puede reducir una tarjeta para hacerle hueco, o puedes quitar una.",,launcher:strings_fixux.xml:fx_no_room_sub
+Launcher,Make room,Hacer hueco,,launcher:strings_fixux.xml:fx_make_room
+Launcher,Remove something,Quitar un elemento,,launcher:strings_fixux.xml:fx_remove_something
+Launcher,Nothing can shrink enough. Remove a card to make room.,Ninguna tarjeta se puede reducir lo suficiente. Quita una para hacer hueco.,,launcher:strings_fixux.xml:fx_no_room_remove
+Launcher,"Tap a card, then Remove.",Toca una tarjeta y luego «Quitar».,,launcher:strings_fixux.xml:fx_remove_hint
+Launcher,Apps row,Fila de apps,,launcher:strings_fixux.xml:fx_apps_row
+Launcher,Add apps,Añadir apps,,launcher:strings_fixux.xml:fx_apps_row_empty
+Launcher,Apps in this row,Apps de esta fila,,launcher:strings_fixux.xml:fx_apps_row_title
+Launcher,Tap apps to add or remove them. A row holds up to eight.,Toca las apps para añadirlas o quitarlas. Caben hasta ocho por fila.,,launcher:strings_fixux.xml:fx_apps_row_sub
+Launcher,%1$d of %2$d,%1$d de %2$d,,launcher:strings_fixux.xml:fx_apps_row_count
+Launcher,This row is full. Add another row for more apps.,Esta fila está llena. Añade otra para tener más apps.,,launcher:strings_fixux.xml:fx_apps_row_full
+Launcher,Choose apps,Elegir apps,,launcher:strings_fixux.xml:fx_choose_apps
+Launcher,Add to apps row,Añadir a la fila de apps,,launcher:strings_fixux.xml:fx_add_apps_row
+Launcher,Shortcut,Acceso directo,,launcher:strings_fixux.xml:fx_shortcut
+Launcher,OverDrive can add shortcuts to Home only while it is your Home app.,"Para añadir accesos directos a Inicio, OverDrive tiene que ser la app de inicio.",,launcher:strings_fixux.xml:fx_shortcut_not_home
+Launcher,This shortcut was removed by its app.,La app quitó este acceso directo.,,launcher:strings_fixux.xml:fx_shortcut_gone
+Launcher,This shortcut was turned off by its app.,La app desactivó este acceso directo.,,launcher:strings_fixux.xml:fx_shortcut_disabled
+Launcher,Its app was uninstalled.,La app ya no está instalada.,,launcher:strings_fixux.xml:fx_shortcut_uninstalled
+Launcher,Its app isn’t available right now.,La app no está disponible ahora mismo.,,launcher:strings_fixux.xml:fx_shortcut_unavailable
+Launcher,No room there. Make a card smaller or move one first.,Ahí no hay espacio. Primero reduce o mueve una tarjeta.,,launcher:strings_fixux.xml:fx_refuse_room
+Launcher,No room to grow. Make a neighbour smaller or move it first.,No hay espacio para agrandarla. Primero reduce o mueve la tarjeta de al lado.,,launcher:strings_fixux.xml:fx_refuse_grow
+Launcher,No room to swap cards of different sizes. Make room first.,No hay espacio para intercambiar tarjetas de distinto tamaño. Primero haz hueco.,,launcher:strings_fixux.xml:fx_refuse_swap
+Launcher,"And the fuel, on a plug-in hybrid","Y el combustible, en los híbridos enchufables",,launcher:strings_fixux.xml:fx_strip_battery_sub
+Launcher,"And the cabin’s, where there’s room","Y la del habitáculo, si hay espacio",,launcher:strings_fixux.xml:fx_strip_temp_sub
+Launcher,Air quality (PM2.5),Calidad del aire (PM2.5),,launcher:strings_fixux.xml:fx_strip_air
+Launcher,"Inside and outside: green good, amber moderate, red poor","Interior y exterior: verde si es buena, ámbar si es moderada y rojo si es mala",,launcher:strings_fixux.xml:fx_strip_air_sub
+Launcher,"The clock and date always show. When space runs short, connections go first, and the temperature and air quality go last.","El reloj y la fecha siempre están visibles. Si falta espacio, primero se ocultan las conexiones; la temperatura y la calidad del aire, las últimas.",,launcher:strings_fixux.xml:fx_strip_note
+Launcher,Seat movement unavailable,Movimiento del asiento no disponible,,launcher:strings_mainsync.xml:wv_seats_geometry_read_only
+Launcher,OverDrive Map,Mapa de OverDrive,,launcher:strings_odmap.xml:panes_od_map
+Launcher,Map in a pane,Mapa en un panel,,launcher:strings_odmap.xml:dr_map_pane
+Launcher,Map in PiP,Mapa en PiP,,launcher:strings_odmap.xml:dr_map_pip
+Launcher,Map in split screen,Mapa en pantalla dividida,,launcher:strings_odmap.xml:dr_map_split
+Launcher,%1$s · live in pane,%1$s · en directo en el panel,,launcher:strings_panes.xml:panes_tab_live
+Launcher,%1$s · floating,%1$s · flotante,,launcher:strings_panes.xml:panes_tab_floating
+Launcher,Choose an app for this pane,Elige una app para este panel,,launcher:strings_panes.xml:panes_choose_title
+Launcher,It keeps running here while you use the rest of the car,Sigue funcionando aquí mientras usas el resto del vehículo,,launcher:strings_panes.xml:panes_choose_hint
+Launcher,Opening %1$s…,Abriendo %1$s…,,launcher:strings_panes.xml:panes_opening
+Launcher,Bringing %1$s back…,Recuperando %1$s…,,launcher:strings_panes.xml:panes_returning
+Launcher,%1$s closed,%1$s se cerró,,launcher:strings_panes.xml:panes_closed
+Launcher,%1$s stopped,%1$s se detuvo,,launcher:strings_panes.xml:panes_stopped
+Launcher,%1$s didn’t open,%1$s no se abrió,,launcher:strings_panes.xml:panes_no_window
+Launcher,%1$s is open full screen,%1$s está en pantalla completa,,launcher:strings_panes.xml:panes_full_screen
+Launcher,%1$s is in another pane,%1$s está en otro panel,,launcher:strings_panes.xml:panes_other_pane
+Launcher,%1$s opened full screen instead,"%1$s se abrió en pantalla completa, no en el panel",,launcher:strings_panes.xml:panes_opened_elsewhere
+Launcher,%1$s can’t run in a pane,%1$s no se puede usar en un panel,,launcher:strings_panes.xml:panes_refused
+Launcher,Android doesn’t allow it on a second display,Android no lo permite en una segunda pantalla,,launcher:strings_panes.xml:panes_refused_hint
+Launcher,That app isn’t installed,Esa app no está instalada,,launcher:strings_panes.xml:panes_not_installed
+Launcher,This pane couldn’t start,No se pudo iniciar este panel,,launcher:strings_panes.xml:panes_failed
+Launcher,Waiting for OverDrive,Esperando a OverDrive…,,launcher:strings_panes.xml:panes_waiting
+Launcher,Apps in panes run in the OverDrive app,Las apps de los paneles se ejecutan dentro de OverDrive,,launcher:strings_panes.xml:panes_waiting_hint
+Launcher,Panes need Android 10 or later,Los paneles requieren Android 10 o posterior,,launcher:strings_panes.xml:panes_unsupported
+Launcher,Typing in %1$s,Escribiendo en %1$s,,launcher:strings_panes.xml:panes_typing
+Launcher,Open again,Volver a abrir,,launcher:strings_panes.xml:panes_open_again
+Launcher,Bring it here,Traer aquí,,launcher:strings_panes.xml:panes_bring_here
+Launcher,Open full screen,Abrir en pantalla completa,,launcher:strings_panes.xml:panes_open_full
+Launcher,Choose another app,Elegir otra app,,launcher:strings_panes.xml:panes_choose_other
+Launcher,Try again,Reintentar,,launcher:strings_panes.xml:panes_retry
+Launcher,Change app,Cambiar app,,launcher:strings_panes.xml:panes_change_app
+Launcher,Full screen,Pantalla completa,,launcher:strings_panes.xml:panes_make_full
+Launcher,Float over home,Ventana flotante,,launcher:strings_panes.xml:panes_make_float
+Launcher,Put in split screen,Dividir pantalla,,launcher:strings_panes.xml:panes_make_split
+Launcher,Swap sides,Cambiar de lado,,launcher:strings_panes.xml:panes_swap
+Launcher,Close,Cerrar,,launcher:strings_panes.xml:panes_close
+Launcher,Leave split screen,Salir de la pantalla dividida,,launcher:strings_panes.xml:panes_exit_split
+Launcher,Back,Atrás,,launcher:strings_panes.xml:panes_back
+Launcher,"Split divider. Drag to resize, tap for options",Divisor de pantalla. Arrastra para cambiar el tamaño o toca para ver las opciones,,launcher:strings_panes.xml:cd_panes_divider
+Launcher,Pane options,Opciones del panel,,launcher:strings_panes.xml:cd_panes_tab
+Launcher,Floating app. Drag to move,App flotante. Arrastra para moverla,,launcher:strings_panes.xml:cd_panes_float_bar
+Launcher,Resize,Cambiar tamaño,,launcher:strings_panes.xml:cd_panes_resize
+Launcher,Full screen,Pantalla completa,,launcher:strings_panes.xml:cd_panes_expand
+Launcher,Close,Cerrar,,launcher:strings_panes.xml:cd_panes_close
+Launcher,Put in split screen,Dividir pantalla,,launcher:strings_panes.xml:cd_panes_dock
+Launcher,Licences,Licencias,,launcher:strings_polish.xml:cz_licences
+Launcher,"Fonts, car models and open-source software in the launcher","Tipos de letra, modelos 3D de vehículos y software de código abierto del launcher",,launcher:strings_polish.xml:cz_licences_sub
+Launcher,View,Ver,,launcher:strings_polish.xml:cz_licences_open
+Launcher,mph,mph,,launcher:strings_units.xml:units_mph
+Launcher,%1$d mi at your driving,%1$d mi según tu conducción,,launcher:strings_units.xml:units_at_driving_mi
+Launcher,"fuel %1$d percent, %2$d miles","combustible al %1$d por ciento, %2$d millas",,launcher:strings_units.xml:units_cd_fuel_mi
+Launcher,Distance and speed,Distancia y velocidad,,launcher:strings_units.xml:units_distance
+Launcher,"Kilometres and km/h, OverDrive’s Trips setting","Kilómetros y km/h, según el ajuste de OverDrive (Viajes → Unidad de distancia)",,launcher:strings_units.xml:units_km
+Launcher,"Miles and mph, OverDrive’s Trips setting","Millas y mph, según el ajuste de OverDrive (Viajes → Unidad de distancia)",,launcher:strings_units.xml:units_miles
+Launcher,Temperature,Temperatura,,launcher:strings_units.xml:units_temperature
+Launcher,As the car’s own climate shows it,Como la muestra la climatización del vehículo,,launcher:strings_units.xml:units_temperature_sub
+Launcher,Tyre pressure,Presión de neumáticos,,launcher:strings_units.xml:units_tyres
+Launcher,"%1$s, OverDrive’s tyre setting","%1$s, según el ajuste de OverDrive (Unidad de presión de los neumáticos)",,launcher:strings_units.xml:units_tyres_core
+Launcher,"%1$s, picked on the Tyres card","%1$s, elegido en la tarjeta Neumáticos",,launcher:strings_units.xml:units_tyres_card
+Launcher,%1$s in %2$s,%1$s en %2$s,,launcher:strings_widgets.xml:wv_nav_road_in
+Launcher,Arrive %1$s,Llegada: %1$s,,launcher:strings_widgets.xml:wv_nav_arrive
+Launcher,The seat didn't move,El asiento no se movió,,launcher:strings_widgets.xml:wv_seat_failed
+Launcher,Parked at %1$s,Estacionado: %1$s,,launcher:strings_widgets.xml:wv_parked_at
+Launcher,Parked,Estacionado,,launcher:strings_widgets.xml:wv_parked
+Launcher,%1$d°,%1$d°,,launcher:strings_widgets.xml:wv_outside
+Launcher,OverDrive Launcher media and navigation,Multimedia y navegación de OverDrive Launcher,,launcher:strings_widgets.xml:wv_listener_name
+App,Repair BYD bar,Reparar barra de BYD,,android:strings.xml:settings_bar_repair_title
+App,"If BYD's bar is missing, or apps stop short of the bottom of the screen, this puts the bar settings back: first what OverDrive saved before changing them, then the factory defaults.","Si la barra de BYD no aparece o las apps no llegan al borde inferior de la pantalla, esta opción restaura los ajustes de la barra: primero los que OverDrive guardó antes de cambiarlos y, si no los hay, los valores de fábrica.",,android:strings.xml:settings_bar_repair_desc
+App,Tap to check and repair,Toca para revisar y reparar,,android:strings.xml:settings_bar_repair_status_idle
+App,Checking…,Revisando…,,android:strings.xml:settings_bar_repair_status_running
+App,Nothing to repair: BYD's bar settings are as they should be,No hay nada que reparar: los ajustes de la barra de BYD están bien,,android:strings.xml:settings_bar_repair_status_nothing
+App,Repaired: BYD's bar settings are back to normal,Reparado: los ajustes de la barra de BYD ya están bien,,android:strings.xml:settings_bar_repair_status_fixed
+App,Couldn't repair everything. Restart the head unit and try again.,No se pudo reparar todo. Reinicia la unidad central e inténtalo de nuevo.,,android:strings.xml:settings_bar_repair_status_failed
+App,Bottom margin,Margen inferior,,android:strings.xml:settings_bar_margins_title
+App,"The space apps leave above OverDrive's bar. If an app leaves a gap above the bar, or puts controls under it, give it a margin of its own.","Espacio que dejan las apps por encima de la barra de OverDrive. Si una app deja un hueco sobre la barra o la barra le tapa algún control, dale su propio margen.",,android:strings.xml:settings_bar_margins_desc
+App,All apps,Todas las apps,,android:strings.xml:settings_bar_margins_all
+App,Add an app,Añadir app,,android:strings.xml:settings_bar_margins_add
+App,A change applies the next time that app comes to the front.,Los cambios se aplican la próxima vez que la app pase a primer plano.,,android:strings.xml:settings_bar_margins_note
+App,Same as the bar,Igual que la barra,,android:strings.xml:settings_bar_margins_same
+App,%1$d px more,%1$d px más,,android:strings.xml:settings_bar_margins_more_fmt
+App,%1$d px less,%1$d px menos,,android:strings.xml:settings_bar_margins_less_fmt
+App,−,−,,android:strings.xml:settings_bar_margins_less_glyph
+App,+,+,,android:strings.xml:settings_bar_margins_more_glyph
+App,Smaller margin,Menos margen,,android:strings.xml:settings_bar_margins_less
+App,Larger margin,Más margen,,android:strings.xml:settings_bar_margins_more
+App,Use the margin for all apps,Usar el margen de todas las apps,,android:strings.xml:settings_bar_margins_remove
+App,Choose an app,Elige una app,,android:strings.xml:settings_bar_margins_pick
+App,Every app already has its own margin.,Todas las apps ya tienen su propio margen.,,android:strings.xml:settings_bar_margins_none_left
+App,Couldn't save the margin: OverDrive needs its system permissions back (run the setup again).,No se pudo guardar el margen: OverDrive necesita recuperar sus permisos del sistema (vuelve a ejecutar la configuración).,,android:strings.xml:settings_bar_margins_failed
+App,Home launcher,Pantalla de inicio,,android:strings.xml:settings_launcher_title
+App,"OverDrive comes with its own home screen for the car. It stays off until you turn it on, and BYD's home is always one tap away.","OverDrive incluye su propia pantalla de inicio para el vehículo. Está desactivada hasta que la actives, y la de BYD siempre queda a un toque.",,android:strings.xml:settings_launcher_desc
+App,"OverDrive's background service isn't running, so these controls wait until it starts.",El servicio en segundo plano de OverDrive no se está ejecutando. Estas opciones estarán disponibles cuando arranque.,,android:strings.xml:settings_launcher_core_missing
+App,Installed,Instalado,,android:strings.xml:settings_launcher_installed_label
+App,Comes with this app,Incluido en esta app,,android:strings.xml:settings_launcher_bundled_label
+App,Home screen,App de inicio,,android:strings.xml:settings_launcher_home_label
+App,…,…,,android:strings.xml:settings_launcher_unknown
+App,%1$s (%2$d),%1$s (%2$d),,android:strings.xml:settings_launcher_version
+App,Not installed,No instalado,,android:strings.xml:settings_launcher_not_installed
+App,None,Ninguno,,android:strings.xml:settings_launcher_none_bundled
+App,OverDrive Launcher,OverDrive Launcher,,android:strings.xml:settings_launcher_home_ours
+App,Android asks each time,Android pregunta cada vez,,android:strings.xml:settings_launcher_home_unset
+App,BYD's home,la pantalla de inicio de BYD,,android:strings.xml:settings_launcher_byd_home
+App,Installing the launcher…,Instalando el launcher…,,android:strings.xml:settings_launcher_installing
+App,Checking the launcher…,Revisando el launcher…,,android:strings.xml:settings_launcher_checking
+App,Working…,Un momento…,,android:strings.xml:settings_launcher_working
+App,Version %1$s is ready to install.,La versión %1$s está lista para instalarse.,,android:strings.xml:settings_launcher_update_due
+App,It installs itself shortly after OverDrive starts.,Se instala solo poco después de que arranque OverDrive.,,android:strings.xml:settings_launcher_not_yet
+App,The install didn't finish. OverDrive tries again at %1$s.,La instalación no se completó. OverDrive volverá a intentarlo a las %1$s.,,android:strings.xml:settings_launcher_retry_at
+App,"The launcher in this app didn't pass its checks, so it wasn't installed: %1$s","El launcher incluido en esta app no superó las verificaciones, así que no se instaló: %1$s",,android:strings.xml:settings_launcher_refused
+App,"The launcher in this app didn't pass its checks, so it wasn't installed.","El launcher incluido en esta app no superó las verificaciones, así que no se instaló.",,android:strings.xml:settings_launcher_refused_plain
+App,"The installed launcher isn't signed by OverDrive, so OverDrive leaves it alone.","El launcher instalado no tiene la firma de OverDrive, así que OverDrive lo deja como está.",,android:strings.xml:settings_launcher_foreign
+App,The installed launcher is newer than the one in this app.,El launcher instalado es más reciente que el incluido en esta app.,,android:strings.xml:settings_launcher_newer
+App,Install now,Instalar ahora,,android:strings.xml:settings_launcher_install_now
+App,Update now,Actualizar ahora,,android:strings.xml:settings_launcher_update_now
+App,Try again,Reintentar,,android:strings.xml:settings_launcher_try_again
+App,Use OverDrive Launcher,Usar OverDrive Launcher,,android:strings.xml:settings_launcher_toggle_title
+App,On: it's in the app list and can be your home screen. Turning it off gives Home back to BYD's home.,"Activado: aparece en la lista de apps y puede usarse como pantalla de inicio. Si lo desactivas, el botón Inicio vuelve a abrir la pantalla de inicio de BYD.",,android:strings.xml:settings_launcher_toggle_desc_on
+App,Off: it's hidden and never runs. BYD's home and bar stay as they are.,Desactivado: está oculto y nunca se ejecuta. La pantalla de inicio y la barra de BYD no cambian.,,android:strings.xml:settings_launcher_toggle_desc_off
+App,Make default home turns the launcher on and makes Home open it. Restore BYD home gives Home and the bar back to BYD and turns the launcher off.,"«Usar como pantalla de inicio» activa el launcher y hace que el botón Inicio lo abra. «Restaurar inicio de BYD» devuelve a BYD el botón Inicio y la barra, y desactiva el launcher.",,android:strings.xml:settings_launcher_home_desc
+App,Make default home,Usar como pantalla de inicio,,android:strings.xml:settings_launcher_make_default
+App,Restore BYD home,Restaurar inicio de BYD,,android:strings.xml:settings_launcher_restore
+App,The launcher is on.,El launcher está activado.,,android:strings.xml:settings_launcher_done_on
+App,The launcher is off. Home opens %1$s.,El launcher está desactivado. El botón Inicio abre %1$s.,,android:strings.xml:settings_launcher_done_off
+App,Home now opens OverDrive Launcher.,Ahora el botón Inicio abre OverDrive Launcher.,,android:strings.xml:settings_launcher_done_default
+App,"Home opens %1$s again, with BYD's bar, and the launcher is off.",El botón Inicio vuelve a abrir %1$s con la barra de BYD. El launcher está desactivado.,,android:strings.xml:settings_launcher_done_restored
+App,"Home opens %1$s again and the launcher is off, but BYD's bar couldn't be checked. Use Repair BYD bar below.","El botón Inicio vuelve a abrir %1$s y el launcher está desactivado, pero no se pudo revisar la barra de BYD. Usa «Reparar barra de BYD» más abajo.",,android:strings.xml:settings_launcher_done_restored_bar_failed
+App,The launcher is up to date.,El launcher está actualizado.,,android:strings.xml:settings_launcher_done_checked
+App,Launcher %1$s is installed.,Se instaló la versión %1$s del launcher.,,android:strings.xml:settings_launcher_done_installed
+App,"No other home screen is installed, so OverDrive Launcher has to stay the home.","No hay otra app de inicio instalada, así que OverDrive Launcher debe seguir siendo la pantalla de inicio.",,android:strings.xml:settings_launcher_no_stock
+App,That didn't work: %1$s,Algo salió mal: %1$s,,android:strings.xml:settings_launcher_failed
+App,The launcher couldn't be turned on. Try again.,No se pudo activar el launcher. Inténtalo de nuevo.,,android:strings.xml:settings_launcher_failed_on
+App,"The launcher couldn't be turned off. Try again, or use Restore BYD home.",No se pudo desactivar el launcher. Inténtalo de nuevo o usa «Restaurar inicio de BYD».,,android:strings.xml:settings_launcher_failed_off
+App,"Android didn't take OverDrive Launcher as the home. Try again, or choose it in Android settings.",Android no aceptó OverDrive Launcher como pantalla de inicio. Inténtalo de nuevo o elígelo en los ajustes de Android.,,android:strings.xml:settings_launcher_failed_default
+App,BYD's home couldn't be put back. Try again.,No se pudo restaurar la pantalla de inicio de BYD. Inténtalo de nuevo.,,android:strings.xml:settings_launcher_failed_restore
+App,The launcher couldn't be installed. Try again later.,No se pudo instalar el launcher. Inténtalo de nuevo más tarde.,,android:strings.xml:settings_launcher_failed_install
+App,OverDrive Launcher isn't installed.,OverDrive Launcher no está instalado.,,android:strings.xml:settings_launcher_failed_not_installed
+App,That didn't work. Try again.,Algo salió mal. Inténtalo de nuevo.,,android:strings.xml:settings_launcher_failed_generic
+App,OverDrive's background service isn't reachable. Try again in a moment.,No se puede conectar con el servicio en segundo plano de OverDrive. Inténtalo de nuevo en un momento.,,android:strings.xml:settings_launcher_failed_core
+App,Choose the home in Android settings,Elegir app de inicio en los ajustes de Android,,android:strings.xml:settings_launcher_open_home_settings
+App,Home didn't start? Recovery options,¿Inicio no arranca? Opciones de recuperación,,android:strings.xml:settings_launcher_recovery
+App,Home screen,Pantalla de inicio,,android:strings.xml:home_notice_channel
+App,"When something replaces the OverDrive home screen, or it keeps stopping.",Cuando otra app reemplaza la pantalla de inicio de OverDrive o esta se detiene una y otra vez.,,android:strings.xml:home_notice_channel_desc
+App,OverDrive home was replaced,Otra app reemplazó el inicio de OverDrive,,android:strings.xml:home_notice_taken_title
+App,%1$s took over the home screen. Restore OverDrive home puts OverDrive back.,%1$s se convirtió en la app de inicio. Toca «Restaurar inicio de OverDrive» para que OverDrive vuelva a serlo.,,android:strings.xml:home_notice_taken_text
+App,Android is asking which home screen to use. Restore OverDrive home puts OverDrive back.,Android pregunta qué app de inicio usar. Toca «Restaurar inicio de OverDrive» para que OverDrive vuelva a ser la app de inicio.,,android:strings.xml:home_notice_taken_text_unset
+App,OverDrive home keeps stopping,El inicio de OverDrive se detiene una y otra vez,,android:strings.xml:home_notice_failing_title
+App,"The OverDrive home screen closed several times in a row. Restart it, reset it or go back to BYD's home.","La pantalla de inicio de OverDrive se cerró varias veces seguidas. Reiníciala, restablécela o vuelve a la pantalla de inicio de BYD.",,android:strings.xml:home_notice_failing_text
+App,Restore OverDrive home,Restaurar inicio de OverDrive,,android:strings.xml:home_notice_restore
+App,OverDrive home is back.,Se restauró el inicio de OverDrive.,,android:strings.xml:home_notice_restored
+App,Home didn't start?,¿Inicio no arranca?,,android:strings.xml:home_recovery_title
+App,OverDrive home was replaced,Otra app reemplazó el inicio de OverDrive,,android:strings.xml:home_recovery_title_taken
+App,OverDrive home didn't start,El inicio de OverDrive no arrancó,,android:strings.xml:home_recovery_title_failing
+App,"If the OverDrive home screen stays blank or keeps closing, try these in order.","Si la pantalla de inicio de OverDrive se queda en blanco o se cierra una y otra vez, prueba estas opciones en orden.",,android:strings.xml:home_recovery_body
+App,Home screen now: %1$s,App de inicio actual: %1$s,,android:strings.xml:home_recovery_home_now
+App,Restart launcher,Reiniciar launcher,,android:strings.xml:home_recovery_restart
+App,Closes OverDrive Launcher and opens the home screen again. Your layouts stay.,Cierra OverDrive Launcher y vuelve a abrir la pantalla de inicio. Los diseños se conservan.,,android:strings.xml:home_recovery_restart_desc
+App,Reset launcher,Restablecer launcher,,android:strings.xml:home_recovery_reset
+App,"Clears the launcher's layouts, settings and permissions, then starts it fresh.","Borra los diseños, los ajustes y los permisos del launcher, y lo inicia desde cero.",,android:strings.xml:home_recovery_reset_desc
+App,Reset OverDrive Launcher?,¿Restablecer OverDrive Launcher?,,android:strings.xml:home_recovery_reset_confirm_title
+App,"Its home layouts, bar and dock settings and permissions are cleared, and it starts as if new. OverDrive's own settings and recordings aren't touched.","Se borrarán los diseños de la pantalla de inicio, los ajustes de la barra y del dock, y los permisos. El launcher arrancará como recién instalado. Los ajustes y las grabaciones de OverDrive no se verán afectados.",,android:strings.xml:home_recovery_reset_confirm_text
+App,Gives the home screen and the bar back to BYD and turns OverDrive Launcher off.,"Devuelve a BYD la pantalla de inicio y la barra, y desactiva OverDrive Launcher.",,android:strings.xml:home_recovery_restore_byd_desc
+App,Keep %1$s as the home screen,Mantener %1$s como app de inicio,,android:strings.xml:home_recovery_keep
+App,Don't put OverDrive home back,No restaurar el inicio de OverDrive,,android:strings.xml:home_recovery_keep_unset
+App,The launcher restarted.,El launcher se reinició.,,android:strings.xml:home_recovery_done_restarted
+App,The launcher was reset and started fresh.,El launcher se restableció y arrancó desde cero.,,android:strings.xml:home_recovery_done_reset
+App,OverDrive won't offer to put its home back until you make it the default again.,OverDrive no te ofrecerá restaurar su pantalla de inicio hasta que vuelvas a elegirla como predeterminada.,,android:strings.xml:home_recovery_done_kept
+App,This needs a newer OverDrive background service. Update OverDrive and try again.,Esta opción necesita una versión más reciente del servicio en segundo plano de OverDrive. Actualiza OverDrive e inténtalo de nuevo.,,android:strings.xml:home_recovery_needs_core
+App,"OverDrive home couldn't be put back. Try Restart launcher, or Restore BYD home.",No se pudo restaurar el inicio de OverDrive. Prueba «Reiniciar launcher» o «Restaurar inicio de BYD».,,android:strings.xml:home_recovery_restore_failed
+App,Try OverDrive Launcher,Prueba OverDrive Launcher,,android:strings.xml:launcher_optin_title
+App,"OverDrive comes with a home screen built for your car. Everything you use most, readable at a glance.","OverDrive incluye una pantalla de inicio pensada para el vehículo. Todo lo que más usas, de un vistazo.",,android:strings.xml:launcher_optin_body
+App,Live car data,Datos en directo,,android:strings.xml:launcher_optin_point_data
+App,Climate,Climatización,,android:strings.xml:launcher_optin_point_climate
+App,Music,Música,,android:strings.xml:launcher_optin_point_music
+App,Your car in 3D,Tu vehículo en 3D,,android:strings.xml:launcher_optin_point_car
+App,Nothing changes unless you turn it on. You can go back to BYD's home any time in Settings → Appearance → Home launcher.,No cambia nada hasta que lo actives. Puedes volver a la pantalla de inicio de BYD cuando quieras en Ajustes → Aspecto → Pantalla de inicio.,,android:strings.xml:launcher_optin_note
+App,Not now,Ahora no,,android:strings.xml:launcher_optin_not_now
+App,Turn on,Activar,,android:strings.xml:launcher_optin_turn_on
+App,Turning on OverDrive Launcher…,Activando OverDrive Launcher…,,android:strings.xml:launcher_optin_working
+App,OverDrive Launcher is your home screen now.,OverDrive Launcher ya es tu pantalla de inicio.,,android:strings.xml:launcher_optin_done
+App,"OverDrive Launcher is on. To make it your home screen, use Make default home in Settings → Appearance → Home launcher.","OverDrive Launcher está activado. Para usarlo como pantalla de inicio, toca «Usar como pantalla de inicio» en Ajustes → Aspecto → Pantalla de inicio.",,android:strings.xml:launcher_optin_on_not_home
+App,OverDrive Launcher couldn't be turned on. Try again in Settings → Appearance → Home launcher.,No se pudo activar OverDrive Launcher. Inténtalo de nuevo en Ajustes → Aspecto → Pantalla de inicio.,,android:strings.xml:launcher_optin_failed
+App,You can turn on OverDrive Launcher any time in Settings → Appearance → Home launcher.,Puedes activar OverDrive Launcher cuando quieras en Ajustes → Aspecto → Pantalla de inicio.,,android:strings.xml:launcher_optin_later
+Glass widgets,Battery,Batería,,glasskit:strings_glass_cards.xml:glass_card_battery
+Glass widgets,Charging,Carga,,glasskit:strings_glass_cards.xml:glass_card_charging
+Glass widgets,DC charging,Carga en CC,,glasskit:strings_glass_cards.xml:glass_card_dc_charging
+Glass widgets,AC charging,Carga en CA,,glasskit:strings_glass_cards.xml:glass_card_ac_charging
+Glass widgets,Plugged in,Conectado,,glasskit:strings_glass_cards.xml:glass_card_plugged_in
+Glass widgets,Last trip,Último viaje,,glasskit:strings_glass_cards.xml:glass_card_last_trip
+Glass widgets,This trip,Este viaje,,glasskit:strings_glass_cards.xml:glass_card_this_trip
+Glass widgets,Live drive,Al volante,,glasskit:strings_glass_cards.xml:glass_card_drive_live
+Glass widgets,Dynamics,Dinámica,,glasskit:strings_glass_cards.xml:glass_card_dynamics
+Glass widgets,RoadSense,RoadSense,,glasskit:strings_glass_cards.xml:glass_card_roadsense
+Glass widgets,Power,Potencia,,glasskit:strings_glass_cards.xml:glass_card_power
+Glass widgets,Vehicle controls,Controles del vehículo,,glasskit:strings_glass_cards.xml:glass_card_controls
+Glass widgets,Shortcuts,Atajos,,glasskit:strings_glass_cards.xml:glass_card_shortcuts
+Glass widgets,Seat positions,Posiciones del asiento,,glasskit:strings_glass_cards.xml:glass_card_seats
+Glass widgets,Climate,Climatización,,glasskit:strings_glass_cards.xml:glass_card_climate
+Glass widgets,Music,Música,,glasskit:strings_glass_cards.xml:glass_card_music
+Glass widgets,Phone,Teléfono,,glasskit:strings_glass_cards.xml:glass_card_phone
+Glass widgets,Where to,¿Adónde vas?,,glasskit:strings_glass_cards.xml:glass_card_where_to
+Glass widgets,Departure,Salida,,glasskit:strings_glass_cards.xml:glass_card_departure
+Glass widgets,Sentry,Centinela,,glasskit:strings_glass_cards.xml:glass_card_sentry
+Glass widgets,Speed,Velocidad,,glasskit:strings_glass_cards.xml:glass_card_speed
+Glass widgets,This session,Esta sesión,,glasskit:strings_glass_cards.xml:glass_card_session
+Glass widgets,While you wait,Mientras esperas,,glasskit:strings_glass_cards.xml:glass_card_wait
+Glass widgets,Charge target,Objetivo de carga,,glasskit:strings_glass_cards.xml:glass_card_target
+Glass widgets,Lock,Bloquear,,glasskit:strings_glass_cards.xml:glass_card_lock
+Glass widgets,Boot,Maletero,,glasskit:strings_glass_cards.xml:glass_card_boot
+Glass widgets,Windows,Ventanillas,,glasskit:strings_glass_cards.xml:glass_card_windows
+Glass widgets,Find car,Localizar,,glasskit:strings_glass_cards.xml:glass_card_find_car
+Glass widgets,App,App,,glasskit:strings_glass_cards.xml:glass_card_app
+Glass widgets,12 V healthy,12 V en buen estado,,glasskit:strings_glass_cards.xml:glass_card_12v_ok
+Glass widgets,12 V low,12 V baja,,glasskit:strings_glass_cards.xml:glass_card_12v_low
+Glass widgets,12 V,12 V,,glasskit:strings_glass_cards.xml:glass_card_12v
+Glass widgets,%1$d %2$s at your driving,%1$d %2$s según tu conducción,,glasskit:strings_glass_cards.xml:glass_card_at_driving
+Glass widgets,Fuel %1$d%%,Combustible %1$d %%,,glasskit:strings_glass_cards.xml:glass_card_fuel
+Glass widgets,EV,EV,,glasskit:strings_glass_cards.xml:glass_card_ev
+Glass widgets,Fuel,Combustible,,glasskit:strings_glass_cards.xml:glass_card_fuel_tank
+Glass widgets,fuel %1$s,combustible %1$s,,glasskit:strings_glass_cards.xml:glass_card_fuel_described
+Glass widgets,Charging now,Cargando,,glasskit:strings_glass_cards.xml:glass_card_charging_now
+Glass widgets,Cells %1$s V,Celdas %1$s V,,glasskit:strings_glass_cards.xml:glass_card_cells
+Glass widgets,Pack %1$d°,Batería %1$d°,,glasskit:strings_glass_cards.xml:glass_card_pack
+Glass widgets,SoH %1$d%%,SOH %1$d %%,,glasskit:strings_glass_cards.xml:glass_card_soh
+Glass widgets,Now,Ahora,,glasskit:strings_glass_cards.xml:glass_card_now
+Glass widgets,min to %1$d%%,min para el %1$d %%,,glasskit:strings_glass_cards.xml:glass_card_min_to
+Glass widgets,min to full,min para el 100 %,,glasskit:strings_glass_cards.xml:glass_card_min_to_full
+Glass widgets,Not charging,No está cargando,,glasskit:strings_glass_cards.xml:glass_card_not_charging
+Glass widgets,Not plugged in,Sin conectar,,glasskit:strings_glass_cards.xml:glass_card_unplugged
+Glass widgets,%1$s %2$s so far,%1$s %2$s hasta ahora,,glasskit:strings_glass_cards.xml:glass_card_km_so_far
+Glass widgets,Peak power,Potencia máxima,,glasskit:strings_glass_cards.xml:glass_card_peak_power
+Glass widgets,Added,Cargado,,glasskit:strings_glass_cards.xml:glass_card_added
+Glass widgets,Cost so far,Coste acumulado,,glasskit:strings_glass_cards.xml:glass_card_cost
+Glass widgets,Range added,Autonomía ganada,,glasskit:strings_glass_cards.xml:glass_card_range_added
+Glass widgets,Started %1$s,Desde %1$s,,glasskit:strings_glass_cards.xml:glass_card_started
+Glass widgets,Climate on,Climatización encendida,,glasskit:strings_glass_cards.xml:glass_card_climate_on
+Glass widgets,Battery warm,Batería precalentada,,glasskit:strings_glass_cards.xml:glass_card_battery_warm
+Glass widgets,Battery warm %1$d°,Batería precalentada a %1$d°,,glasskit:strings_glass_cards.xml:glass_card_battery_warm_t
+Glass widgets,Sentry armed,Centinela armado,,glasskit:strings_glass_cards.xml:glass_card_sentry_armed
+Glass widgets,Reached by %1$s,Listo para las %1$s,,glasskit:strings_glass_cards.xml:glass_card_reached_by
+Glass widgets,Tyres,Neumáticos,,glasskit:strings_glass_cards.xml:glass_card_tyres
+Glass widgets,FL,DI,,glasskit:strings_glass_cards.xml:glass_card_tyre_fl
+Glass widgets,FR,DD,,glasskit:strings_glass_cards.xml:glass_card_tyre_fr
+Glass widgets,RL,TI,,glasskit:strings_glass_cards.xml:glass_card_tyre_rl
+Glass widgets,RR,TD,,glasskit:strings_glass_cards.xml:glass_card_tyre_rr
+Glass widgets,Not reported by the car,Sin datos del vehículo,,glasskit:strings_glass_cards.xml:glass_card_target_unknown
+Glass widgets,Then keep cabin at %1$d°,Luego mantiene el habitáculo a %1$d°,,glasskit:strings_glass_cards.xml:glass_card_keep_cabin
+Glass widgets,until you're back,hasta que vuelvas,,glasskit:strings_glass_cards.xml:glass_card_until_back
+Glass widgets,On · Auto,Encendida · Auto,,glasskit:strings_glass_cards.xml:glass_card_on_auto
+Glass widgets,On,Encendida,,glasskit:strings_glass_cards.xml:glass_card_on
+Glass widgets,Off,Apagada,,glasskit:strings_glass_cards.xml:glass_card_off
+Glass widgets,Cabin %1$s°,Habitáculo %1$s°,,glasskit:strings_glass_cards.xml:glass_card_cabin
+Glass widgets,Outside %1$d°,Exterior %1$d°,,glasskit:strings_glass_cards.xml:glass_card_outside
+Glass widgets,Climate,Clima,,glasskit:strings_glass_cards.xml:glass_card_climate_word
+Glass widgets,Scheduled,Programada,,glasskit:strings_glass_cards.xml:glass_card_scheduled
+Glass widgets,Not scheduled,Sin programar,,glasskit:strings_glass_cards.xml:glass_card_not_scheduled
+Glass widgets,today,hoy,,glasskit:strings_glass_cards.xml:glass_card_today
+Glass widgets,tomorrow,mañana,,glasskit:strings_glass_cards.xml:glass_card_tomorrow
+Glass widgets,yesterday,ayer,,glasskit:strings_glass_cards.xml:glass_card_yesterday
+Glass widgets,Cabin %1$d°,Habitáculo %1$d°,,glasskit:strings_glass_cards.xml:glass_card_cabin_short
+Glass widgets,Battery warm,Batería calentada,,glasskit:strings_glass_cards.xml:glass_card_battery_warm_short
+Glass widgets,Charged to %1$d%%,Cargada al %1$d %%,,glasskit:strings_glass_cards.xml:glass_card_charged_to
+Glass widgets,Charged,Cargada,,glasskit:strings_glass_cards.xml:glass_card_charged
+Glass widgets,Bluetooth,Bluetooth,,glasskit:strings_glass_cards.xml:glass_card_bluetooth
+Glass widgets,BT,BT,,glasskit:strings_glass_cards.xml:glass_card_bt
+Glass widgets,Nothing playing,No se está reproduciendo nada,,glasskit:strings_glass_cards.xml:glass_card_nothing_playing
+Glass widgets,Tap to open your music,Toca para escuchar música,,glasskit:strings_glass_cards.xml:glass_card_open_music
+Glass widgets,Tap to open %1$s,Toca para abrir %1$s,,glasskit:strings_glass_cards.xml:glass_card_open_app
+Glass widgets,Live,En directo,,glasskit:strings_glass_cards.xml:glass_card_live
+Glass widgets,%1$s %2$s,"%1$s, %2$s",,glasskit:strings_glass_cards.xml:glass_card_day_at
+Glass widgets,%1$d min,%1$d min,,glasskit:strings_glass_cards.xml:glass_card_minutes
+Glass widgets,Regen %1$s kWh,Regeneración %1$s kWh,,glasskit:strings_glass_cards.xml:glass_card_regen_kwh
+Glass widgets,Top %1$d %2$s,Máx. %1$d %2$s,,glasskit:strings_glass_cards.xml:glass_card_top_speed
+Glass widgets,ACC %1$d,ACC %1$d,,glasskit:strings_glass_cards.xml:glass_card_acc
+Glass widgets,Regen,Regeneración,,glasskit:strings_glass_cards.xml:glass_card_regen
+Glass widgets,Drive,Tracción,,glasskit:strings_glass_cards.xml:glass_card_drive
+Glass widgets,The trace starts when you drive,El gráfico aparece al empezar a conducir,,glasskit:strings_glass_cards.xml:glass_card_trace_hint
+Glass widgets,Peak,Pico,,glasskit:strings_glass_cards.xml:glass_card_peak
+Glass widgets,Armed,Armado,,glasskit:strings_glass_cards.xml:glass_card_armed
+Glass widgets,Off,Desactivado,,glasskit:strings_glass_cards.xml:glass_card_sentry_off
+Glass widgets,Armed,Armado,,glasskit:strings_glass_cards.xml:glass_card_armed_word
+Glass widgets,Off,Desactivado,,glasskit:strings_glass_cards.xml:glass_card_off_word
+Glass widgets,Person,Persona,,glasskit:strings_glass_cards.xml:glass_card_ev_person
+Glass widgets,Vehicle,Vehículo,,glasskit:strings_glass_cards.xml:glass_card_ev_vehicle
+Glass widgets,Bike,Bicicleta,,glasskit:strings_glass_cards.xml:glass_card_ev_bike
+Glass widgets,Animal,Animal,,glasskit:strings_glass_cards.xml:glass_card_ev_animal
+Glass widgets,Motion,Movimiento,,glasskit:strings_glass_cards.xml:glass_card_ev_motion
+Glass widgets,%1$s near %2$s,%1$s · %2$s,,glasskit:strings_glass_cards.xml:glass_card_event_near
+Glass widgets,%1$s detected,Detección: %1$s,,glasskit:strings_glass_cards.xml:glass_card_event_seen
+Glass widgets,No events today,Sin eventos hoy,,glasskit:strings_glass_cards.xml:glass_card_no_events
+Glass widgets,1 event today,1 evento hoy,,glasskit:strings_glass_cards.xml:glass_card_one_event
+Glass widgets,%1$d events today,%1$d eventos hoy,,glasskit:strings_glass_cards.xml:glass_card_events_today
+Glass widgets,%1$s · clip saved,%1$s · clip guardado,,glasskit:strings_glass_cards.xml:glass_card_clip_saved
+Glass widgets,Locked,Bloqueado,,glasskit:strings_glass_cards.xml:glass_card_locked
+Glass widgets,Unlocked,Desbloqueado,,glasskit:strings_glass_cards.xml:glass_card_unlocked
+Glass widgets,Tap to lock,Toca para bloquear,,glasskit:strings_glass_cards.xml:glass_card_tap_lock
+Glass widgets,Tap to unlock,Toca para desbloquear,,glasskit:strings_glass_cards.xml:glass_card_tap_unlock
+Glass widgets,Unlock,Desbloquear,,glasskit:strings_glass_cards.xml:glass_card_unlock
+Glass widgets,Open,Abierto,,glasskit:strings_glass_cards.xml:glass_card_open
+Glass widgets,Closed,Cerrado,,glasskit:strings_glass_cards.xml:glass_card_closed
+Glass widgets,Vented,Entreabierto,,glasskit:strings_glass_cards.xml:glass_card_vented
+Glass widgets,Closed,Cerradas,,glasskit:strings_glass_cards.xml:glass_card_windows_closed_word
+Glass widgets,Vented,Entreabiertas,,glasskit:strings_glass_cards.xml:glass_card_windows_vented_word
+Glass widgets,Open,Abiertas,,glasskit:strings_glass_cards.xml:glass_card_windows_open_word
+Glass widgets,Close,Cerrar,,glasskit:strings_glass_cards.xml:glass_card_close
+Glass widgets,Open,Abrir,,glasskit:strings_glass_cards.xml:glass_card_open_action
+Glass widgets,Vent,Entreabrir,,glasskit:strings_glass_cards.xml:glass_card_vent
+Glass widgets,Flash,Luces,,glasskit:strings_glass_cards.xml:glass_card_flash
+Glass widgets,Find,Localizar,,glasskit:strings_glass_cards.xml:glass_card_find
+Glass widgets,Flash and horn,Luces y bocina,,glasskit:strings_glass_cards.xml:glass_card_find_hint
+Glass widgets,Unknown,Desconocido,,glasskit:strings_glass_cards.xml:glass_card_unknown
+Glass widgets,Lights,Sin bocina,,glasskit:strings_glass_cards.xml:glass_card_lights
+Glass widgets,With horn,Con bocina,,glasskit:strings_glass_cards.xml:glass_card_with_horn
+Glass widgets,Locking…,Bloqueando…,,glasskit:strings_glass_cards.xml:glass_card_locking
+Glass widgets,Unlocking…,Desbloqueando…,,glasskit:strings_glass_cards.xml:glass_card_unlocking
+Glass widgets,Opening…,Abriendo…,,glasskit:strings_glass_cards.xml:glass_card_opening
+Glass widgets,Closing…,Cerrando…,,glasskit:strings_glass_cards.xml:glass_card_closing
+Glass widgets,Venting…,Entreabriendo…,,glasskit:strings_glass_cards.xml:glass_card_venting
+Glass widgets,Turning on…,Encendiendo…,,glasskit:strings_glass_cards.xml:glass_card_turning_on
+Glass widgets,Turning off…,Apagando…,,glasskit:strings_glass_cards.xml:glass_card_turning_off
+Glass widgets,Arming…,Armando…,,glasskit:strings_glass_cards.xml:glass_card_arming
+Glass widgets,Sending…,Enviando…,,glasskit:strings_glass_cards.xml:glass_card_sending
+Glass widgets,Not confirmed,Sin confirmar,,glasskit:strings_glass_cards.xml:glass_card_not_confirmed
+Glass widgets,Not on this car,No equipado,,glasskit:strings_glass_cards.xml:glass_card_not_on_car
+Glass widgets,Parked only,Solo estacionado,,glasskit:strings_glass_cards.xml:glass_card_parked_only
+Glass widgets,Available when parked,Disponible con el vehículo estacionado,,glasskit:strings_glass_cards.xml:glass_card_when_parked
+Glass widgets,front left door open,puerta delantera izquierda abierta,,glasskit:strings_glass_cards.xml:glass_card_door_fl_open
+Glass widgets,front right door open,puerta delantera derecha abierta,,glasskit:strings_glass_cards.xml:glass_card_door_fr_open
+Glass widgets,rear left door open,puerta trasera izquierda abierta,,glasskit:strings_glass_cards.xml:glass_card_door_rl_open
+Glass widgets,rear right door open,puerta trasera derecha abierta,,glasskit:strings_glass_cards.xml:glass_card_door_rr_open
+Glass widgets,doors open,puertas abiertas,,glasskit:strings_glass_cards.xml:glass_card_doors_open
+Glass widgets,bonnet open,capó abierto,,glasskit:strings_glass_cards.xml:glass_card_bonnet_open
+Glass widgets,boot open,maletero abierto,,glasskit:strings_glass_cards.xml:glass_card_boot_open
+Glass widgets,boot shut,maletero cerrado,,glasskit:strings_glass_cards.xml:glass_card_boot_shut
+Glass widgets,windows closed,ventanillas cerradas,,glasskit:strings_glass_cards.xml:glass_card_windows_closed
+Glass widgets,windows vented,ventanillas entreabiertas,,glasskit:strings_glass_cards.xml:glass_card_windows_vented
+Glass widgets,windows open,ventanillas abiertas,,glasskit:strings_glass_cards.xml:glass_card_windows_open
+Glass widgets,charge port open,puerto de carga abierto,,glasskit:strings_glass_cards.xml:glass_card_port_open
+Glass widgets,all shut,todo cerrado,,glasskit:strings_glass_cards.xml:glass_card_all_shut
+Glass widgets,Watching the road,Vigilando la carretera,,glasskit:strings_glass_cards.xml:glass_card_road_watch
+Glass widgets,Hazards show in OverDrive,Los peligros aparecen en OverDrive,,glasskit:strings_glass_cards.xml:glass_card_road_in_app
+Glass widgets,Clear road ahead,Carretera despejada,,glasskit:strings_glass_cards.xml:glass_card_road_clear
+Glass widgets,%1$d more ahead,%1$d más por delante,,glasskit:strings_glass_cards.xml:glass_card_road_more
+Glass widgets,Not connected,Desconectado,,glasskit:strings_glass_cards.xml:glass_card_not_connected
+Glass widgets,Tap to show your calls,Toca para ver las llamadas,,glasskit:strings_glass_cards.xml:glass_card_allow_calls
+Glass widgets,No recent calls,No hay llamadas recientes,,glasskit:strings_glass_cards.xml:glass_card_no_calls
+Glass widgets,Call,Llamar,,glasskit:strings_glass_cards.xml:glass_card_call
+Glass widgets,Search,Buscar,,glasskit:strings_glass_cards.xml:glass_card_search
+Glass widgets,Navigating,Navegando,,glasskit:strings_glass_cards.xml:glass_card_navigating
+Glass widgets,%1$d min,%1$d min,,glasskit:strings_glass_cards.xml:glass_card_minutes_short
+Glass widgets,Arrive %1$s,Llegada: %1$s,,glasskit:strings_glass_cards.xml:glass_card_arrive
+Glass widgets,Navigate,Navegar,,glasskit:strings_glass_cards.xml:glass_card_go
+Glass widgets,Add,Añadir,,glasskit:strings_glass_cards.xml:glass_card_add_shortcut
+Glass widgets,Removed,Eliminado,,glasskit:strings_glass_cards.xml:glass_card_shortcut_gone
+Glass widgets,Seats can't move now,Ahora no se pueden mover los asientos,,glasskit:strings_glass_cards.xml:glass_card_seat_blocked
+Glass widgets,No saved positions,No hay posiciones guardadas,,glasskit:strings_glass_cards.xml:glass_card_no_seats
+Glass widgets,Weather,El tiempo,,glasskit:strings_glass_cards.xml:glass_card_weather
+Glass widgets,Sunny,Soleado,,glasskit:strings_glass_cards.xml:glass_card_wx_sunny
+Glass widgets,Clear,Despejado,,glasskit:strings_glass_cards.xml:glass_card_wx_clear
+Glass widgets,Mostly sunny,Mayormente soleado,,glasskit:strings_glass_cards.xml:glass_card_wx_mostly_sunny
+Glass widgets,Mostly clear,Mayormente despejado,,glasskit:strings_glass_cards.xml:glass_card_wx_mostly_clear
+Glass widgets,Partly cloudy,Parcialmente nublado,,glasskit:strings_glass_cards.xml:glass_card_wx_partly_cloudy
+Glass widgets,Cloudy,Nublado,,glasskit:strings_glass_cards.xml:glass_card_wx_cloudy
+Glass widgets,Fog,Niebla,,glasskit:strings_glass_cards.xml:glass_card_wx_fog
+Glass widgets,Freezing fog,Niebla helada,,glasskit:strings_glass_cards.xml:glass_card_wx_freezing_fog
+Glass widgets,Light drizzle,Llovizna débil,,glasskit:strings_glass_cards.xml:glass_card_wx_light_drizzle
+Glass widgets,Drizzle,Llovizna,,glasskit:strings_glass_cards.xml:glass_card_wx_drizzle
+Glass widgets,Freezing drizzle,Llovizna helada,,glasskit:strings_glass_cards.xml:glass_card_wx_freezing_drizzle
+Glass widgets,Light rain,Lluvia débil,,glasskit:strings_glass_cards.xml:glass_card_wx_light_rain
+Glass widgets,Rain,Lluvia,,glasskit:strings_glass_cards.xml:glass_card_wx_rain
+Glass widgets,Heavy rain,Lluvia fuerte,,glasskit:strings_glass_cards.xml:glass_card_wx_heavy_rain
+Glass widgets,Freezing rain,Lluvia helada,,glasskit:strings_glass_cards.xml:glass_card_wx_freezing_rain
+Glass widgets,Light snow,Nieve débil,,glasskit:strings_glass_cards.xml:glass_card_wx_light_snow
+Glass widgets,Snow,Nieve,,glasskit:strings_glass_cards.xml:glass_card_wx_snow
+Glass widgets,Heavy snow,Nieve fuerte,,glasskit:strings_glass_cards.xml:glass_card_wx_heavy_snow
+Glass widgets,Snow grains,Nieve granulada,,glasskit:strings_glass_cards.xml:glass_card_wx_snow_grains
+Glass widgets,Light showers,Chubascos débiles,,glasskit:strings_glass_cards.xml:glass_card_wx_light_showers
+Glass widgets,Showers,Chubascos,,glasskit:strings_glass_cards.xml:glass_card_wx_showers
+Glass widgets,Heavy showers,Chubascos fuertes,,glasskit:strings_glass_cards.xml:glass_card_wx_heavy_showers
+Glass widgets,Snow showers,Chubascos de nieve,,glasskit:strings_glass_cards.xml:glass_card_wx_snow_showers
+Glass widgets,Thunderstorm,Tormenta,,glasskit:strings_glass_cards.xml:glass_card_wx_thunder
+Glass widgets,Thunder and hail,Tormenta con granizo,,glasskit:strings_glass_cards.xml:glass_card_wx_thunder_hail
+Glass widgets,Now,Ahora,,glasskit:strings_glass_cards.xml:glass_card_weather_now
+Glass widgets,H %1$s,Máx. %1$s,,glasskit:strings_glass_cards.xml:glass_card_weather_high
+Glass widgets,L %1$s,Mín. %1$s,,glasskit:strings_glass_cards.xml:glass_card_weather_low
+Glass widgets,Today,Hoy,,glasskit:strings_glass_cards.xml:glass_card_weather_today
+Glass widgets,Feels like,Sensación térmica,,glasskit:strings_glass_cards.xml:glass_card_weather_feels
+Glass widgets,Wind,Viento,,glasskit:strings_glass_cards.xml:glass_card_weather_wind
+Glass widgets,Humidity,Humedad,,glasskit:strings_glass_cards.xml:glass_card_weather_humidity
+Glass widgets,UV index,Índice UV,,glasskit:strings_glass_cards.xml:glass_card_weather_uv
+Glass widgets,Rain,Lluvia,,glasskit:strings_glass_cards.xml:glass_card_weather_rain
+Glass widgets,Air quality,Calidad del aire,,glasskit:strings_glass_cards.xml:glass_card_weather_air
+Glass widgets,Sunrise,Amanecer,,glasskit:strings_glass_cards.xml:glass_card_weather_sunrise
+Glass widgets,Sunset,Atardecer,,glasskit:strings_glass_cards.xml:glass_card_weather_sunset
+Glass widgets,%1$d min ago,Hace %1$d min,,glasskit:strings_glass_cards.xml:glass_card_weather_age_min
+Glass widgets,%1$d h ago,Hace %1$d h,,glasskit:strings_glass_cards.xml:glass_card_weather_age_h
+Glass widgets,Waiting for the car's location,Esperando la ubicación del vehículo…,,glasskit:strings_glass_cards.xml:glass_card_weather_waiting
+Glass widgets,Getting the forecast,Cargando el pronóstico…,,glasskit:strings_glass_cards.xml:glass_card_weather_loading
+Glass widgets,No forecast while offline,No hay pronóstico sin conexión,,glasskit:strings_glass_cards.xml:glass_card_weather_offline
+Glass widgets,Weather isn't here yet,Aún no hay pronóstico,,glasskit:strings_glass_cards.xml:glass_card_weather_none
+Glass widgets,Low,Bajo,,glasskit:strings_glass_cards.xml:glass_card_uv_low
+Glass widgets,Moderate,Moderado,,glasskit:strings_glass_cards.xml:glass_card_uv_moderate
+Glass widgets,High,Alto,,glasskit:strings_glass_cards.xml:glass_card_uv_high
+Glass widgets,Very high,Muy alto,,glasskit:strings_glass_cards.xml:glass_card_uv_very_high
+Glass widgets,Extreme,Extremo,,glasskit:strings_glass_cards.xml:glass_card_uv_extreme
+Glass widgets,Good,Buena,,glasskit:strings_glass_cards.xml:glass_card_aqi_good
+Glass widgets,Moderate,Moderada,,glasskit:strings_glass_cards.xml:glass_card_aqi_moderate
+Glass widgets,Unhealthy for some,Mala para grupos sensibles,,glasskit:strings_glass_cards.xml:glass_card_aqi_sensitive
+Glass widgets,Unhealthy,Mala,,glasskit:strings_glass_cards.xml:glass_card_aqi_unhealthy
+Glass widgets,Very unhealthy,Muy mala,,glasskit:strings_glass_cards.xml:glass_card_aqi_very_unhealthy
+Glass widgets,Hazardous,Peligrosa,,glasskit:strings_glass_cards.xml:glass_card_aqi_hazardous
+Glass widgets,N,N,,glasskit:strings_glass_cards.xml:glass_card_wind_n
+Glass widgets,NE,NE,,glasskit:strings_glass_cards.xml:glass_card_wind_ne
+Glass widgets,E,E,,glasskit:strings_glass_cards.xml:glass_card_wind_e
+Glass widgets,SE,SE,,glasskit:strings_glass_cards.xml:glass_card_wind_se
+Glass widgets,S,S,,glasskit:strings_glass_cards.xml:glass_card_wind_s
+Glass widgets,SW,SO,,glasskit:strings_glass_cards.xml:glass_card_wind_sw
+Glass widgets,W,O,,glasskit:strings_glass_cards.xml:glass_card_wind_w
+Glass widgets,NW,NO,,glasskit:strings_glass_cards.xml:glass_card_wind_nw
+Glass widgets,My widget,Mi widget,,glasskit:strings_glass_cards.xml:glass_card_my_widget
+Glass widgets,This widget isn't available,Este widget no está disponible,,glasskit:strings_glass_cards.xml:glass_card_widget_missing

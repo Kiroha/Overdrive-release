@@ -2413,7 +2413,7 @@ BYD.events = {
         this._replaceRecordingList(list, inflightHtml + visible.map(rec => {
             const recordingKey = this.recordingKey(rec);
             const thumbId = this._thumbDomId(recordingKey);
-            const badge = rec.type === 'sentry' ? BYD.i18n.t('events.badge_sentry') : rec.type === 'proximity' ? BYD.i18n.t('events.badge_proximity') : rec.type === 'replay' ? BYD.i18n.t('events.badge_replay') : BYD.i18n.t('events.badge_normal');
+            const badge = rec.type === 'sentry' ? BYD.i18n.t('events.badge_sentry') : rec.type === 'proximity' ? BYD.i18n.t('events.badge_proximity') : rec.type === 'replay' ? BYD.i18n.t('events.badge_replay') : rec.type === 'oemDashcam' ? BYD.i18n.t('events.badge_oem_dashcam') : BYD.i18n.t('events.badge_normal');
             const isSelected = this.selectedFiles.has(recordingKey);
             // Events mode: the row is the 360° video and its dashcam front videos, acted on together.
             const partners = this._eventPartners(rec);

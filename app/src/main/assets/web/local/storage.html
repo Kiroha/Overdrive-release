@@ -331,10 +331,10 @@
                                 <div class="setting-desc" data-i18n="storage.sd_format_mmc_only">Only built-in MMC SD slots with a verifiable SD CID are supported. USB-bridged slots, USB sticks, and external readers cannot be formatted.</div>
                             </div>
                         </div>
-                        <div class="info-box-warning" role="alert" data-i18n="storage.sd_format_warning">Formatting permanently erases the SD card. Back up your files, move all Overdrive storage off SD, and stop BYD CDR/dashcam recording first. Formatting a busy card can terminate the recorder.</div>
+                        <div class="info-box-warning" role="alert" data-i18n="storage.sd_format_warning">Formatting permanently erases the SD card. Back up your files, move all Overdrive storage off SD, and stop BYD dashcam recording first. Formatting a busy card can terminate the recorder.</div>
                         <label class="setting-desc" for="sdFormatStopDvr" style="display:flex;align-items:center;margin-top:12px;">
                             <input type="checkbox" id="sdFormatStopDvr" style="margin: 0 8px;" />
-                            <span data-i18n="storage.sd_format_stop_dvr">Temporarily disable factory DVR during format (restore afterwards)</span>
+                            <span data-i18n="storage.sd_format_stop_dvr">Temporarily stop the BYD dashcam for formatting (re-enable afterwards)</span>
                         </label>
                         <button class="btn btn-danger" id="sdFormatButton" style="width:100%;margin-top:12px;" onclick="StoragePage.formatSdCard()" data-i18n="storage.sd_format_button" disabled>Format SD card</button>
                         <div class="setting-desc" id="sdFormatEligibility" role="status" aria-live="polite"></div>

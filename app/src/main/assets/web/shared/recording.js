@@ -1691,7 +1691,7 @@ BYD.recording = {
             btn.setAttribute('data-i18n', 'oem_dashcam.native_dvr_enable');
             btn.textContent = (BYD.i18n && BYD.i18n.t)
                 ? BYD.i18n.t('oem_dashcam.native_dvr_enable')
-                : 'Re-enable native DVR';
+                : 'Re-enable BYD dashcam app';
             // Re-enable is a benign action — keep the primary visual treatment.
             btn.classList.remove('btn-danger');
             btn.classList.add('btn-primary');
@@ -1705,7 +1705,7 @@ BYD.recording = {
             btn.setAttribute('data-i18n', 'oem_dashcam.native_dvr_disable');
             btn.textContent = (BYD.i18n && BYD.i18n.t)
                 ? BYD.i18n.t('oem_dashcam.native_dvr_disable')
-                : 'Disable native DVR';
+                : 'Disable BYD dashcam app';
             btn.classList.remove('btn-primary');
             btn.classList.add('btn-danger');
             btn.dataset.action = 'disable';

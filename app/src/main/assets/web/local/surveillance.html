@@ -1937,7 +1937,7 @@
                                 <path d="M3 17h18l-3-9H6l-3 9z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>
                                 <path d="M9 8V5a3 3 0 0 1 6 0v3"/>
                             </svg>
-                            <span data-i18n="oem_dashcam.title">OEM Dashcam</span>
+                            <span data-i18n="oem_dashcam.title">Windshield camera</span>
                         </div>
                         <span class="status-badge inactive" id="oemPipelineBadge" data-i18n="oem_dashcam.status_idle" role="status" aria-live="polite" aria-atomic="true" style="opacity:0;">Idle</span>
                     </div>
@@ -1946,17 +1946,17 @@
                         <div class="setting-row" id="oemDashcamIdUnsetRow" style="display:none;">
                             <div class="setting-info">
                                 <div class="setting-name" data-i18n="oem_dashcam.id_unset_title">Camera ID not configured</div>
-                                <div class="setting-desc" data-i18n="oem_dashcam.id_unset_desc">Open the camera-mapping dialog from the Android settings to pick which AVMCamera id is the forward dashcam sensor. Auto = pano XOR 1; on Seal/Han pano is id 1 so OEM dashcam defaults to id 0.</div>
+                                <div class="setting-desc" data-i18n="oem_dashcam.id_unset_desc">Open the camera-mapping dialog from the Android settings to pick which AVMCamera id is the windshield camera. Auto = pano XOR 1; on Seal/Han pano is id 1 so the windshield camera defaults to id 0.</div>
                             </div>
                         </div>
 
                         <div class="setting-row" id="oemSurvModeRow" style="border-bottom:none;padding-bottom:12px;">
                             <div class="setting-info">
                                 <div class="setting-name" data-i18n="oem_dashcam.surveillance_mode_title">Sentry behaviour</div>
-                                <div class="setting-desc" data-i18n="oem_dashcam.surveillance_mode_desc">Controls when the forward dashcam sensor writes dvr_*.mp4 in response to Sentry (parked-car motion).</div>
+                                <div class="setting-desc" data-i18n="oem_dashcam.surveillance_mode_desc">Controls when the windshield camera writes dvr_*.mp4 in response to Sentry (parked-car motion).</div>
                             </div>
                         </div>
-                        <div class="mode-selector" role="radiogroup" aria-busy="true" data-hydrating="true" data-i18n-attr="aria-label:oem_dashcam.mode_picker_aria_surveillance" aria-label="OEM Dashcam mode on Sentry" aria-controls="oemPipelineStatusHint">
+                        <div class="mode-selector" role="radiogroup" aria-busy="true" data-hydrating="true" data-i18n-attr="aria-label:oem_dashcam.mode_picker_aria_surveillance" aria-label="Windshield camera mode on Sentry" aria-controls="oemPipelineStatusHint">
                             <label class="mode-option">
                                 <input type="radio" name="oemSurveillanceMode" value="off" checked onchange="SurvSettings.setOemSurveillanceMode('off')" aria-describedby="oemSurvModeDesc_off">
                                 <div class="mode-card mode-card-active">
@@ -1965,7 +1965,7 @@
                                     </span>
                                     <span class="mode-body">
                                         <span class="mode-name" data-i18n="oem_dashcam.mode_off">Off</span>
-                                        <span class="mode-desc" id="oemSurvModeDesc_off" data-i18n="oem_dashcam.mode_off_desc_surveillance">Don't record from the OEM forward sensor on Sentry. Pano Sentry keeps writing event_*.mp4 normally.</span>
+                                        <span class="mode-desc" id="oemSurvModeDesc_off" data-i18n="oem_dashcam.mode_off_desc_surveillance">Don't record from the windshield camera on Sentry. Pano Sentry keeps writing event_*.mp4 normally.</span>
                                     </span>
                                     <span class="mode-radio" aria-hidden="true"></span>
                                 </div>
@@ -2001,7 +2001,7 @@
                         <div class="setting-row" id="oemPipelineStatusRow" style="border-bottom:none;">
                             <div class="setting-info" style="flex:1 1 auto;">
                                 <div class="setting-name" id="oemPipelineStatus" data-i18n="oem_dashcam.status_idle">Idle</div>
-                                <div class="setting-desc" id="oemPipelineStatusHint" data-i18n="oem_dashcam.status_hint_off">Pick Continuous or Smart above to enable surveillance recording on the OEM forward sensor.</div>
+                                <div class="setting-desc" id="oemPipelineStatusHint" data-i18n="oem_dashcam.status_hint_off">Pick Continuous or Smart above to enable surveillance recording on the windshield camera.</div>
                             </div>
                         </div>
                     </div>

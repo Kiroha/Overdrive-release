@@ -92,6 +92,8 @@ jobs:
         run: node app/src/test/js/surveillance_localized_errors_harness.js
       - name: Parking drain dashboard lifecycle
         run: node app/src/test/js/parking_drain_dashboard_harness.js
+      - name: Dashboard asks before unlocking or moving the trunk
+        run: node app/src/test/js/dashboard_access_confirm_harness.js
       - name: Vehicle state hydration
         run: node tools/tests/vehicle-state-hydration/run.cjs
       - name: Climate preset editing

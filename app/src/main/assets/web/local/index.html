@@ -2854,7 +2854,7 @@
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
                                 <span data-i18n="dashboard.cmd_lock">Lock</span>
                             </button>
-                            <button class="dash-command" type="button" id="dashCmdUnlock" onclick="BYD.dashboard.command(this, '/api/vehicle/unlock')">
+                            <button class="dash-command" type="button" id="dashCmdUnlock" onclick="BYD.dashboard.accessCommand(this, 'unlock')">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/></svg>
                                 <span data-i18n="dashboard.cmd_unlock">Unlock</span>
                             </button>
@@ -2866,11 +2866,11 @@
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v3l2 2"/></svg>
                                 <span data-i18n="dashboard.cmd_find">Find</span>
                             </button>
-                            <button class="dash-command" type="button" onclick="BYD.dashboard.command(this, '/api/vehicle/trunk', {action:'open'})">
+                            <button class="dash-command" type="button" onclick="BYD.dashboard.accessCommand(this, 'trunkOpen')">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/><polyline points="12 11 12 6"/><polyline points="9 8 12 5 15 8"/></svg>
                                 <span data-i18n="dashboard.cmd_trunk_open">Open trunk</span>
                             </button>
-                            <button class="dash-command" type="button" onclick="BYD.dashboard.command(this, '/api/vehicle/trunk', {action:'close'})">
+                            <button class="dash-command" type="button" onclick="BYD.dashboard.accessCommand(this, 'trunkClose')">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/><polyline points="12 9 12 14"/><polyline points="9 12 12 15 15 12"/></svg>
                                 <span data-i18n="dashboard.cmd_trunk_close">Close trunk</span>
                             </button>
@@ -3632,6 +3632,35 @@
                     BYD.dashboard.command(btn, on ? '/api/vehicle/power-on' : '/api/vehicle/power-off');
                 });
             },
+            // Same questions as Live View: a stray tap must not open the car or move the trunk.
+            accessCommand: function(btn, kind) {
+                if (!btn || btn.classList.contains('pending')) return;
+                BYD.dashboard.ignoreTapsBriefly();
+                function translated(key, fallback) {
+                    var value = BYD.i18n.t(key);
+                    return value && value !== key ? value : fallback;
+                }
+                var ask = {
+                    unlock: { url: '/api/vehicle/unlock', text: 'liveview.unlock_confirm',
+                        title: 'Unlock the car?', body: 'The doors will unlock.',
+                        label: 'dashboard.cmd_unlock', yes: 'Unlock' },
+                    trunkOpen: { url: '/api/vehicle/trunk', payload: { action: 'open' }, text: 'liveview.trunk_open_confirm',
+                        title: 'Open the trunk?', body: "This will open the vehicle's trunk.",
+                        label: 'dashboard.cmd_trunk_open', yes: 'Open trunk' },
+                    trunkClose: { url: '/api/vehicle/trunk', payload: { action: 'close' }, text: 'liveview.trunk_close_confirm',
+                        title: 'Close the trunk?', body: 'Check that the trunk area is clear before closing.',
+                        label: 'dashboard.cmd_trunk_close', yes: 'Close trunk' }
+                }[kind];
+                BYD.utils.confirmDialog({
+                    title: translated(ask.text + '_title', ask.title),
+                    body: translated(ask.text + '_body', ask.body),
+                    confirmLabel: translated(ask.label, ask.yes),
+                    cancelLabel: translated('common.cancel', 'Cancel'),
+                    danger: kind !== 'trunkOpen'
+                }).then(function(confirmed) {
+                    if (confirmed) BYD.dashboard.command(btn, ask.url, ask.payload);
+                });
+            },
             refreshVehicleState: function() {
                 var self = this;
                 if (this.vehicleStateRequest) {
@@ -4084,26 +4113,7 @@
 
                 handleLockGlyphTap: function() {
                     if (BYD.dashboard._glanceDoorsOverall !== 1) return;
-                    function translated(key, fallback) {
-                        var value = BYD.i18n.t(key);
-                        return value && value !== key ? value : fallback;
-                    }
-                    var confirmation = BYD.utils && BYD.utils.confirmDialog
-                        ? BYD.utils.confirmDialog({
-                            title: translated('dashboard.unlock_car_confirm', 'Unlock the car?'),
-                            body: '',
-                            confirmLabel: translated('vehicle.unlock', 'Unlock'),
-                            cancelLabel: translated('common.cancel', 'Cancel')
-                        })
-                        : Promise.resolve(window.confirm(
-                            translated('dashboard.unlock_car_confirm', 'Unlock the car?')));
-                    Promise.resolve(confirmation).then(function(confirmed) {
-                        if (!confirmed) return;
-                        var btn = document.getElementById('dashCmdUnlock');
-                        if (btn && BYD.dashboard.command) {
-                            BYD.dashboard.command(btn, '/api/vehicle/unlock');
-                        }
-                    });
+                    BYD.dashboard.accessCommand(document.getElementById('dashCmdUnlock'), 'unlock');
                 },
 
                 update: function(data, lockText, lockState) {
